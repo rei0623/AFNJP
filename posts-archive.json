@@ -1,9 +1,158 @@
 {
-  "generated_at": "2026-11-30T16:17:32.553Z",
+  "generated_at": "2026-11-30T17:17:35.939Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 620,
+  "count": 626,
   "posts": [
+    {
+      "id": "1577006932420726855",
+      "title": "Ai2、完全オープンな小型ハイブリッド言語モデル群「Olmicro」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-11-30T17:02:32.061Z",
+      "excerpt": "Allen Institute for AI（Ai2）は2026年11月30日、2億7,500万（275M）から27億（2.7B）パラメータまでの5サイズで構成される完全オープンなベース言語モデル群「Olmicro」を公開しました。全モデルが最大64Kトーク…",
+      "lead": "Allen Institute for AI（Ai2）は2026年11月30日、2億7,500万（275M）から27億（2.7B）パラメータまでの5サイズで構成される完全オープンなベース言語モデル群「Olmicro」を公開しました。全モデルが最大64Kトークンに対応し、重み、学習データ、コード、1,707個の中間チェックポイント、評価結果を全面公開しています。AIの透明性を高める全4回の公開シリーズ「Beyond the Model」の第1弾です。",
+      "headings": [
+        "ハイブリッド構造とメモリ効率",
+        "ベンチマーク性能と事後学習の可能性",
+        "背景と開発者・研究者への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/blog/allenai/olmicro",
+      "source_urls": [
+        "https://huggingface.co/blog/allenai/olmicro"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1577006932420726855.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577006932420726855",
+      "first_seen": "2026-11-30T17:02:32.061Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1577006755299197159",
+      "title": "IBM、文書構造化向け軽量VLM「Granite Docling V2」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-11-30T17:01:49.832Z",
+      "excerpt": "IBMのDoclingチームは2026年11月30日、文書のページ画像を単一ステップで構造化データへ変換するオープンな軽量視覚言語モデル（VLM）「Granite Docling V2」を公開しました。用途に応じて選べる2Bモデルと500Mモデルの2種類がA…",
+      "lead": "IBMのDoclingチームは2026年11月30日、文書のページ画像を単一ステップで構造化データへ変換するオープンな軽量視覚言語モデル（VLM）「Granite Docling V2」を公開しました。用途に応じて選べる2Bモデルと500Mモデルの2種類がApache 2.0ライセンスで提供されており、高精度な文書解析と高速な処理の両立を図っています。",
+      "headings": [
+        "2Bと500Mの2モデル構成と技術的特徴",
+        "構造を保持するオープン形式「DocLang」",
+        "導入環境とエコシステムへの影響"
+      ],
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source_urls": [
+        "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1577006755299197159.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577006755299197159",
+      "first_seen": "2026-11-30T17:01:49.832Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1577006551963537518",
+      "title": "IBM、OCR不要で高速・軽量な視覚文書検索モデル「Granite Embedding Vision R2」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-11-30T17:01:01.353Z",
+      "excerpt": "IBM Graniteチームは2026年11月30日、OCR（光学文字認識）を使わずPDFなどのページ画像を直接検索できる748Mパラメータのマルチモーダル埋め込みモデル「Granite Embedding Vision R2」をApache 2.0ライセン…",
+      "lead": "IBM Graniteチームは2026年11月30日、OCR（光学文字認識）を使わずPDFなどのページ画像を直接検索できる748Mパラメータのマルチモーダル埋め込みモデル「Granite Embedding Vision R2」をApache 2.0ライセンスで公開しました。1回の推論で単一ベクトルとマルチベクトルの双方を出力でき、比較対象20モデル中で最速のエンコード速度と最小のインデックス容量を実現しています。",
+      "headings": [
+        "技術的詳細：高速化と柔軟な検索の仕組み",
+        "背景と文脈：従来手法の課題と競合比較",
+        "影響と導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+      "source_urls": [
+        "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1577006551963537518.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577006551963537518",
+      "first_seen": "2026-11-30T17:01:01.353Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1577006467121152090",
+      "title": "Google、検索履歴を維持したまま生成AIの学習をオプトアウトできる新設定を発表",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-11-30T17:00:41.125Z",
+      "excerpt": "Googleは2026年11月30日、ユーザーの「Search Services History（検索サービスの履歴）」に関する新たなデータ管理設定を導入すると発表しました。これにより、Google検索やマップ、ショッピングなどの履歴保存機能を有効にしたまま…",
+      "lead": "Googleは2026年11月30日、ユーザーの「Search Services History（検索サービスの履歴）」に関する新たなデータ管理設定を導入すると発表しました。これにより、Google検索やマップ、ショッピングなどの履歴保存機能を有効にしたまま、今後のアクティビティを生成AIモデルの学習データとして利用されないよう個別にオプトアウトできるようになります。この新設定は、今後数カ月にわたりグローバルで順次展開される予定です。",
+      "headings": [
+        "新機能の概要と技術的な仕組み",
+        "プライバシー設定細分化の背景",
+        "ユーザーや企業への影響と注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source_urls": [
+        "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1577006467121152090.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1577006467121152090",
+      "first_seen": "2026-11-30T17:00:41.125Z",
+      "kind": "feature",
+      "kind_confidence": 0.9
+    },
+    {
+      "id": "1577006316721934506",
+      "title": "Anthropic、AWS GovCloud (US)で「Claude Mythos 5.2」を提供開始",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-11-30T17:00:05.267Z",
+      "excerpt": "Anthropicは2026年11月30日、審査を通過した米国公共部門のセキュリティチーム向けに、「Claude Mythos 5.2」「Claude Opus 5.5」「Claude Sonnet 5.5」をAWS GovCloud (US)のAmazon…",
+      "lead": "Anthropicは2026年11月30日、審査を通過した米国公共部門のセキュリティチーム向けに、「Claude Mythos 5.2」「Claude Opus 5.5」「Claude Sonnet 5.5」をAWS GovCloud (US)のAmazon Bedrock経由で提供開始したと発表しました。同社で最も高度なサイバーセキュリティモデルであるMythosがAWS GovCloud (US)で利用可能になるのは初であり、ITAR（米国国際武器取引規則）対象のワークロードに適用できる初のリージョンとなります。",
+      "headings": [
+        "技術的特徴とシステム横断の脆弱性検出",
+        "先行プログラムで実証された検出実績",
+        "アクセス制限と「検証ボトルネック」の課題",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1577006316721934506.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1577006316721934506",
+      "first_seen": "2026-11-30T17:00:05.267Z",
+      "kind": "model",
+      "kind_confidence": 0.57
+    },
+    {
+      "id": "1577006143904157756",
+      "title": "Mistral AI、画像・動画・多言語テキストを統合する軽量埋め込みモデル「Clipstral」を公開",
+      "channel": "mistral-ai",
+      "category": "その他",
+      "date": "2026-11-30T16:59:24.064Z",
+      "excerpt": "Mistral AIは2026年11月30日、画像、動画、多言語テキストを単一の埋め込み空間へ統合するオープンウェイトモデル「Mistral Multimodal Embed（通称：Clipstral）」を発表しました。パラメータ数は約1.2B（12.4億）…",
+      "lead": "Mistral AIは2026年11月30日、画像、動画、多言語テキストを単一の埋め込み空間へ統合するオープンウェイトモデル「Mistral Multimodal Embed（通称：Clipstral）」を発表しました。パラメータ数は約1.2B（12.4億）と軽量でありながら、4B以下のオープンウェイトモデルの中で画像・動画検索において最高水準の性能を記録しています。モデルの重み、推論コード、技術レポートはApache 2.0ライセンスのもとHugging Faceで公開されました。",
+      "headings": [
+        "技術的詳細：3つのエンコーダ構成と実運用向けの設計",
+        "ベンチマーク結果と既存モデルとの比較",
+        "企業・開発者への影響と導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source_urls": [
+        "https://mistral.ai/news/mistral-multimodal-embed/"
+      ],
+      "source_label": "mistral.ai",
+      "cover": "assets/posts/1577006143904157756.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1460897850354438283/threads/1577006143904157756",
+      "first_seen": "2026-11-30T16:59:24.064Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1576794645705392219",
       "title": "Sakana AI、防衛・インテリジェンス特化の子会社「Sakana Defense」を設立",
