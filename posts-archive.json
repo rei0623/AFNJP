@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-11-30T02:17:30.349Z",
+  "generated_at": "2026-11-30T03:17:36.611Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 619,
+  "count": 620,
   "posts": [
+    {
+      "id": "1576794645705392219",
+      "title": "Sakana AI、防衛・インテリジェンス特化の子会社「Sakana Defense」を設立",
+      "channel": "sakana-ai",
+      "category": "日本国内",
+      "date": "2026-11-30T02:58:58.964Z",
+      "excerpt": "Sakana AI株式会社は2026年11月27日、防衛およびインテリジェンス領域に特化した専門子会社「Sakana Defense株式会社（英語表記：Sakana Defense K.K.）」を設立したと発表しました。同領域に不可欠な高度な開発力と厳格な情…",
+      "lead": "Sakana AI株式会社は2026年11月27日、防衛およびインテリジェンス領域に特化した専門子会社「Sakana Defense株式会社（英語表記：Sakana Defense K.K.）」を設立したと発表しました。同領域に不可欠な高度な開発力と厳格な情報保全体制を整備し、防衛・インテリジェンス分野を主軸事業のひとつとして抜本的に強化する狙いです。新会社の代表取締役社長・CEOにはSakana AI共同創業者・社長の伊藤錬氏が、取締役COOには同社防衛事業本部長の佐藤元紀氏が就任しています。",
+      "headings": [
+        "設立の背景とAI主権の重要性",
+        "技術的強みと防衛省・防衛装備庁での実績",
+        "分社化によるガバナンス強化と業界への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://sakana.ai/sakana-defense/",
+      "source_urls": [
+        "https://sakana.ai/sakana-defense/"
+      ],
+      "source_label": "sakana.ai",
+      "cover": "assets/posts/1576794645705392219.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1576794645705392219",
+      "first_seen": "2026-11-30T02:58:58.964Z",
+      "kind": "business",
+      "kind_confidence": 1
+    },
     {
       "id": "1576070031853486160",
       "title": "Cohere、動画検索機能「Video Intelligence」をCompassでプレビュー公開",

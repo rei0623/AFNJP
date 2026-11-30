@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 02:59:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:58:58 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sakana AI、防衛・インテリジェンス特化の子会社「Sakana Defense」を設立</title>
+      <link>https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1576794645705392219</link>
+      <guid isPermaLink="false">afnjp-1576794645705392219</guid>
+      <pubDate>Mon, 30 Nov 2026 02:58:58 GMT</pubDate>
+      <category>sakana-ai</category>
+      <description>Sakana AI株式会社は2026年11月27日、防衛およびインテリジェンス領域に特化した専門子会社「Sakana Defense株式会社（英語表記：Sakana Defense K.K.）」を設立したと発表しました。同領域に不可欠な高度な開発力と厳格な情…</description>
+    </item>
     <item>
       <title>Cohere、動画検索機能「Video Intelligence」をCompassでプレビュー公開</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1576070031853486160</link>
@@ -94,14 +102,6 @@
       <pubDate>Tue, 24 Nov 2026 00:07:27 GMT</pubDate>
       <category>anthropic</category>
       <description>Anthropicは2026年11月23日、法人向けの新機能「Enterprise Frontier Safeguards（EFS）」のパブリックベータ提供を発表しました。ゼロデータ保持（ZDR）を守ったまま、複数のリクエストにまたがる高度な不正利用を検出で…</description>
-    </item>
-    <item>
-      <title>OpenAI「OpenWorks」始動 米国の小規模事業者に無料AI伴走支援、パートナーに月最大8,000ドル</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1574574272322601153</link>
-      <guid isPermaLink="false">afnjp-1574574272322601153</guid>
-      <pubDate>Mon, 23 Nov 2026 23:56:00 GMT</pubDate>
-      <category>open-ai</category>
-      <description>OpenAIは、米国の小規模事業者に無料で実践的なAI支援を届けるプログラム「OpenWorks」を公開しました。地域ごとに「OpenWorks Partner」と呼ぶ支援者のネットワークをつくり、専属パートナーが1対1で事業者のAI活用を手伝います。現在は…</description>
     </item>
   </channel>
 </rss>
