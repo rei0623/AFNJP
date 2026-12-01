@@ -1,8 +1,107 @@
 {
-  "generated_at": "2026-12-01T10:17:36.470Z",
+  "generated_at": "2026-12-01T11:17:37.860Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1577270272879493221",
+      "title": "Cursorが「Grok Build」へ改称、SpaceXSIがAIコーディング製品群を統合",
+      "channel": "cursor",
+      "category": "その他",
+      "date": "2026-12-01T10:28:57.319Z",
+      "excerpt": "2026年11月30日（現地時間）、SpaceX傘下のAI部門であるSpaceX Super Intelligence（旧xAI、以下SpaceXSI）は、AIコードエディタ「Cursor」を「Grok Build」へ改称し、自社のAIコーディング製品群を同…",
+      "lead": "2026年11月30日（現地時間）、SpaceX傘下のAI部門であるSpaceX Super Intelligence（旧xAI、以下SpaceXSI）は、AIコードエディタ「Cursor」を「Grok Build」へ改称し、自社のAIコーディング製品群を同ブランドに統合すると発表しました。2026年8月に完了したSpaceXによるCursor買収を受けたチーム統合およびブランド再編の一環であり、エージェント操作基盤の全面刷新やターミナル向けツールの強化もあわせて明らかにされています。",
+      "headings": [
+        "買収後のブランド再編と製品体系の整理",
+        "アーキテクチャ刷新と主要機能",
+        "既存ユーザーへの影響と運用上の注意点"
+      ],
+      "source_url": "https://grok.com/news/cursor-is-now-grok-build",
+      "source_urls": [
+        "https://grok.com/news/cursor-is-now-grok-build"
+      ],
+      "source_label": "grok.com",
+      "cover": "assets/posts/1577270272879493221.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416106151585644636/threads/1577270272879493221",
+      "first_seen": "2026-12-01T10:28:57.319Z",
+      "kind": "business",
+      "kind_confidence": 0.76
+    },
+    {
+      "id": "1577270073448464514",
+      "title": "Anthropic、並列スレッド実行対応の新「Claude projects」ベータ版をTeam・Enterprise向けに提供開始",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-01T10:28:09.771Z",
+      "excerpt": "Anthropicは2026年11月30日、刷新された「Claude projects（プロジェクト）」のベータ版をTeamおよびEnterpriseプラン向けに提供開始しました。1つの会話から複数の作業スレッドを並列実行できる仕組みとなり、リサーチから複数…",
+      "lead": "Anthropicは2026年11月30日、刷新された「Claude projects（プロジェクト）」のベータ版をTeamおよびEnterpriseプラン向けに提供開始しました。1つの会話から複数の作業スレッドを並列実行できる仕組みとなり、リサーチから複数リポジトリのコード改修までを一元管理できます。",
+      "headings": [
+        "コーディネーターによる並列実行とメモリ引き継ぎ",
+        "主な活用例と既存プロジェクトの扱い",
+        "管理制御と導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-projects-beta-on-team-and-enterprise"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1577270073448464514.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1577270073448464514",
+      "first_seen": "2026-12-01T10:28:09.771Z",
+      "kind": "feature",
+      "kind_confidence": 0.98
+    },
+    {
+      "id": "1577269644505391214",
+      "title": "OpenAI、超知能の能力制限と共通安全基準を提案",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-01T10:26:27.503Z",
+      "excerpt": "OpenAIは2026年11月30日、サム・アルトマンCEOおよびグレッグ・ブロックマン社長らとの連名で声明「People must remain in control of the future」を公開しました。AIは人類のエンパワーメントを最大化し、人間…",
+      "lead": "OpenAIは2026年11月30日、サム・アルトマンCEOおよびグレッグ・ブロックマン社長らとの連名で声明「People must remain in control of the future」を公開しました。AIは人類のエンパワーメントを最大化し、人間が未来の主導権を握り続けるべきであるという基本理念を示し、超知能（スーパーインテリジェンス）の能力に対する上限設定と、業界全体での共通安全基準の策定を呼びかけています。",
+      "headings": [
+        "提案された2つの原則と「パープレキシティ」による評価",
+        "背景にある3つの視点と9月の学習一時停止",
+        "業界への影響と課題",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source_urls": [
+        "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1577269644505391214.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577269644505391214",
+      "first_seen": "2026-12-01T10:26:27.503Z",
+      "kind": "policy",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1577269534753030225",
+      "title": "GitHub Copilot、複数AIエージェント連携でコードレビューを刷新し「Max」階層を新設",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-01T10:26:01.336Z",
+      "excerpt": "GitHubは2026年11月30日、GitHub Copilotのコードレビュー機能に、独立した複数のAIエージェントと異なるモデルを組み合わせる新アーキテクチャを導入したと発表しました。既存の「Lite」「Balanced」階層を再構築するとともに、重要…",
+      "lead": "GitHubは2026年11月30日、GitHub Copilotのコードレビュー機能に、独立した複数のAIエージェントと異なるモデルを組み合わせる新アーキテクチャを導入したと発表しました。既存の「Lite」「Balanced」階層を再構築するとともに、重要度の高いプルリクエスト向けの新階層「Max」を追加しています。",
+      "headings": [
+        "複数エージェントと異種モデルで盲点を補完",
+        "投票とエージェント集約によるノイズ削減",
+        "3階層の特徴と実運用における効果",
+        "今後の展望"
+      ],
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source_urls": [
+        "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      ],
+      "source_label": "github.blog",
+      "cover": "assets/posts/1577269534753030225.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577269534753030225",
+      "first_seen": "2026-12-01T10:26:01.336Z",
+      "kind": "feature",
+      "kind_confidence": 0.94
+    },
     {
       "id": "1577006932420726855",
       "title": "Ai2、完全オープンな小型ハイブリッド言語モデル群「Olmicro」を公開",
@@ -201,105 +300,6 @@
       "first_seen": "2026-11-28T02:59:37.559Z",
       "kind": "feature",
       "kind_confidence": 1
-    },
-    {
-      "id": "1575838185764946091",
-      "title": "Moonshot AI、研究支援プログラム「Kimi for Science」を開始",
-      "channel": "kimi",
-      "category": "その他",
-      "date": "2026-11-27T11:38:21.144Z",
-      "excerpt": "Moonshot AIは、科学研究におけるAI活用を後押しする支援プログラム「Kimi for Science」の募集を開始しました。採択された研究者やチームに対し、最大2万ドル相当（約70億トークン）のKimi APIクレジットや技術支援、新モデルへの早期…",
-      "lead": "Moonshot AIは、科学研究におけるAI活用を後押しする支援プログラム「Kimi for Science」の募集を開始しました。採択された研究者やチームに対し、最大2万ドル相当（約70億トークン）のKimi APIクレジットや技術支援、新モデルへの早期アクセスを提供します。第1期（ファーストコホート）の応募締切は12月8日となっており、今後も順次追加の募集が予定されています。",
-      "headings": [
-        "プログラムの支援内容と仕組み",
-        "応募プロセスと求められる要件",
-        "背景と研究現場への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://www.kimi.ai/news/kimi-for-science-program",
-      "source_urls": [
-        "https://www.kimi.ai/news/kimi-for-science-program"
-      ],
-      "source_label": "kimi.ai",
-      "cover": "assets/posts/1575838185764946091.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417459869341978704/threads/1575838185764946091",
-      "first_seen": "2026-11-27T11:38:21.144Z",
-      "kind": "business",
-      "kind_confidence": 0.21
-    },
-    {
-      "id": "1575151157423243364",
-      "title": "Cloudflare「Search for Agents」発表、トグル1つでサイトをAIエージェント向け検索エンドポイント化",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-11-25T14:08:20.823Z",
-      "excerpt": "Cloudflareは2026年11月25日、Webサイトの検索機能をAIエージェント向けに自動で公開する新機能「Search for Agents」を発表しました。ダッシュボードのトグルを1つ切り替えるだけで、サイトのクロールとインデックス作成、エージェン…",
-      "lead": "Cloudflareは2026年11月25日、Webサイトの検索機能をAIエージェント向けに自動で公開する新機能「Search for Agents」を発表しました。ダッシュボードのトグルを1つ切り替えるだけで、サイトのクロールとインデックス作成、エージェントが見つけられる検索エンドポイントの公開までが自動で行われます。Freeプランを含む全顧客が利用できます（制限あり）。",
-      "headings": [
-        "何が変わるのか",
-        "技術的な仕組み",
-        "実例と影響",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.cloudflare.com/search-for-agents/",
-      "source_urls": [
-        "https://blog.cloudflare.com/search-for-agents/"
-      ],
-      "source_label": "blog.cloudflare.com",
-      "cover": "assets/posts/1575151157423243364.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1575151157423243364",
-      "first_seen": "2026-11-25T14:08:20.823Z",
-      "kind": "feature",
-      "kind_confidence": 0.81
-    },
-    {
-      "id": "1575147627283095675",
-      "title": "Sakana AIが300億パラメータの思考モデル「Sakana Namazu Small」を発表",
-      "channel": "sakana-ai",
-      "category": "日本国内",
-      "date": "2026-11-25T13:54:19.172Z",
-      "excerpt": "Sakana AIは2026年11月25日、NVIDIAのオープンモデルであるNVIDIA Nemotron 3 Nanoの事前学習ベースモデルをもとに、継続事前学習から事後学習までを自社で行った300億パラメータの大規模言語モデル「Sakana Namaz…",
-      "lead": "Sakana AIは2026年11月25日、NVIDIAのオープンモデルであるNVIDIA Nemotron 3 Nanoの事前学習ベースモデルをもとに、継続事前学習から事後学習までを自社で行った300億パラメータの大規模言語モデル「Sakana Namazu Small」を発表しました。手元の環境で動かせる小型モデルとして設計されており、オンプレミス提供の詳細は12月前半に案内される予定です。",
-      "headings": [
-        "技術的詳細と特徴",
-        "評価結果と背景",
-        "今後の展望"
-      ],
-      "source_url": "https://sakana.ai/namazu-small/",
-      "source_urls": [
-        "https://sakana.ai/namazu-small/"
-      ],
-      "source_label": "sakana.ai",
-      "cover": "assets/posts/1575147627283095675.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1575147627283095675",
-      "first_seen": "2026-11-25T13:54:19.172Z",
-      "kind": "model",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1574931303630118963",
-      "title": "Anthropic、ClaudeのArtifactsをMac・Windows向けデスクトップアプリ化する「Install as app」をベータ提供開始",
-      "channel": "anthropic",
-      "category": "Anthropic",
-      "date": "2026-11-24T23:34:43.594Z",
-      "excerpt": "Anthropicは2026年11月24日、Claudeの「Artifacts（アーティファクト）」をMacおよびWindows向けの独立したデスクトップアプリとして作成・実行・共有できる新機能「Install as app」のベータ提供を開始しました。",
-      "lead": "Anthropicは2026年11月24日、Claudeの「Artifacts（アーティファクト）」をMacおよびWindows向けの独立したデスクトップアプリとして作成・実行・共有できる新機能「Install as app」のベータ提供を開始しました。",
-      "headings": [
-        "技術的詳細と仕組み",
-        "セキュリティ設計と3段階の権限管理",
-        "背景と実務への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/install-as-app",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/install-as-app"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1574931303630118963.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1574931303630118963",
-      "first_seen": "2026-11-24T23:34:43.594Z",
-      "kind": "feature",
-      "kind_confidence": 0.99
     }
   ]
 }
