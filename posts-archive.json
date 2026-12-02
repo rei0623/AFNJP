@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-02T03:17:33.059Z",
+  "generated_at": "2026-12-02T04:17:36.214Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 630,
+  "count": 631,
   "posts": [
+    {
+      "id": "1577529057090871316",
+      "title": "Sakana AI、公式モバイルアプリ「Sakana AIアプリ」を日米など8カ国・地域で無料公開",
+      "channel": "sakana-ai",
+      "category": "日本国内",
+      "date": "2026-12-02T03:37:16.283Z",
+      "excerpt": "Sakana AIは2026年12月2日、公式モバイルアプリ「Sakana AIアプリ」をApp StoreおよびGoogle Playで公開しました。これまでWebブラウザ向けに提供してきたAIチャットサービス「Sakana Chat」の機能をスマートフォ…",
+      "lead": "Sakana AIは2026年12月2日、公式モバイルアプリ「Sakana AIアプリ」をApp StoreおよびGoogle Playで公開しました。これまでWebブラウザ向けに提供してきたAIチャットサービス「Sakana Chat」の機能をスマートフォンへ展開するもので、ダウンロードおよび現行機能は無料で利用できます。日本や米国を含む8カ国・地域を対象に提供を開始しており、今後は未発表の新モデル「Sakana Sawara」の搭載や有料プランの導入も予定されています。",
+      "headings": [
+        "アプリの仕様と導入プロセス",
+        "モバイル展開の背景とモデル戦略",
+        "ユーザーおよび市場への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://sakana.ai/sakana-ai-app/",
+      "source_urls": [
+        "https://sakana.ai/sakana-ai-app/"
+      ],
+      "source_label": "sakana.ai",
+      "cover": "assets/posts/1577529057090871316.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1577529057090871316",
+      "first_seen": "2026-12-02T03:37:16.283Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1577270272879493221",
       "title": "Cursorが「Grok Build」へ改称、SpaceXSIがAIコーディング製品群を統合",

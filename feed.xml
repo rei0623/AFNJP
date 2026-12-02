@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:28:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:37:16 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sakana AI、公式モバイルアプリ「Sakana AIアプリ」を日米など8カ国・地域で無料公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1577529057090871316</link>
+      <guid isPermaLink="false">afnjp-1577529057090871316</guid>
+      <pubDate>Wed, 02 Dec 2026 03:37:16 GMT</pubDate>
+      <category>sakana-ai</category>
+      <description>Sakana AIは2026年12月2日、公式モバイルアプリ「Sakana AIアプリ」をApp StoreおよびGoogle Playで公開しました。これまでWebブラウザ向けに提供してきたAIチャットサービス「Sakana Chat」の機能をスマートフォ…</description>
+    </item>
     <item>
       <title>Cursorが「Grok Build」へ改称、SpaceXSIがAIコーディング製品群を統合</title>
       <link>https://discord.com/channels/1415350002255007784/1416106151585644636/threads/1577270272879493221</link>
@@ -94,14 +102,6 @@
       <pubDate>Mon, 30 Nov 2026 02:58:58 GMT</pubDate>
       <category>sakana-ai</category>
       <description>Sakana AI株式会社は2026年11月27日、防衛およびインテリジェンス領域に特化した専門子会社「Sakana Defense株式会社（英語表記：Sakana Defense K.K.）」を設立したと発表しました。同領域に不可欠な高度な開発力と厳格な情…</description>
-    </item>
-    <item>
-      <title>Cohere、動画検索機能「Video Intelligence」をCompassでプレビュー公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1576070031853486160</link>
-      <guid isPermaLink="false">afnjp-1576070031853486160</guid>
-      <pubDate>Sat, 28 Nov 2026 02:59:37 GMT</pubDate>
-      <category>その他</category>
-      <description>Cohereは2026年11月16日、エンタープライズ検索基盤「Compass」の新機能として「Video Intelligence」のプレビュー提供を発表しました。会議録画や研修動画、メディアアーカイブなどから質問に該当する正確な瞬間をタイムスタンプ付きで…</description>
     </item>
   </channel>
 </rss>
