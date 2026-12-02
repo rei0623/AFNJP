@@ -1,8 +1,81 @@
 {
-  "generated_at": "2026-12-02T14:17:46.590Z",
+  "generated_at": "2026-12-02T15:17:36.062Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1577701332377280735",
+      "title": "OpenAI、自律型アシスタント「dots」をChatGPT Plusへ世界展開",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-02T15:01:49.912Z",
+      "excerpt": "2026年12月2日、OpenAIは継続的なタスクを先回りして処理するパーソナルアシスタント機能「dots」を、世界中のChatGPT Plusユーザーへ提供開始したと発表しました。あわせてEEA（欧州経済領域）、英国、スイスへの対応拡大や、ChatGPT …",
+      "lead": "2026年12月2日、OpenAIは継続的なタスクを先回りして処理するパーソナルアシスタント機能「dots」を、世界中のChatGPT Plusユーザーへ提供開始したと発表しました。あわせてEEA（欧州経済領域）、英国、スイスへの対応拡大や、ChatGPT Enterpriseでの標準有効化、決済機能「ChatGPT Wallet」の導入なども明らかにしています。",
+      "headings": [
+        "クラウドPC連携とモデル刷新による自律動作の進化",
+        "マルチチャネル対応と1万超の外部サービス連携",
+        "企業導入の広がりと運用上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "source_urls": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1577701332377280735.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577701332377280735",
+      "first_seen": "2026-12-02T15:01:49.912Z",
+      "kind": "feature",
+      "kind_confidence": 0.98
+    },
+    {
+      "id": "1577693981100351630",
+      "title": "Anthropic、AWS AI Factories経由でClaudeのオンプレミス提供を開始",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-02T14:32:37.231Z",
+      "excerpt": "Anthropicは2026年12月2日、AWS AI Factoriesを通じて同社の大規模言語モデル「Claude」を企業の自社データセンター内で稼働させるオンプレミス提供を開始したと発表しました。顧客は物理設備と電力を提供するだけで、AWSが構築・運用…",
+      "lead": "Anthropicは2026年12月2日、AWS AI Factoriesを通じて同社の大規模言語モデル「Claude」を企業の自社データセンター内で稼働させるオンプレミス提供を開始したと発表しました。顧客は物理設備と電力を提供するだけで、AWSが構築・運用する専用インフラ上のAmazon Bedrockから最新のClaudeモデルを利用できます。入力プロンプトや出力データを外部クラウドに出さず、厳格な規制やデータ主権の要件を満たす環境で最先端AIを活用できる点が大きな特徴です。",
+      "headings": [
+        "AWS AI FactoriesとBedrockによるオンプレミス構成",
+        "規制産業とデータ主権の課題への対応",
+        "金融・法務分野での期待と導入上の留意点"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1577693981100351630.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1577693981100351630",
+      "first_seen": "2026-12-02T14:32:37.231Z",
+      "kind": "feature",
+      "kind_confidence": 0.76
+    },
+    {
+      "id": "1577693690170974379",
+      "title": "Anthropic、AWS上で自律型AIを運用する「Claude Managed Agents for Amazon Bedrock」を公開",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-02T14:31:27.868Z",
+      "excerpt": "Anthropicは2026年12月2日、Amazon Bedrock上で自律型AIエージェントを構築・運用できる「Claude Managed Agents for Amazon Bedrock」のパブリックプレビュー提供を開始したと発表しました。AWSが…",
+      "lead": "Anthropicは2026年12月2日、Amazon Bedrock上で自律型AIエージェントを構築・運用できる「Claude Managed Agents for Amazon Bedrock」のパブリックプレビュー提供を開始したと発表しました。AWSがインフラ運用とデータ処理を担うことで、企業は既存のAWSガバナンスやセキュリティ統制を維持したまま、長時間稼働する複雑な業務エージェントを本番環境へ導入できるようになります。",
+      "headings": [
+        "Claudeに最適化されたハーネスとAWSネイティブな実行基盤",
+        "複雑な長時間業務への適用と先行企業の検証成果",
+        "デプロイ方式の使い分けと料金体系"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-managed-agents-for-amazon-bedrock"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1577693690170974379.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1577693690170974379",
+      "first_seen": "2026-12-02T14:31:27.868Z",
+      "kind": "tool",
+      "kind_confidence": 0.81
+    },
     {
       "id": "1577529057090871316",
       "title": "Sakana AI、公式モバイルアプリ「Sakana AIアプリ」を日米など8カ国・地域で無料公開",
@@ -225,81 +298,6 @@
       "first_seen": "2026-11-30T17:00:41.125Z",
       "kind": "feature",
       "kind_confidence": 0.9
-    },
-    {
-      "id": "1577006316721934506",
-      "title": "Anthropic、AWS GovCloud (US)で「Claude Mythos 5.2」を提供開始",
-      "channel": "anthropic",
-      "category": "Anthropic",
-      "date": "2026-11-30T17:00:05.267Z",
-      "excerpt": "Anthropicは2026年11月30日、審査を通過した米国公共部門のセキュリティチーム向けに、「Claude Mythos 5.2」「Claude Opus 5.5」「Claude Sonnet 5.5」をAWS GovCloud (US)のAmazon…",
-      "lead": "Anthropicは2026年11月30日、審査を通過した米国公共部門のセキュリティチーム向けに、「Claude Mythos 5.2」「Claude Opus 5.5」「Claude Sonnet 5.5」をAWS GovCloud (US)のAmazon Bedrock経由で提供開始したと発表しました。同社で最も高度なサイバーセキュリティモデルであるMythosがAWS GovCloud (US)で利用可能になるのは初であり、ITAR（米国国際武器取引規則）対象のワークロードに適用できる初のリージョンとなります。",
-      "headings": [
-        "技術的特徴とシステム横断の脆弱性検出",
-        "先行プログラムで実証された検出実績",
-        "アクセス制限と「検証ボトルネック」の課題",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/claude-mythos-5-2-in-aws-govcloud"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1577006316721934506.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1577006316721934506",
-      "first_seen": "2026-11-30T17:00:05.267Z",
-      "kind": "model",
-      "kind_confidence": 0.57
-    },
-    {
-      "id": "1577006143904157756",
-      "title": "Mistral AI、画像・動画・多言語テキストを統合する軽量埋め込みモデル「Clipstral」を公開",
-      "channel": "mistral-ai",
-      "category": "その他",
-      "date": "2026-11-30T16:59:24.064Z",
-      "excerpt": "Mistral AIは2026年11月30日、画像、動画、多言語テキストを単一の埋め込み空間へ統合するオープンウェイトモデル「Mistral Multimodal Embed（通称：Clipstral）」を発表しました。パラメータ数は約1.2B（12.4億）…",
-      "lead": "Mistral AIは2026年11月30日、画像、動画、多言語テキストを単一の埋め込み空間へ統合するオープンウェイトモデル「Mistral Multimodal Embed（通称：Clipstral）」を発表しました。パラメータ数は約1.2B（12.4億）と軽量でありながら、4B以下のオープンウェイトモデルの中で画像・動画検索において最高水準の性能を記録しています。モデルの重み、推論コード、技術レポートはApache 2.0ライセンスのもとHugging Faceで公開されました。",
-      "headings": [
-        "技術的詳細：3つのエンコーダ構成と実運用向けの設計",
-        "ベンチマーク結果と既存モデルとの比較",
-        "企業・開発者への影響と導入時の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "source_urls": [
-        "https://mistral.ai/news/mistral-multimodal-embed/"
-      ],
-      "source_label": "mistral.ai",
-      "cover": "assets/posts/1577006143904157756.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1460897850354438283/threads/1577006143904157756",
-      "first_seen": "2026-11-30T16:59:24.064Z",
-      "kind": "model",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1576794645705392219",
-      "title": "Sakana AI、防衛・インテリジェンス特化の子会社「Sakana Defense」を設立",
-      "channel": "sakana-ai",
-      "category": "日本国内",
-      "date": "2026-11-30T02:58:58.964Z",
-      "excerpt": "Sakana AI株式会社は2026年11月27日、防衛およびインテリジェンス領域に特化した専門子会社「Sakana Defense株式会社（英語表記：Sakana Defense K.K.）」を設立したと発表しました。同領域に不可欠な高度な開発力と厳格な情…",
-      "lead": "Sakana AI株式会社は2026年11月27日、防衛およびインテリジェンス領域に特化した専門子会社「Sakana Defense株式会社（英語表記：Sakana Defense K.K.）」を設立したと発表しました。同領域に不可欠な高度な開発力と厳格な情報保全体制を整備し、防衛・インテリジェンス分野を主軸事業のひとつとして抜本的に強化する狙いです。新会社の代表取締役社長・CEOにはSakana AI共同創業者・社長の伊藤錬氏が、取締役COOには同社防衛事業本部長の佐藤元紀氏が就任しています。",
-      "headings": [
-        "設立の背景とAI主権の重要性",
-        "技術的強みと防衛省・防衛装備庁での実績",
-        "分社化によるガバナンス強化と業界への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://sakana.ai/sakana-defense/",
-      "source_urls": [
-        "https://sakana.ai/sakana-defense/"
-      ],
-      "source_label": "sakana.ai",
-      "cover": "assets/posts/1576794645705392219.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1576794645705392219",
-      "first_seen": "2026-11-30T02:58:58.964Z",
-      "kind": "business",
-      "kind_confidence": 1
     }
   ]
 }

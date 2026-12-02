@@ -1,9 +1,82 @@
 {
-  "generated_at": "2026-12-02T14:17:46.582Z",
+  "generated_at": "2026-12-02T15:17:36.058Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 631,
+  "count": 634,
   "posts": [
+    {
+      "id": "1577701332377280735",
+      "title": "OpenAI、自律型アシスタント「dots」をChatGPT Plusへ世界展開",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-02T15:01:49.912Z",
+      "excerpt": "2026年12月2日、OpenAIは継続的なタスクを先回りして処理するパーソナルアシスタント機能「dots」を、世界中のChatGPT Plusユーザーへ提供開始したと発表しました。あわせてEEA（欧州経済領域）、英国、スイスへの対応拡大や、ChatGPT …",
+      "lead": "2026年12月2日、OpenAIは継続的なタスクを先回りして処理するパーソナルアシスタント機能「dots」を、世界中のChatGPT Plusユーザーへ提供開始したと発表しました。あわせてEEA（欧州経済領域）、英国、スイスへの対応拡大や、ChatGPT Enterpriseでの標準有効化、決済機能「ChatGPT Wallet」の導入なども明らかにしています。",
+      "headings": [
+        "クラウドPC連携とモデル刷新による自律動作の進化",
+        "マルチチャネル対応と1万超の外部サービス連携",
+        "企業導入の広がりと運用上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "source_urls": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1577701332377280735.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577701332377280735",
+      "first_seen": "2026-12-02T15:01:49.912Z",
+      "kind": "feature",
+      "kind_confidence": 0.98
+    },
+    {
+      "id": "1577693981100351630",
+      "title": "Anthropic、AWS AI Factories経由でClaudeのオンプレミス提供を開始",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-02T14:32:37.231Z",
+      "excerpt": "Anthropicは2026年12月2日、AWS AI Factoriesを通じて同社の大規模言語モデル「Claude」を企業の自社データセンター内で稼働させるオンプレミス提供を開始したと発表しました。顧客は物理設備と電力を提供するだけで、AWSが構築・運用…",
+      "lead": "Anthropicは2026年12月2日、AWS AI Factoriesを通じて同社の大規模言語モデル「Claude」を企業の自社データセンター内で稼働させるオンプレミス提供を開始したと発表しました。顧客は物理設備と電力を提供するだけで、AWSが構築・運用する専用インフラ上のAmazon Bedrockから最新のClaudeモデルを利用できます。入力プロンプトや出力データを外部クラウドに出さず、厳格な規制やデータ主権の要件を満たす環境で最先端AIを活用できる点が大きな特徴です。",
+      "headings": [
+        "AWS AI FactoriesとBedrockによるオンプレミス構成",
+        "規制産業とデータ主権の課題への対応",
+        "金融・法務分野での期待と導入上の留意点"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1577693981100351630.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1577693981100351630",
+      "first_seen": "2026-12-02T14:32:37.231Z",
+      "kind": "feature",
+      "kind_confidence": 0.76
+    },
+    {
+      "id": "1577693690170974379",
+      "title": "Anthropic、AWS上で自律型AIを運用する「Claude Managed Agents for Amazon Bedrock」を公開",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-02T14:31:27.868Z",
+      "excerpt": "Anthropicは2026年12月2日、Amazon Bedrock上で自律型AIエージェントを構築・運用できる「Claude Managed Agents for Amazon Bedrock」のパブリックプレビュー提供を開始したと発表しました。AWSが…",
+      "lead": "Anthropicは2026年12月2日、Amazon Bedrock上で自律型AIエージェントを構築・運用できる「Claude Managed Agents for Amazon Bedrock」のパブリックプレビュー提供を開始したと発表しました。AWSがインフラ運用とデータ処理を担うことで、企業は既存のAWSガバナンスやセキュリティ統制を維持したまま、長時間稼働する複雑な業務エージェントを本番環境へ導入できるようになります。",
+      "headings": [
+        "Claudeに最適化されたハーネスとAWSネイティブな実行基盤",
+        "複雑な長時間業務への適用と先行企業の検証成果",
+        "デプロイ方式の使い分けと料金体系"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-managed-agents-for-amazon-bedrock"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1577693690170974379.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1577693690170974379",
+      "first_seen": "2026-12-02T14:31:27.868Z",
+      "kind": "tool",
+      "kind_confidence": 0.81
+    },
     {
       "id": "1577529057090871316",
       "title": "Sakana AI、公式モバイルアプリ「Sakana AIアプリ」を日米など8カ国・地域で無料公開",
