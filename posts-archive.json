@@ -1,9 +1,134 @@
 {
-  "generated_at": "2026-12-02T23:17:37.965Z",
+  "generated_at": "2026-12-03T00:17:44.772Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 634,
+  "count": 639,
   "posts": [
+    {
+      "id": "1577831813785849866",
+      "title": "OpenAIとSalesforceが提携拡大、ChatGPTとdotsにCRM業務を統合",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-02T23:40:19.104Z",
+      "excerpt": "2026年12月2日、OpenAIとSalesforceはパートナーシップの拡大を発表しました。営業・マーケティング・収益管理のワークフローをChatGPTおよび自律型AIエージェント「dots」に統合するほか、Salesforce全社へのChatGPT E…",
+      "lead": "2026年12月2日、OpenAIとSalesforceはパートナーシップの拡大を発表しました。営業・マーケティング・収益管理のワークフローをChatGPTおよび自律型AIエージェント「dots」に統合するほか、Salesforce全社へのChatGPT EnterpriseとCodexの導入、音声AIやセキュリティ領域での連携を強化します。",
+      "headings": [
+        "自律エージェント「dots」と拡張プラグインによる業務統合",
+        "音声AIの拡大とセキュリティ・開発体制の強化",
+        "既存ガバナンスの維持と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "source_urls": [
+        "https://openai.com/index/expanding-our-salesforce-partnership/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1577831813785849866.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577831813785849866",
+      "first_seen": "2026-12-02T23:40:19.104Z",
+      "kind": "business",
+      "kind_confidence": 0.94
+    },
+    {
+      "id": "1577831103627268178",
+      "title": "Google、次世代リアルタイム音声モデル「Gemini 4 Live」と「Gemini 4 Live Translate」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-02T23:37:29.789Z",
+      "excerpt": "2026年12月2日（現地時間）、Googleはリアルタイム音声対話モデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表しました。前世代から応答遅延を大幅に削減しつつ、推論能力や翻訳精度、視覚理解を強化…",
+      "lead": "2026年12月2日（現地時間）、Googleはリアルタイム音声対話モデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表しました。前世代から応答遅延を大幅に削減しつつ、推論能力や翻訳精度、視覚理解を強化しており、音声AIの実用性を引き上げるアップデートとなっています。",
+      "headings": [
+        "技術的詳細",
+        "音声ライブラリと提供範囲",
+        "背景と業界への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1577831103627268178.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1577831103627268178",
+      "first_seen": "2026-12-02T23:37:29.789Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1577830954528018646",
+      "title": "Meta、Facebook DatingのInstagram連携を強化 AIアシスタントに音声対話や長期記憶も追加",
+      "channel": "meta",
+      "category": "Meta",
+      "date": "2026-12-02T23:36:54.241Z",
+      "excerpt": "Metaは2026年12月2日、Facebookアプリ内のマッチング機能「Facebook Dating」において、Instagramとの連携強化およびAIアシスタント機能の大幅なアップデートを発表しました。プロフィール作成の初期段階からInstagramの…",
+      "lead": "Metaは2026年12月2日、Facebookアプリ内のマッチング機能「Facebook Dating」において、Instagramとの連携強化およびAIアシスタント機能の大幅なアップデートを発表しました。プロフィール作成の初期段階からInstagramの写真や活動履歴を活用できるほか、AIアシスタントにクイズ、音声対話、長期記憶の3機能が追加されます。",
+      "headings": [
+        "Instagram連携によるプロフィール構築の効率化",
+        "Meta AIデートアシスタントの3つの新機能",
+        "プラットフォーム横断データの活用と無料モデルの維持",
+        "今後の展望"
+      ],
+      "source_url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
+      ],
+      "source_label": "about.fb.com",
+      "cover": "assets/posts/1577830954528018646.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1577830954528018646",
+      "first_seen": "2026-12-02T23:36:54.241Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1577830860198256771",
+      "title": "Microsoft、Ignite 2026でソブリン環境と製造現場向けのAzure Local新機能を発表",
+      "channel": "microsoft",
+      "category": "Microsoft",
+      "date": "2026-12-02T23:36:31.751Z",
+      "excerpt": "Microsoftは2026年12月2日、Microsoft Ignite 2026で発表したAzureの最新機能群を公開しました。規制産業のソブリンデータセンターから製造現場まで、通信制限下や切断環境（オフライン）を含め、データと運用の主導権を維持したまま…",
+      "lead": "Microsoftは2026年12月2日、Microsoft Ignite 2026で発表したAzureの最新機能群を公開しました。規制産業のソブリンデータセンターから製造現場まで、通信制限下や切断環境（オフライン）を含め、データと運用の主導権を維持したままAIを展開できる基盤を拡充しています。",
+      "headings": [
+        "ローカルAI基盤と機密計算の拡充",
+        "データ主権と運用独立性の強化",
+        "製造現場に向けた「フィジカルAI」の4要素",
+        "今後の展望"
+      ],
+      "source_url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "source_urls": [
+        "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
+      ],
+      "source_label": "azure.microsoft.com",
+      "cover": "assets/posts/1577830860198256771.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1577830860198256771",
+      "first_seen": "2026-12-02T23:36:31.751Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1577830588570664980",
+      "title": "Ai2、強化学習で進化したオープン視覚Webエージェント「MolmoWeb 2」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-02T23:35:26.990Z",
+      "excerpt": "Allen Institute for AI（Ai2）は2026年12月2日、複雑なWeb操作を自律的にこなすオープンな視覚Webエージェント群「MolmoWeb 2」を発表しました。コンパクトな4Bから高性能な27Bまでの3サイズで展開され、実サイト上での…",
+      "lead": "Allen Institute for AI（Ai2）は2026年12月2日、複雑なWeb操作を自律的にこなすオープンな視覚Webエージェント群「MolmoWeb 2」を発表しました。コンパクトな4Bから高性能な27Bまでの3サイズで展開され、実サイト上での強化学習（RL）と安全性学習を組み合わせることで、オープンな学習レシピを持つ従来モデルを上回り、一部のプロプライエタリモデルにも匹敵・凌駕する性能を達成しています。",
+      "headings": [
+        "非同期RLとデータ拡張による技術的ブレイクスルー",
+        "高いタスク達成率と堅牢な拒否性能",
+        "オープンな開発基盤としての意義と課題",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source_urls": [
+        "https://huggingface.co/blog/allenai/molmoweb2"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1577830588570664980.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577830588570664980",
+      "first_seen": "2026-12-02T23:35:26.990Z",
+      "kind": "model",
+      "kind_confidence": 0.85
+    },
     {
       "id": "1577701332377280735",
       "title": "OpenAI、自律型アシスタント「dots」をChatGPT Plusへ世界展開",

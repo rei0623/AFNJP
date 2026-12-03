@@ -5,8 +5,48 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:01:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:40:19 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAIとSalesforceが提携拡大、ChatGPTとdotsにCRM業務を統合</title>
+      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577831813785849866</link>
+      <guid isPermaLink="false">afnjp-1577831813785849866</guid>
+      <pubDate>Wed, 02 Dec 2026 23:40:19 GMT</pubDate>
+      <category>open-ai</category>
+      <description>2026年12月2日、OpenAIとSalesforceはパートナーシップの拡大を発表しました。営業・マーケティング・収益管理のワークフローをChatGPTおよび自律型AIエージェント「dots」に統合するほか、Salesforce全社へのChatGPT E…</description>
+    </item>
+    <item>
+      <title>Google、次世代リアルタイム音声モデル「Gemini 4 Live」と「Gemini 4 Live Translate」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1577831103627268178</link>
+      <guid isPermaLink="false">afnjp-1577831103627268178</guid>
+      <pubDate>Wed, 02 Dec 2026 23:37:29 GMT</pubDate>
+      <category>gemini</category>
+      <description>2026年12月2日（現地時間）、Googleはリアルタイム音声対話モデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表しました。前世代から応答遅延を大幅に削減しつつ、推論能力や翻訳精度、視覚理解を強化…</description>
+    </item>
+    <item>
+      <title>Meta、Facebook DatingのInstagram連携を強化 AIアシスタントに音声対話や長期記憶も追加</title>
+      <link>https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1577830954528018646</link>
+      <guid isPermaLink="false">afnjp-1577830954528018646</guid>
+      <pubDate>Wed, 02 Dec 2026 23:36:54 GMT</pubDate>
+      <category>meta</category>
+      <description>Metaは2026年12月2日、Facebookアプリ内のマッチング機能「Facebook Dating」において、Instagramとの連携強化およびAIアシスタント機能の大幅なアップデートを発表しました。プロフィール作成の初期段階からInstagramの…</description>
+    </item>
+    <item>
+      <title>Microsoft、Ignite 2026でソブリン環境と製造現場向けのAzure Local新機能を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1577830860198256771</link>
+      <guid isPermaLink="false">afnjp-1577830860198256771</guid>
+      <pubDate>Wed, 02 Dec 2026 23:36:31 GMT</pubDate>
+      <category>microsoft</category>
+      <description>Microsoftは2026年12月2日、Microsoft Ignite 2026で発表したAzureの最新機能群を公開しました。規制産業のソブリンデータセンターから製造現場まで、通信制限下や切断環境（オフライン）を含め、データと運用の主導権を維持したまま…</description>
+    </item>
+    <item>
+      <title>Ai2、強化学習で進化したオープン視覚Webエージェント「MolmoWeb 2」を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577830588570664980</link>
+      <guid isPermaLink="false">afnjp-1577830588570664980</guid>
+      <pubDate>Wed, 02 Dec 2026 23:35:26 GMT</pubDate>
+      <category>その他</category>
+      <description>Allen Institute for AI（Ai2）は2026年12月2日、複雑なWeb操作を自律的にこなすオープンな視覚Webエージェント群「MolmoWeb 2」を発表しました。コンパクトな4Bから高性能な27Bまでの3サイズで展開され、実サイト上での…</description>
+    </item>
     <item>
       <title>OpenAI、自律型アシスタント「dots」をChatGPT Plusへ世界展開</title>
       <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577701332377280735</link>
@@ -62,46 +102,6 @@
       <pubDate>Tue, 01 Dec 2026 10:26:27 GMT</pubDate>
       <category>open-ai</category>
       <description>OpenAIは2026年11月30日、サム・アルトマンCEOおよびグレッグ・ブロックマン社長らとの連名で声明「People must remain in control of the future」を公開しました。AIは人類のエンパワーメントを最大化し、人間…</description>
-    </item>
-    <item>
-      <title>GitHub Copilot、複数AIエージェント連携でコードレビューを刷新し「Max」階層を新設</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577269534753030225</link>
-      <guid isPermaLink="false">afnjp-1577269534753030225</guid>
-      <pubDate>Tue, 01 Dec 2026 10:26:01 GMT</pubDate>
-      <category>その他</category>
-      <description>GitHubは2026年11月30日、GitHub Copilotのコードレビュー機能に、独立した複数のAIエージェントと異なるモデルを組み合わせる新アーキテクチャを導入したと発表しました。既存の「Lite」「Balanced」階層を再構築するとともに、重要…</description>
-    </item>
-    <item>
-      <title>Ai2、完全オープンな小型ハイブリッド言語モデル群「Olmicro」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577006932420726855</link>
-      <guid isPermaLink="false">afnjp-1577006932420726855</guid>
-      <pubDate>Mon, 30 Nov 2026 17:02:32 GMT</pubDate>
-      <category>その他</category>
-      <description>Allen Institute for AI（Ai2）は2026年11月30日、2億7,500万（275M）から27億（2.7B）パラメータまでの5サイズで構成される完全オープンなベース言語モデル群「Olmicro」を公開しました。全モデルが最大64Kトーク…</description>
-    </item>
-    <item>
-      <title>IBM、文書構造化向け軽量VLM「Granite Docling V2」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577006755299197159</link>
-      <guid isPermaLink="false">afnjp-1577006755299197159</guid>
-      <pubDate>Mon, 30 Nov 2026 17:01:49 GMT</pubDate>
-      <category>その他</category>
-      <description>IBMのDoclingチームは2026年11月30日、文書のページ画像を単一ステップで構造化データへ変換するオープンな軽量視覚言語モデル（VLM）「Granite Docling V2」を公開しました。用途に応じて選べる2Bモデルと500Mモデルの2種類がA…</description>
-    </item>
-    <item>
-      <title>IBM、OCR不要で高速・軽量な視覚文書検索モデル「Granite Embedding Vision R2」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577006551963537518</link>
-      <guid isPermaLink="false">afnjp-1577006551963537518</guid>
-      <pubDate>Mon, 30 Nov 2026 17:01:01 GMT</pubDate>
-      <category>その他</category>
-      <description>IBM Graniteチームは2026年11月30日、OCR（光学文字認識）を使わずPDFなどのページ画像を直接検索できる748Mパラメータのマルチモーダル埋め込みモデル「Granite Embedding Vision R2」をApache 2.0ライセン…</description>
-    </item>
-    <item>
-      <title>Google、検索履歴を維持したまま生成AIの学習をオプトアウトできる新設定を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1577006467121152090</link>
-      <guid isPermaLink="false">afnjp-1577006467121152090</guid>
-      <pubDate>Mon, 30 Nov 2026 17:00:41 GMT</pubDate>
-      <category>google</category>
-      <description>Googleは2026年11月30日、ユーザーの「Search Services History（検索サービスの履歴）」に関する新たなデータ管理設定を導入すると発表しました。これにより、Google検索やマップ、ショッピングなどの履歴保存機能を有効にしたまま…</description>
     </item>
   </channel>
 </rss>

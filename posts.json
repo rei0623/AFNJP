@@ -1,8 +1,133 @@
 {
-  "generated_at": "2026-12-02T23:17:37.972Z",
+  "generated_at": "2026-12-03T00:17:44.779Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1577831813785849866",
+      "title": "OpenAIとSalesforceが提携拡大、ChatGPTとdotsにCRM業務を統合",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-02T23:40:19.104Z",
+      "excerpt": "2026年12月2日、OpenAIとSalesforceはパートナーシップの拡大を発表しました。営業・マーケティング・収益管理のワークフローをChatGPTおよび自律型AIエージェント「dots」に統合するほか、Salesforce全社へのChatGPT E…",
+      "lead": "2026年12月2日、OpenAIとSalesforceはパートナーシップの拡大を発表しました。営業・マーケティング・収益管理のワークフローをChatGPTおよび自律型AIエージェント「dots」に統合するほか、Salesforce全社へのChatGPT EnterpriseとCodexの導入、音声AIやセキュリティ領域での連携を強化します。",
+      "headings": [
+        "自律エージェント「dots」と拡張プラグインによる業務統合",
+        "音声AIの拡大とセキュリティ・開発体制の強化",
+        "既存ガバナンスの維持と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "source_urls": [
+        "https://openai.com/index/expanding-our-salesforce-partnership/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1577831813785849866.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577831813785849866",
+      "first_seen": "2026-12-02T23:40:19.104Z",
+      "kind": "business",
+      "kind_confidence": 0.94
+    },
+    {
+      "id": "1577831103627268178",
+      "title": "Google、次世代リアルタイム音声モデル「Gemini 4 Live」と「Gemini 4 Live Translate」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-02T23:37:29.789Z",
+      "excerpt": "2026年12月2日（現地時間）、Googleはリアルタイム音声対話モデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表しました。前世代から応答遅延を大幅に削減しつつ、推論能力や翻訳精度、視覚理解を強化…",
+      "lead": "2026年12月2日（現地時間）、Googleはリアルタイム音声対話モデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表しました。前世代から応答遅延を大幅に削減しつつ、推論能力や翻訳精度、視覚理解を強化しており、音声AIの実用性を引き上げるアップデートとなっています。",
+      "headings": [
+        "技術的詳細",
+        "音声ライブラリと提供範囲",
+        "背景と業界への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1577831103627268178.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1577831103627268178",
+      "first_seen": "2026-12-02T23:37:29.789Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1577830954528018646",
+      "title": "Meta、Facebook DatingのInstagram連携を強化 AIアシスタントに音声対話や長期記憶も追加",
+      "channel": "meta",
+      "category": "Meta",
+      "date": "2026-12-02T23:36:54.241Z",
+      "excerpt": "Metaは2026年12月2日、Facebookアプリ内のマッチング機能「Facebook Dating」において、Instagramとの連携強化およびAIアシスタント機能の大幅なアップデートを発表しました。プロフィール作成の初期段階からInstagramの…",
+      "lead": "Metaは2026年12月2日、Facebookアプリ内のマッチング機能「Facebook Dating」において、Instagramとの連携強化およびAIアシスタント機能の大幅なアップデートを発表しました。プロフィール作成の初期段階からInstagramの写真や活動履歴を活用できるほか、AIアシスタントにクイズ、音声対話、長期記憶の3機能が追加されます。",
+      "headings": [
+        "Instagram連携によるプロフィール構築の効率化",
+        "Meta AIデートアシスタントの3つの新機能",
+        "プラットフォーム横断データの活用と無料モデルの維持",
+        "今後の展望"
+      ],
+      "source_url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
+      ],
+      "source_label": "about.fb.com",
+      "cover": "assets/posts/1577830954528018646.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1577830954528018646",
+      "first_seen": "2026-12-02T23:36:54.241Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1577830860198256771",
+      "title": "Microsoft、Ignite 2026でソブリン環境と製造現場向けのAzure Local新機能を発表",
+      "channel": "microsoft",
+      "category": "Microsoft",
+      "date": "2026-12-02T23:36:31.751Z",
+      "excerpt": "Microsoftは2026年12月2日、Microsoft Ignite 2026で発表したAzureの最新機能群を公開しました。規制産業のソブリンデータセンターから製造現場まで、通信制限下や切断環境（オフライン）を含め、データと運用の主導権を維持したまま…",
+      "lead": "Microsoftは2026年12月2日、Microsoft Ignite 2026で発表したAzureの最新機能群を公開しました。規制産業のソブリンデータセンターから製造現場まで、通信制限下や切断環境（オフライン）を含め、データと運用の主導権を維持したままAIを展開できる基盤を拡充しています。",
+      "headings": [
+        "ローカルAI基盤と機密計算の拡充",
+        "データ主権と運用独立性の強化",
+        "製造現場に向けた「フィジカルAI」の4要素",
+        "今後の展望"
+      ],
+      "source_url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "source_urls": [
+        "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
+      ],
+      "source_label": "azure.microsoft.com",
+      "cover": "assets/posts/1577830860198256771.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1577830860198256771",
+      "first_seen": "2026-12-02T23:36:31.751Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1577830588570664980",
+      "title": "Ai2、強化学習で進化したオープン視覚Webエージェント「MolmoWeb 2」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-02T23:35:26.990Z",
+      "excerpt": "Allen Institute for AI（Ai2）は2026年12月2日、複雑なWeb操作を自律的にこなすオープンな視覚Webエージェント群「MolmoWeb 2」を発表しました。コンパクトな4Bから高性能な27Bまでの3サイズで展開され、実サイト上での…",
+      "lead": "Allen Institute for AI（Ai2）は2026年12月2日、複雑なWeb操作を自律的にこなすオープンな視覚Webエージェント群「MolmoWeb 2」を発表しました。コンパクトな4Bから高性能な27Bまでの3サイズで展開され、実サイト上での強化学習（RL）と安全性学習を組み合わせることで、オープンな学習レシピを持つ従来モデルを上回り、一部のプロプライエタリモデルにも匹敵・凌駕する性能を達成しています。",
+      "headings": [
+        "非同期RLとデータ拡張による技術的ブレイクスルー",
+        "高いタスク達成率と堅牢な拒否性能",
+        "オープンな開発基盤としての意義と課題",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source_urls": [
+        "https://huggingface.co/blog/allenai/molmoweb2"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1577830588570664980.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577830588570664980",
+      "first_seen": "2026-12-02T23:35:26.990Z",
+      "kind": "model",
+      "kind_confidence": 0.85
+    },
     {
       "id": "1577701332377280735",
       "title": "OpenAI、自律型アシスタント「dots」をChatGPT Plusへ世界展開",
@@ -174,130 +299,6 @@
       "first_seen": "2026-12-01T10:26:27.503Z",
       "kind": "policy",
       "kind_confidence": 1
-    },
-    {
-      "id": "1577269534753030225",
-      "title": "GitHub Copilot、複数AIエージェント連携でコードレビューを刷新し「Max」階層を新設",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-01T10:26:01.336Z",
-      "excerpt": "GitHubは2026年11月30日、GitHub Copilotのコードレビュー機能に、独立した複数のAIエージェントと異なるモデルを組み合わせる新アーキテクチャを導入したと発表しました。既存の「Lite」「Balanced」階層を再構築するとともに、重要…",
-      "lead": "GitHubは2026年11月30日、GitHub Copilotのコードレビュー機能に、独立した複数のAIエージェントと異なるモデルを組み合わせる新アーキテクチャを導入したと発表しました。既存の「Lite」「Balanced」階層を再構築するとともに、重要度の高いプルリクエスト向けの新階層「Max」を追加しています。",
-      "headings": [
-        "複数エージェントと異種モデルで盲点を補完",
-        "投票とエージェント集約によるノイズ削減",
-        "3階層の特徴と実運用における効果",
-        "今後の展望"
-      ],
-      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "source_urls": [
-        "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
-      ],
-      "source_label": "github.blog",
-      "cover": "assets/posts/1577269534753030225.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577269534753030225",
-      "first_seen": "2026-12-01T10:26:01.336Z",
-      "kind": "feature",
-      "kind_confidence": 0.94
-    },
-    {
-      "id": "1577006932420726855",
-      "title": "Ai2、完全オープンな小型ハイブリッド言語モデル群「Olmicro」を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-11-30T17:02:32.061Z",
-      "excerpt": "Allen Institute for AI（Ai2）は2026年11月30日、2億7,500万（275M）から27億（2.7B）パラメータまでの5サイズで構成される完全オープンなベース言語モデル群「Olmicro」を公開しました。全モデルが最大64Kトーク…",
-      "lead": "Allen Institute for AI（Ai2）は2026年11月30日、2億7,500万（275M）から27億（2.7B）パラメータまでの5サイズで構成される完全オープンなベース言語モデル群「Olmicro」を公開しました。全モデルが最大64Kトークンに対応し、重み、学習データ、コード、1,707個の中間チェックポイント、評価結果を全面公開しています。AIの透明性を高める全4回の公開シリーズ「Beyond the Model」の第1弾です。",
-      "headings": [
-        "ハイブリッド構造とメモリ効率",
-        "ベンチマーク性能と事後学習の可能性",
-        "背景と開発者・研究者への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://huggingface.co/blog/allenai/olmicro",
-      "source_urls": [
-        "https://huggingface.co/blog/allenai/olmicro"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1577006932420726855.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577006932420726855",
-      "first_seen": "2026-11-30T17:02:32.061Z",
-      "kind": "model",
-      "kind_confidence": 0.99
-    },
-    {
-      "id": "1577006755299197159",
-      "title": "IBM、文書構造化向け軽量VLM「Granite Docling V2」を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-11-30T17:01:49.832Z",
-      "excerpt": "IBMのDoclingチームは2026年11月30日、文書のページ画像を単一ステップで構造化データへ変換するオープンな軽量視覚言語モデル（VLM）「Granite Docling V2」を公開しました。用途に応じて選べる2Bモデルと500Mモデルの2種類がA…",
-      "lead": "IBMのDoclingチームは2026年11月30日、文書のページ画像を単一ステップで構造化データへ変換するオープンな軽量視覚言語モデル（VLM）「Granite Docling V2」を公開しました。用途に応じて選べる2Bモデルと500Mモデルの2種類がApache 2.0ライセンスで提供されており、高精度な文書解析と高速な処理の両立を図っています。",
-      "headings": [
-        "2Bと500Mの2モデル構成と技術的特徴",
-        "構造を保持するオープン形式「DocLang」",
-        "導入環境とエコシステムへの影響"
-      ],
-      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source_urls": [
-        "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1577006755299197159.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577006755299197159",
-      "first_seen": "2026-11-30T17:01:49.832Z",
-      "kind": "model",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1577006551963537518",
-      "title": "IBM、OCR不要で高速・軽量な視覚文書検索モデル「Granite Embedding Vision R2」を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-11-30T17:01:01.353Z",
-      "excerpt": "IBM Graniteチームは2026年11月30日、OCR（光学文字認識）を使わずPDFなどのページ画像を直接検索できる748Mパラメータのマルチモーダル埋め込みモデル「Granite Embedding Vision R2」をApache 2.0ライセン…",
-      "lead": "IBM Graniteチームは2026年11月30日、OCR（光学文字認識）を使わずPDFなどのページ画像を直接検索できる748Mパラメータのマルチモーダル埋め込みモデル「Granite Embedding Vision R2」をApache 2.0ライセンスで公開しました。1回の推論で単一ベクトルとマルチベクトルの双方を出力でき、比較対象20モデル中で最速のエンコード速度と最小のインデックス容量を実現しています。",
-      "headings": [
-        "技術的詳細：高速化と柔軟な検索の仕組み",
-        "背景と文脈：従来手法の課題と競合比較",
-        "影響と導入時の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
-      "source_urls": [
-        "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1577006551963537518.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577006551963537518",
-      "first_seen": "2026-11-30T17:01:01.353Z",
-      "kind": "model",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1577006467121152090",
-      "title": "Google、検索履歴を維持したまま生成AIの学習をオプトアウトできる新設定を発表",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-11-30T17:00:41.125Z",
-      "excerpt": "Googleは2026年11月30日、ユーザーの「Search Services History（検索サービスの履歴）」に関する新たなデータ管理設定を導入すると発表しました。これにより、Google検索やマップ、ショッピングなどの履歴保存機能を有効にしたまま…",
-      "lead": "Googleは2026年11月30日、ユーザーの「Search Services History（検索サービスの履歴）」に関する新たなデータ管理設定を導入すると発表しました。これにより、Google検索やマップ、ショッピングなどの履歴保存機能を有効にしたまま、今後のアクティビティを生成AIモデルの学習データとして利用されないよう個別にオプトアウトできるようになります。この新設定は、今後数カ月にわたりグローバルで順次展開される予定です。",
-      "headings": [
-        "新機能の概要と技術的な仕組み",
-        "プライバシー設定細分化の背景",
-        "ユーザーや企業への影響と注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source_urls": [
-        "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1577006467121152090.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1577006467121152090",
-      "first_seen": "2026-11-30T17:00:41.125Z",
-      "kind": "feature",
-      "kind_confidence": 0.9
     }
   ]
 }
