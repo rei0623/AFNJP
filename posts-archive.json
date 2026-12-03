@@ -1,9 +1,58 @@
 {
-  "generated_at": "2026-12-03T14:17:34.613Z",
+  "generated_at": "2026-12-03T15:17:32.515Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 641,
+  "count": 643,
   "posts": [
+    {
+      "id": "1578064493597163644",
+      "title": "NVIDIA、推論型AI「Alpamayo」を汎用ロボティクスへ拡張",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-03T15:04:54.294Z",
+      "excerpt": "NVIDIAは、自動運転車向けに展開してきた推論ベースAIプラットフォーム「Alpamayo」を、ヒューマノイドや産業車両、自律走行搬送ロボット（AMR）、四足歩行ロボットなどの多様なロボット領域へ拡張すると発表しました。20億パラメータの軽量VLA（視覚・…",
+      "lead": "NVIDIAは、自動運転車向けに展開してきた推論ベースAIプラットフォーム「Alpamayo」を、ヒューマノイドや産業車両、自律走行搬送ロボット（AMR）、四足歩行ロボットなどの多様なロボット領域へ拡張すると発表しました。20億パラメータの軽量VLA（視覚・言語・行動）モデルと適応学習レシピを公開し、屋内外の複雑な環境における自律ナビゲーションの実現を後押しします。",
+      "headings": [
+        "技術的詳細：20億パラメータのVLAモデルと適応レシピ",
+        "背景と文脈：乗用車から汎用ロボティクスへの展開",
+        "開発者・業界への影響と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "source_urls": [
+        "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
+      ],
+      "source_label": "developer.nvidia.com",
+      "cover": "assets/posts/1578064493597163644.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578064493597163644",
+      "first_seen": "2026-12-03T15:04:54.294Z",
+      "kind": "feature",
+      "kind_confidence": 0.59
+    },
+    {
+      "id": "1578059414391492749",
+      "title": "Meta、パーソナルAI専用ポケット端末「Muse Charm」を米国で発売",
+      "channel": "meta",
+      "category": "Meta",
+      "date": "2026-12-03T14:44:43.317Z",
+      "excerpt": "Metaは2026年12月3日、同社のパーソナルAIエージェント「Muse」専用に設計された初のハードウェア端末「Muse Charm」を、米国のMeta Lab店舗で販売開始したと発表しました。今週初めにMuse経由での販売が先行して始まっており、価格は2…",
+      "lead": "Metaは2026年12月3日、同社のパーソナルAIエージェント「Muse」専用に設計された初のハードウェア端末「Muse Charm」を、米国のMeta Lab店舗で販売開始したと発表しました。今週初めにMuse経由での販売が先行して始まっており、価格は299ドル、初回生産分は数量限定での提供となります。スマートフォンやPC、AIグラスが手元にない状況でも、音声や視覚情報を通じてAIへ迅速にタスクを委任できる新たなインターフェースとして位置付けられています。",
+      "headings": [
+        "ハードウェア仕様と技術的特徴",
+        "画面全体を使った体験設計と背景",
+        "市場への影響と課題",
+        "今後の展望"
+      ],
+      "source_url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+      ],
+      "source_label": "about.fb.com",
+      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1578059414391492749",
+      "first_seen": "2026-12-03T14:44:43.317Z",
+      "kind": "other",
+      "kind_confidence": 0.49
+    },
     {
       "id": "1578049129932922881",
       "title": "Mistral AI、物理基盤モデル「Mistral Crash Dynamics（Crashtral）」を発表",
