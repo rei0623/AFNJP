@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-03T08:17:33.948Z",
+  "generated_at": "2026-12-03T09:17:32.842Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1577974688141803521",
+      "title": "Tether AI Research、10億パラメータ未満で4B級に迫る端末向けVLM「VisionPsy2」を発表",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-03T09:08:03.005Z",
+      "excerpt": "Tether AI Research（Tether Data）は2026年12月3日、エッジデバイス向けの次世代軽量マルチモーダルモデルファミリー「VisionPsy2」を発表しました。フラッグシップの「VisionPsy2-850M」と超小型の「Visio…",
+      "lead": "Tether AI Research（Tether Data）は2026年12月3日、エッジデバイス向けの次世代軽量マルチモーダルモデルファミリー「VisionPsy2」を発表しました。フラッグシップの「VisionPsy2-850M」と超小型の「VisionPsy2-490M」の2モデルで構成され、Apache 2.0ライセンスでオープンウェイト公開されています。10億パラメータ未満の規模ながら、2B〜4Bクラスの視覚言語モデル（VLM）に匹敵または凌駕する性能を実現しています。",
+      "headings": [
+        "従来の枠を超えるベンチマーク性能と端末実行効率",
+        "事後学習パイプラインと構造的プルーニング技術",
+        "オンデバイスAIとローカルエージェントへの影響",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source_urls": [
+        "https://huggingface.co/blog/qvac/visionpsy2-blog"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1577974688141803521.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577974688141803521",
+      "first_seen": "2026-12-03T09:08:03.005Z",
+      "kind": "model",
+      "kind_confidence": 0.98
+    },
     {
       "id": "1577831813785849866",
       "title": "OpenAIとSalesforceが提携拡大、ChatGPTとdotsにCRM業務を統合",
@@ -274,31 +299,6 @@
       "first_seen": "2026-12-01T10:28:09.771Z",
       "kind": "feature",
       "kind_confidence": 0.98
-    },
-    {
-      "id": "1577269644505391214",
-      "title": "OpenAI、超知能の能力制限と共通安全基準を提案",
-      "channel": "open-ai",
-      "category": "Open AI",
-      "date": "2026-12-01T10:26:27.503Z",
-      "excerpt": "OpenAIは2026年11月30日、サム・アルトマンCEOおよびグレッグ・ブロックマン社長らとの連名で声明「People must remain in control of the future」を公開しました。AIは人類のエンパワーメントを最大化し、人間…",
-      "lead": "OpenAIは2026年11月30日、サム・アルトマンCEOおよびグレッグ・ブロックマン社長らとの連名で声明「People must remain in control of the future」を公開しました。AIは人類のエンパワーメントを最大化し、人間が未来の主導権を握り続けるべきであるという基本理念を示し、超知能（スーパーインテリジェンス）の能力に対する上限設定と、業界全体での共通安全基準の策定を呼びかけています。",
-      "headings": [
-        "提案された2つの原則と「パープレキシティ」による評価",
-        "背景にある3つの視点と9月の学習一時停止",
-        "業界への影響と課題",
-        "今後の展望"
-      ],
-      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "source_urls": [
-        "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1577269644505391214.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577269644505391214",
-      "first_seen": "2026-12-01T10:26:27.503Z",
-      "kind": "policy",
-      "kind_confidence": 1
     }
   ]
 }

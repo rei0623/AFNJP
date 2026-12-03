@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:40:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:08:03 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tether AI Research、10億パラメータ未満で4B級に迫る端末向けVLM「VisionPsy2」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577974688141803521</link>
+      <guid isPermaLink="false">afnjp-1577974688141803521</guid>
+      <pubDate>Thu, 03 Dec 2026 09:08:03 GMT</pubDate>
+      <category>その他</category>
+      <description>Tether AI Research（Tether Data）は2026年12月3日、エッジデバイス向けの次世代軽量マルチモーダルモデルファミリー「VisionPsy2」を発表しました。フラッグシップの「VisionPsy2-850M」と超小型の「Visio…</description>
+    </item>
     <item>
       <title>OpenAIとSalesforceが提携拡大、ChatGPTとdotsにCRM業務を統合</title>
       <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577831813785849866</link>
@@ -94,14 +102,6 @@
       <pubDate>Tue, 01 Dec 2026 10:28:09 GMT</pubDate>
       <category>anthropic</category>
       <description>Anthropicは2026年11月30日、刷新された「Claude projects（プロジェクト）」のベータ版をTeamおよびEnterpriseプラン向けに提供開始しました。1つの会話から複数の作業スレッドを並列実行できる仕組みとなり、リサーチから複数…</description>
-    </item>
-    <item>
-      <title>OpenAI、超知能の能力制限と共通安全基準を提案</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577269644505391214</link>
-      <guid isPermaLink="false">afnjp-1577269644505391214</guid>
-      <pubDate>Tue, 01 Dec 2026 10:26:27 GMT</pubDate>
-      <category>open-ai</category>
-      <description>OpenAIは2026年11月30日、サム・アルトマンCEOおよびグレッグ・ブロックマン社長らとの連名で声明「People must remain in control of the future」を公開しました。AIは人類のエンパワーメントを最大化し、人間…</description>
     </item>
   </channel>
 </rss>
