@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-03T13:17:31.409Z",
+  "generated_at": "2026-12-03T14:17:34.618Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1578049129932922881",
+      "title": "Mistral AI、物理基盤モデル「Mistral Crash Dynamics（Crashtral）」を発表",
+      "channel": "mistral-ai",
+      "category": "その他",
+      "date": "2026-12-03T14:03:51.311Z",
+      "excerpt": "Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics（通称：Crashtral）」を早期プレビューとして発表しました。専門領域向けの「Forgedモデル」ファミリーに属し、車両の前面衝突時における構造変形を数秒で予測す…",
+      "lead": "Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics（通称：Crashtral）」を早期プレビューとして発表しました。専門領域向けの「Forgedモデル」ファミリーに属し、車両の前面衝突時における構造変形を数秒で予測するとともに、異なる車種間での物理法則の汎化を実現しています。2027年1月にはHugging Face上でオープンウェイトとして公開される予定です。",
+      "headings": [
+        "従来の衝突シミュレーションが抱える課題",
+        "「Armadillo」アーキテクチャとスケーリング則の確立",
+        "開発プロセスへの影響と留意点",
+        "今後の展望"
+      ],
+      "source_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "source_urls": [
+        "https://mistral.ai/news/mistral-crash-dynamics/"
+      ],
+      "source_label": "mistral.ai",
+      "cover": "assets/posts/1578049129932922881.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1460897850354438283/threads/1578049129932922881",
+      "first_seen": "2026-12-03T14:03:51.311Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1577974688141803521",
       "title": "Tether AI Research、10億パラメータ未満で4B級に迫る端末向けVLM「VisionPsy2」を発表",
@@ -274,31 +299,6 @@
       "first_seen": "2026-12-01T10:28:57.319Z",
       "kind": "business",
       "kind_confidence": 0.76
-    },
-    {
-      "id": "1577270073448464514",
-      "title": "Anthropic、並列スレッド実行対応の新「Claude projects」ベータ版をTeam・Enterprise向けに提供開始",
-      "channel": "anthropic",
-      "category": "Anthropic",
-      "date": "2026-12-01T10:28:09.771Z",
-      "excerpt": "Anthropicは2026年11月30日、刷新された「Claude projects（プロジェクト）」のベータ版をTeamおよびEnterpriseプラン向けに提供開始しました。1つの会話から複数の作業スレッドを並列実行できる仕組みとなり、リサーチから複数…",
-      "lead": "Anthropicは2026年11月30日、刷新された「Claude projects（プロジェクト）」のベータ版をTeamおよびEnterpriseプラン向けに提供開始しました。1つの会話から複数の作業スレッドを並列実行できる仕組みとなり、リサーチから複数リポジトリのコード改修までを一元管理できます。",
-      "headings": [
-        "コーディネーターによる並列実行とメモリ引き継ぎ",
-        "主な活用例と既存プロジェクトの扱い",
-        "管理制御と導入時の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/claude-projects-beta-on-team-and-enterprise",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/claude-projects-beta-on-team-and-enterprise"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1577270073448464514.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1577270073448464514",
-      "first_seen": "2026-12-01T10:28:09.771Z",
-      "kind": "feature",
-      "kind_confidence": 0.98
     }
   ]
 }

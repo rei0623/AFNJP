@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-03T13:17:31.402Z",
+  "generated_at": "2026-12-03T14:17:34.613Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 640,
+  "count": 641,
   "posts": [
+    {
+      "id": "1578049129932922881",
+      "title": "Mistral AI、物理基盤モデル「Mistral Crash Dynamics（Crashtral）」を発表",
+      "channel": "mistral-ai",
+      "category": "その他",
+      "date": "2026-12-03T14:03:51.311Z",
+      "excerpt": "Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics（通称：Crashtral）」を早期プレビューとして発表しました。専門領域向けの「Forgedモデル」ファミリーに属し、車両の前面衝突時における構造変形を数秒で予測す…",
+      "lead": "Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics（通称：Crashtral）」を早期プレビューとして発表しました。専門領域向けの「Forgedモデル」ファミリーに属し、車両の前面衝突時における構造変形を数秒で予測するとともに、異なる車種間での物理法則の汎化を実現しています。2027年1月にはHugging Face上でオープンウェイトとして公開される予定です。",
+      "headings": [
+        "従来の衝突シミュレーションが抱える課題",
+        "「Armadillo」アーキテクチャとスケーリング則の確立",
+        "開発プロセスへの影響と留意点",
+        "今後の展望"
+      ],
+      "source_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "source_urls": [
+        "https://mistral.ai/news/mistral-crash-dynamics/"
+      ],
+      "source_label": "mistral.ai",
+      "cover": "assets/posts/1578049129932922881.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1460897850354438283/threads/1578049129932922881",
+      "first_seen": "2026-12-03T14:03:51.311Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1577974688141803521",
       "title": "Tether AI Research、10億パラメータ未満で4B級に迫る端末向けVLM「VisionPsy2」を発表",
