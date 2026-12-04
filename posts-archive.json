@@ -1,9 +1,58 @@
 {
-  "generated_at": "2026-12-04T09:17:32.257Z",
+  "generated_at": "2026-12-04T10:17:34.607Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 643,
+  "count": 645,
   "posts": [
+    {
+      "id": "1578353334543327252",
+      "title": "Google、Gemini APIにキャッシュ維持のまま会話途中で指示やツールを変更できる新機能を追加",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-04T10:12:39.342Z",
+      "excerpt": "Googleは2026年12月3日（米国時間）、Gemini APIのInteractions APIにおいて、プロンプトキャッシュを維持したまま会話の途中でシステム指示や利用可能なツールを動的に更新できる機能のパブリックプレビューを開始しました。本機能はv…",
+      "lead": "Googleは2026年12月3日（米国時間）、Gemini APIのInteractions APIにおいて、プロンプトキャッシュを維持したまま会話の途中でシステム指示や利用可能なツールを動的に更新できる機能のパブリックプレビューを開始しました。本機能はv1betaエンドポイント経由ですべてのGemini 4モデルに対応しており、長時間稼働するAIエージェントの運用コストと応答遅延を抑えながら柔軟な制御を実現します。",
+      "headings": [
+        "従来の課題と新機能の背景",
+        "技術的詳細：system_inputによるキャッシュ維持とツール制御",
+        "活用シーンと導入上の注意点・料金体系"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1578353334543327252.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1578353334543327252",
+      "first_seen": "2026-12-04T10:12:39.342Z",
+      "kind": "feature",
+      "kind_confidence": 0.65
+    },
+    {
+      "id": "1578350869664104468",
+      "title": "Google、Gemma 4基盤の医療向けオープンAI「MedGemma 2」を公開",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-04T10:02:51.669Z",
+      "excerpt": "Googleは2026年12月3日、医療分野のAI開発者向けオープンモデル「MedGemma 2」を公開しました。Gemma 4を基盤に拡張された臨床知識で学習されており、単なる質疑応答を超え、実際の臨床ワークフローを支援するエージェント型医療AIの基盤とし…",
+      "lead": "Googleは2026年12月3日、医療分野のAI開発者向けオープンモデル「MedGemma 2」を公開しました。Gemma 4を基盤に拡張された臨床知識で学習されており、単なる質疑応答を超え、実際の臨床ワークフローを支援するエージェント型医療AIの基盤として設計されています。サーバー向けの26Bモデルと、完全オフラインで端末上動作が可能なE4Bモデルの2種類が提供されます。",
+      "headings": [
+        "臨床ワークフローを支えるネイティブなツール連携",
+        "導入環境に応じた2つのモデルサイズ",
+        "背景と医療現場への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1578350869664104468.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1578350869664104468",
+      "first_seen": "2026-12-04T10:02:51.669Z",
+      "kind": "model",
+      "kind_confidence": 0.98
+    },
     {
       "id": "1578064493597163644",
       "title": "NVIDIA、推論型AI「Alpamayo」を汎用ロボティクスへ拡張",
