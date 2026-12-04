@@ -5,8 +5,40 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:12:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:52:04 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>富士通、Transformerを10倍高速化する新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1578363254114095114</link>
+      <guid isPermaLink="false">afnjp-1578363254114095114</guid>
+      <pubDate>Fri, 04 Dec 2026 10:52:04 GMT</pubDate>
+      <category>日本国内</category>
+      <description>富士通は2026年12月4日、Transformerベースの大規模言語モデル（LLM）を変換し、推論処理を約10倍高速化するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術を発表しました。あわせて、同アーキテクチャでフルスク…</description>
+    </item>
+    <item>
+      <title>Google Labs、AIゲーム制作キャンバス「Pillowfort」を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1578362550335045763</link>
+      <guid isPermaLink="false">afnjp-1578362550335045763</guid>
+      <pubDate>Fri, 04 Dec 2026 10:49:16 GMT</pubDate>
+      <category>google-labs</category>
+      <description>Google Labsは、AIとの共同制作によってブラウザ上で2Dおよび3Dゲームを構築・編集・共有できる実験的ツール「Pillowfort」を公開しました。「Create in minutes. Tinker forever.（数分で作り、いつまでも手を加…</description>
+    </item>
+    <item>
+      <title>Alibaba、100万トークン対応のオープンモデル「Qwen4-35B-A3B」を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1419932032716243027/threads/1578362096922398720</link>
+      <guid isPermaLink="false">afnjp-1578362096922398720</guid>
+      <pubDate>Fri, 04 Dec 2026 10:47:28 GMT</pubDate>
+      <category>qwen</category>
+      <description>AlibabaのQwenチームは、次世代オープンモデルシリーズの先陣を切る「Qwen4-35B-A3B」をHugging Face上で公開しました。テキストに加えて画像や動画の入力に対応するネイティブマルチモーダル設計のMoE（Mixture-of-Expe…</description>
+    </item>
+    <item>
+      <title>計算制約下で2.74兆パラメータを扱う「MiniMax-M4」が公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1471542643900158023/threads/1578361645502173214</link>
+      <guid isPermaLink="false">afnjp-1578361645502173214</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:40 GMT</pubDate>
+      <category>minimax</category>
+      <description>MiniMaxはオープンウェイトのネイティブマルチモーダルMoEモデル「MiniMax-M4」をGitHubリポジトリおよびテクニカルレポートで公開しました。総パラメータ数2.74兆（1トークンあたりアクティブ660億）、最大100万トークンのコンテキストウ…</description>
+    </item>
     <item>
       <title>Google、Gemini APIにキャッシュ維持のまま会話途中で指示やツールを変更できる新機能を追加</title>
       <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1578353334543327252</link>
@@ -70,38 +102,6 @@
       <pubDate>Wed, 02 Dec 2026 23:37:29 GMT</pubDate>
       <category>gemini</category>
       <description>2026年12月2日（現地時間）、Googleはリアルタイム音声対話モデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表しました。前世代から応答遅延を大幅に削減しつつ、推論能力や翻訳精度、視覚理解を強化…</description>
-    </item>
-    <item>
-      <title>Meta、Facebook DatingのInstagram連携を強化 AIアシスタントに音声対話や長期記憶も追加</title>
-      <link>https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1577830954528018646</link>
-      <guid isPermaLink="false">afnjp-1577830954528018646</guid>
-      <pubDate>Wed, 02 Dec 2026 23:36:54 GMT</pubDate>
-      <category>meta</category>
-      <description>Metaは2026年12月2日、Facebookアプリ内のマッチング機能「Facebook Dating」において、Instagramとの連携強化およびAIアシスタント機能の大幅なアップデートを発表しました。プロフィール作成の初期段階からInstagramの…</description>
-    </item>
-    <item>
-      <title>Microsoft、Ignite 2026でソブリン環境と製造現場向けのAzure Local新機能を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1577830860198256771</link>
-      <guid isPermaLink="false">afnjp-1577830860198256771</guid>
-      <pubDate>Wed, 02 Dec 2026 23:36:31 GMT</pubDate>
-      <category>microsoft</category>
-      <description>Microsoftは2026年12月2日、Microsoft Ignite 2026で発表したAzureの最新機能群を公開しました。規制産業のソブリンデータセンターから製造現場まで、通信制限下や切断環境（オフライン）を含め、データと運用の主導権を維持したまま…</description>
-    </item>
-    <item>
-      <title>Ai2、強化学習で進化したオープン視覚Webエージェント「MolmoWeb 2」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577830588570664980</link>
-      <guid isPermaLink="false">afnjp-1577830588570664980</guid>
-      <pubDate>Wed, 02 Dec 2026 23:35:26 GMT</pubDate>
-      <category>その他</category>
-      <description>Allen Institute for AI（Ai2）は2026年12月2日、複雑なWeb操作を自律的にこなすオープンな視覚Webエージェント群「MolmoWeb 2」を発表しました。コンパクトな4Bから高性能な27Bまでの3サイズで展開され、実サイト上での…</description>
-    </item>
-    <item>
-      <title>OpenAI、自律型アシスタント「dots」をChatGPT Plusへ世界展開</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577701332377280735</link>
-      <guid isPermaLink="false">afnjp-1577701332377280735</guid>
-      <pubDate>Wed, 02 Dec 2026 15:01:49 GMT</pubDate>
-      <category>open-ai</category>
-      <description>2026年12月2日、OpenAIは継続的なタスクを先回りして処理するパーソナルアシスタント機能「dots」を、世界中のChatGPT Plusユーザーへ提供開始したと発表しました。あわせてEEA（欧州経済領域）、英国、スイスへの対応拡大や、ChatGPT …</description>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,106 @@
 {
-  "generated_at": "2026-12-04T10:17:34.612Z",
+  "generated_at": "2026-12-04T11:17:35.848Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1578363254114095114",
+      "title": "富士通、Transformerを10倍高速化する新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表",
+      "channel": "日本国内",
+      "category": "日本国内",
+      "date": "2026-12-04T10:52:04.352Z",
+      "excerpt": "富士通は2026年12月4日、Transformerベースの大規模言語モデル（LLM）を変換し、推論処理を約10倍高速化するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術を発表しました。あわせて、同アーキテクチャでフルスク…",
+      "lead": "富士通は2026年12月4日、Transformerベースの大規模言語モデル（LLM）を変換し、推論処理を約10倍高速化するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術を発表しました。あわせて、同アーキテクチャでフルスクラッチ開発した国産LLMや、複数LLMを安全に使い分けるオーケストレーション技術も公開し、同日より顧客企業との実証実験を開始しています。",
+      "headings": [
+        "階層処理で計算制約を打破する「PHOTON」の技術詳細",
+        "外部AI依存とコストを抑えるオーケストレーション技術",
+        "企業導入への影響と留意点",
+        "今後の展望"
+      ],
+      "source_url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+      "source_urls": [
+        "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02"
+      ],
+      "source_label": "global.fujitsu",
+      "cover": "assets/posts/1578363254114095114.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1578363254114095114",
+      "first_seen": "2026-12-04T10:52:04.352Z",
+      "kind": "research",
+      "kind_confidence": 0.49
+    },
+    {
+      "id": "1578362550335045763",
+      "title": "Google Labs、AIゲーム制作キャンバス「Pillowfort」を公開",
+      "channel": "google-labs",
+      "category": "Google",
+      "date": "2026-12-04T10:49:16.558Z",
+      "excerpt": "Google Labsは、AIとの共同制作によってブラウザ上で2Dおよび3Dゲームを構築・編集・共有できる実験的ツール「Pillowfort」を公開しました。「Create in minutes. Tinker forever.（数分で作り、いつまでも手を加…",
+      "lead": "Google Labsは、AIとの共同制作によってブラウザ上で2Dおよび3Dゲームを構築・編集・共有できる実験的ツール「Pillowfort」を公開しました。「Create in minutes. Tinker forever.（数分で作り、いつまでも手を加えられる）」をコンセプトに掲げ、プログラミングの知識がなくても、日常的な言葉とゲーム画面上のシンプルな描画ツールを用いて制作を進められる点が特徴です。日本を含む7カ国の18歳以上のユーザー向けに、無料プレビューとして提供されています。",
+      "headings": [
+        "技術的詳細と制作ワークフロー",
+        "背景と従来ツールとの違い",
+        "開発者・ユーザーへの影響と利用上の制約"
+      ],
+      "source_url": "https://labs.google.com/pillowfort/about",
+      "source_urls": [
+        "https://labs.google.com/pillowfort/about"
+      ],
+      "source_label": "labs.google.com",
+      "cover": "assets/posts/1578362550335045763.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1578362550335045763",
+      "first_seen": "2026-12-04T10:49:16.558Z",
+      "kind": "tool",
+      "kind_confidence": 0.94
+    },
+    {
+      "id": "1578362096922398720",
+      "title": "Alibaba、100万トークン対応のオープンモデル「Qwen4-35B-A3B」を公開",
+      "channel": "qwen",
+      "category": "Alibaba",
+      "date": "2026-12-04T10:47:28.456Z",
+      "excerpt": "AlibabaのQwenチームは、次世代オープンモデルシリーズの先陣を切る「Qwen4-35B-A3B」をHugging Face上で公開しました。テキストに加えて画像や動画の入力に対応するネイティブマルチモーダル設計のMoE（Mixture-of-Expe…",
+      "lead": "AlibabaのQwenチームは、次世代オープンモデルシリーズの先陣を切る「Qwen4-35B-A3B」をHugging Face上で公開しました。テキストに加えて画像や動画の入力に対応するネイティブマルチモーダル設計のMoE（Mixture-of-Experts）モデルであり、商用利用や改変を広く認めるApache 2.0ライセンスで提供されます。ネイティブで100万トークン超の長文脈処理と高い推論効率を両立している点が特徴です。",
+      "headings": [
+        "ハイブリッドアテンションとn-gram埋め込みによる高効率設計",
+        "エージェント能力の強化と4段階の思考制御",
+        "展開エコシステムと実運用における注意点"
+      ],
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source_urls": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1578362096922398720.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1419932032716243027/threads/1578362096922398720",
+      "first_seen": "2026-12-04T10:47:28.456Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1578361645502173214",
+      "title": "計算制約下で2.74兆パラメータを扱う「MiniMax-M4」が公開",
+      "channel": "minimax",
+      "category": "その他",
+      "date": "2026-12-04T10:45:40.829Z",
+      "excerpt": "MiniMaxはオープンウェイトのネイティブマルチモーダルMoEモデル「MiniMax-M4」をGitHubリポジトリおよびテクニカルレポートで公開しました。総パラメータ数2.74兆（1トークンあたりアクティブ660億）、最大100万トークンのコンテキストウ…",
+      "lead": "MiniMaxはオープンウェイトのネイティブマルチモーダルMoEモデル「MiniMax-M4」をGitHubリポジトリおよびテクニカルレポートで公開しました。総パラメータ数2.74兆（1トークンあたりアクティブ660億）、最大100万トークンのコンテキストウィンドウを備え、ハードウェアとモデルの協調設計によって高帯域幅メモリ（HBM）の制約下でも高い推論効率と長時間のエージェント・コーディング性能を実現しています。",
+      "headings": [
+        "技術的詳細",
+        "背景と文脈",
+        "影響",
+        "今後の展望"
+      ],
+      "source_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source_urls": [
+        "https://github.com/MiniMax-AI/MiniMax-M4"
+      ],
+      "source_label": "github.com",
+      "cover": "assets/posts/1578361645502173214.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1471542643900158023/threads/1578361645502173214",
+      "first_seen": "2026-12-04T10:45:40.829Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1578353334543327252",
       "title": "Google、Gemini APIにキャッシュ維持のまま会話途中で指示やツールを変更できる新機能を追加",
@@ -200,106 +298,6 @@
       "first_seen": "2026-12-02T23:37:29.789Z",
       "kind": "model",
       "kind_confidence": 1
-    },
-    {
-      "id": "1577830954528018646",
-      "title": "Meta、Facebook DatingのInstagram連携を強化 AIアシスタントに音声対話や長期記憶も追加",
-      "channel": "meta",
-      "category": "Meta",
-      "date": "2026-12-02T23:36:54.241Z",
-      "excerpt": "Metaは2026年12月2日、Facebookアプリ内のマッチング機能「Facebook Dating」において、Instagramとの連携強化およびAIアシスタント機能の大幅なアップデートを発表しました。プロフィール作成の初期段階からInstagramの…",
-      "lead": "Metaは2026年12月2日、Facebookアプリ内のマッチング機能「Facebook Dating」において、Instagramとの連携強化およびAIアシスタント機能の大幅なアップデートを発表しました。プロフィール作成の初期段階からInstagramの写真や活動履歴を活用できるほか、AIアシスタントにクイズ、音声対話、長期記憶の3機能が追加されます。",
-      "headings": [
-        "Instagram連携によるプロフィール構築の効率化",
-        "Meta AIデートアシスタントの3つの新機能",
-        "プラットフォーム横断データの活用と無料モデルの維持",
-        "今後の展望"
-      ],
-      "source_url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
-      "source_urls": [
-        "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
-      ],
-      "source_label": "about.fb.com",
-      "cover": "assets/posts/1577830954528018646.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1577830954528018646",
-      "first_seen": "2026-12-02T23:36:54.241Z",
-      "kind": "feature",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1577830860198256771",
-      "title": "Microsoft、Ignite 2026でソブリン環境と製造現場向けのAzure Local新機能を発表",
-      "channel": "microsoft",
-      "category": "Microsoft",
-      "date": "2026-12-02T23:36:31.751Z",
-      "excerpt": "Microsoftは2026年12月2日、Microsoft Ignite 2026で発表したAzureの最新機能群を公開しました。規制産業のソブリンデータセンターから製造現場まで、通信制限下や切断環境（オフライン）を含め、データと運用の主導権を維持したまま…",
-      "lead": "Microsoftは2026年12月2日、Microsoft Ignite 2026で発表したAzureの最新機能群を公開しました。規制産業のソブリンデータセンターから製造現場まで、通信制限下や切断環境（オフライン）を含め、データと運用の主導権を維持したままAIを展開できる基盤を拡充しています。",
-      "headings": [
-        "ローカルAI基盤と機密計算の拡充",
-        "データ主権と運用独立性の強化",
-        "製造現場に向けた「フィジカルAI」の4要素",
-        "今後の展望"
-      ],
-      "source_url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-      "source_urls": [
-        "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
-      ],
-      "source_label": "azure.microsoft.com",
-      "cover": "assets/posts/1577830860198256771.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1577830860198256771",
-      "first_seen": "2026-12-02T23:36:31.751Z",
-      "kind": "feature",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1577830588570664980",
-      "title": "Ai2、強化学習で進化したオープン視覚Webエージェント「MolmoWeb 2」を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-02T23:35:26.990Z",
-      "excerpt": "Allen Institute for AI（Ai2）は2026年12月2日、複雑なWeb操作を自律的にこなすオープンな視覚Webエージェント群「MolmoWeb 2」を発表しました。コンパクトな4Bから高性能な27Bまでの3サイズで展開され、実サイト上での…",
-      "lead": "Allen Institute for AI（Ai2）は2026年12月2日、複雑なWeb操作を自律的にこなすオープンな視覚Webエージェント群「MolmoWeb 2」を発表しました。コンパクトな4Bから高性能な27Bまでの3サイズで展開され、実サイト上での強化学習（RL）と安全性学習を組み合わせることで、オープンな学習レシピを持つ従来モデルを上回り、一部のプロプライエタリモデルにも匹敵・凌駕する性能を達成しています。",
-      "headings": [
-        "非同期RLとデータ拡張による技術的ブレイクスルー",
-        "高いタスク達成率と堅牢な拒否性能",
-        "オープンな開発基盤としての意義と課題",
-        "今後の展望"
-      ],
-      "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source_urls": [
-        "https://huggingface.co/blog/allenai/molmoweb2"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1577830588570664980.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577830588570664980",
-      "first_seen": "2026-12-02T23:35:26.990Z",
-      "kind": "model",
-      "kind_confidence": 0.85
-    },
-    {
-      "id": "1577701332377280735",
-      "title": "OpenAI、自律型アシスタント「dots」をChatGPT Plusへ世界展開",
-      "channel": "open-ai",
-      "category": "Open AI",
-      "date": "2026-12-02T15:01:49.912Z",
-      "excerpt": "2026年12月2日、OpenAIは継続的なタスクを先回りして処理するパーソナルアシスタント機能「dots」を、世界中のChatGPT Plusユーザーへ提供開始したと発表しました。あわせてEEA（欧州経済領域）、英国、スイスへの対応拡大や、ChatGPT …",
-      "lead": "2026年12月2日、OpenAIは継続的なタスクを先回りして処理するパーソナルアシスタント機能「dots」を、世界中のChatGPT Plusユーザーへ提供開始したと発表しました。あわせてEEA（欧州経済領域）、英国、スイスへの対応拡大や、ChatGPT Enterpriseでの標準有効化、決済機能「ChatGPT Wallet」の導入なども明らかにしています。",
-      "headings": [
-        "クラウドPC連携とモデル刷新による自律動作の進化",
-        "マルチチャネル対応と1万超の外部サービス連携",
-        "企業導入の広がりと運用上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-      "source_urls": [
-        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1577701332377280735.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577701332377280735",
-      "first_seen": "2026-12-02T15:01:49.912Z",
-      "kind": "feature",
-      "kind_confidence": 0.98
     }
   ]
 }

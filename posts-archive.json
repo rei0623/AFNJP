@@ -1,9 +1,107 @@
 {
-  "generated_at": "2026-12-04T10:17:34.607Z",
+  "generated_at": "2026-12-04T11:17:35.842Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 645,
+  "count": 649,
   "posts": [
+    {
+      "id": "1578363254114095114",
+      "title": "富士通、Transformerを10倍高速化する新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表",
+      "channel": "日本国内",
+      "category": "日本国内",
+      "date": "2026-12-04T10:52:04.352Z",
+      "excerpt": "富士通は2026年12月4日、Transformerベースの大規模言語モデル（LLM）を変換し、推論処理を約10倍高速化するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術を発表しました。あわせて、同アーキテクチャでフルスク…",
+      "lead": "富士通は2026年12月4日、Transformerベースの大規模言語モデル（LLM）を変換し、推論処理を約10倍高速化するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術を発表しました。あわせて、同アーキテクチャでフルスクラッチ開発した国産LLMや、複数LLMを安全に使い分けるオーケストレーション技術も公開し、同日より顧客企業との実証実験を開始しています。",
+      "headings": [
+        "階層処理で計算制約を打破する「PHOTON」の技術詳細",
+        "外部AI依存とコストを抑えるオーケストレーション技術",
+        "企業導入への影響と留意点",
+        "今後の展望"
+      ],
+      "source_url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+      "source_urls": [
+        "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02"
+      ],
+      "source_label": "global.fujitsu",
+      "cover": "assets/posts/1578363254114095114.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1578363254114095114",
+      "first_seen": "2026-12-04T10:52:04.352Z",
+      "kind": "research",
+      "kind_confidence": 0.49
+    },
+    {
+      "id": "1578362550335045763",
+      "title": "Google Labs、AIゲーム制作キャンバス「Pillowfort」を公開",
+      "channel": "google-labs",
+      "category": "Google",
+      "date": "2026-12-04T10:49:16.558Z",
+      "excerpt": "Google Labsは、AIとの共同制作によってブラウザ上で2Dおよび3Dゲームを構築・編集・共有できる実験的ツール「Pillowfort」を公開しました。「Create in minutes. Tinker forever.（数分で作り、いつまでも手を加…",
+      "lead": "Google Labsは、AIとの共同制作によってブラウザ上で2Dおよび3Dゲームを構築・編集・共有できる実験的ツール「Pillowfort」を公開しました。「Create in minutes. Tinker forever.（数分で作り、いつまでも手を加えられる）」をコンセプトに掲げ、プログラミングの知識がなくても、日常的な言葉とゲーム画面上のシンプルな描画ツールを用いて制作を進められる点が特徴です。日本を含む7カ国の18歳以上のユーザー向けに、無料プレビューとして提供されています。",
+      "headings": [
+        "技術的詳細と制作ワークフロー",
+        "背景と従来ツールとの違い",
+        "開発者・ユーザーへの影響と利用上の制約"
+      ],
+      "source_url": "https://labs.google.com/pillowfort/about",
+      "source_urls": [
+        "https://labs.google.com/pillowfort/about"
+      ],
+      "source_label": "labs.google.com",
+      "cover": "assets/posts/1578362550335045763.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1578362550335045763",
+      "first_seen": "2026-12-04T10:49:16.558Z",
+      "kind": "tool",
+      "kind_confidence": 0.94
+    },
+    {
+      "id": "1578362096922398720",
+      "title": "Alibaba、100万トークン対応のオープンモデル「Qwen4-35B-A3B」を公開",
+      "channel": "qwen",
+      "category": "Alibaba",
+      "date": "2026-12-04T10:47:28.456Z",
+      "excerpt": "AlibabaのQwenチームは、次世代オープンモデルシリーズの先陣を切る「Qwen4-35B-A3B」をHugging Face上で公開しました。テキストに加えて画像や動画の入力に対応するネイティブマルチモーダル設計のMoE（Mixture-of-Expe…",
+      "lead": "AlibabaのQwenチームは、次世代オープンモデルシリーズの先陣を切る「Qwen4-35B-A3B」をHugging Face上で公開しました。テキストに加えて画像や動画の入力に対応するネイティブマルチモーダル設計のMoE（Mixture-of-Experts）モデルであり、商用利用や改変を広く認めるApache 2.0ライセンスで提供されます。ネイティブで100万トークン超の長文脈処理と高い推論効率を両立している点が特徴です。",
+      "headings": [
+        "ハイブリッドアテンションとn-gram埋め込みによる高効率設計",
+        "エージェント能力の強化と4段階の思考制御",
+        "展開エコシステムと実運用における注意点"
+      ],
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source_urls": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1578362096922398720.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1419932032716243027/threads/1578362096922398720",
+      "first_seen": "2026-12-04T10:47:28.456Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1578361645502173214",
+      "title": "計算制約下で2.74兆パラメータを扱う「MiniMax-M4」が公開",
+      "channel": "minimax",
+      "category": "その他",
+      "date": "2026-12-04T10:45:40.829Z",
+      "excerpt": "MiniMaxはオープンウェイトのネイティブマルチモーダルMoEモデル「MiniMax-M4」をGitHubリポジトリおよびテクニカルレポートで公開しました。総パラメータ数2.74兆（1トークンあたりアクティブ660億）、最大100万トークンのコンテキストウ…",
+      "lead": "MiniMaxはオープンウェイトのネイティブマルチモーダルMoEモデル「MiniMax-M4」をGitHubリポジトリおよびテクニカルレポートで公開しました。総パラメータ数2.74兆（1トークンあたりアクティブ660億）、最大100万トークンのコンテキストウィンドウを備え、ハードウェアとモデルの協調設計によって高帯域幅メモリ（HBM）の制約下でも高い推論効率と長時間のエージェント・コーディング性能を実現しています。",
+      "headings": [
+        "技術的詳細",
+        "背景と文脈",
+        "影響",
+        "今後の展望"
+      ],
+      "source_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source_urls": [
+        "https://github.com/MiniMax-AI/MiniMax-M4"
+      ],
+      "source_label": "github.com",
+      "cover": "assets/posts/1578361645502173214.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1471542643900158023/threads/1578361645502173214",
+      "first_seen": "2026-12-04T10:45:40.829Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1578353334543327252",
       "title": "Google、Gemini APIにキャッシュ維持のまま会話途中で指示やツールを変更できる新機能を追加",
