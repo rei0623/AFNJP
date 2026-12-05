@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:43:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:47:47 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAIとAnthropic、未公開AIによる暗号の弱点発見を共同発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1578845360388841492</link>
+      <guid isPermaLink="false">afnjp-1578845360388841492</guid>
+      <pubDate>Sat, 05 Dec 2026 18:47:47 GMT</pubDate>
+      <category>open-ai</category>
+      <description>OpenAIとAnthropicは2026年12月5日、未公開モデルのテスト中に、インターネットを保護する暗号技術の一部に弱点をそれぞれ独立して発見したとする共同声明を発表しました。一般への差し迫った脅威はなく、NIST（米国国立標準技術研究所）の耐量子計算…</description>
+    </item>
     <item>
       <title>Multiverse Computing、エッジ動作可能な超軽量ロボットVLAモデル「Ash」を公開</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578617849872650260</link>
@@ -94,14 +102,6 @@
       <pubDate>Thu, 03 Dec 2026 15:04:54 GMT</pubDate>
       <category>その他</category>
       <description>NVIDIAは、自動運転車向けに展開してきた推論ベースAIプラットフォーム「Alpamayo」を、ヒューマノイドや産業車両、自律走行搬送ロボット（AMR）、四足歩行ロボットなどの多様なロボット領域へ拡張すると発表しました。20億パラメータの軽量VLA（視覚・…</description>
-    </item>
-    <item>
-      <title>Meta、パーソナルAI専用ポケット端末「Muse Charm」を米国で発売</title>
-      <link>https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1578059414391492749</link>
-      <guid isPermaLink="false">afnjp-1578059414391492749</guid>
-      <pubDate>Thu, 03 Dec 2026 14:44:43 GMT</pubDate>
-      <category>meta</category>
-      <description>Metaは2026年12月3日、同社のパーソナルAIエージェント「Muse」専用に設計された初のハードウェア端末「Muse Charm」を、米国のMeta Lab店舗で販売開始したと発表しました。今週初めにMuse経由での販売が先行して始まっており、価格は2…</description>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-05T18:17:32.457Z",
+  "generated_at": "2026-12-05T19:17:30.542Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1578845360388841492",
+      "title": "OpenAIとAnthropic、未公開AIによる暗号の弱点発見を共同発表",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-05T18:47:47.445Z",
+      "excerpt": "OpenAIとAnthropicは2026年12月5日、未公開モデルのテスト中に、インターネットを保護する暗号技術の一部に弱点をそれぞれ独立して発見したとする共同声明を発表しました。一般への差し迫った脅威はなく、NIST（米国国立標準技術研究所）の耐量子計算…",
+      "lead": "OpenAIとAnthropicは2026年12月5日、未公開モデルのテスト中に、インターネットを保護する暗号技術の一部に弱点をそれぞれ独立して発見したとする共同声明を発表しました。一般への差し迫った脅威はなく、NIST（米国国立標準技術研究所）の耐量子計算機暗号（PQC）標準にも影響しないと説明しています。両社は自社システムの移行を2027年前半へ前倒しする方針です。",
+      "headings": [
+        "発見の概要と技術的な位置づけ",
+        "政府機関との連携と検証の意義",
+        "移行の前倒しとセキュリティ強化",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "source_urls": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1578845360388841492.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1578845360388841492",
+      "first_seen": "2026-12-05T18:47:47.445Z",
+      "kind": "research",
+      "kind_confidence": 0.83
+    },
     {
       "id": "1578617849872650260",
       "title": "Multiverse Computing、エッジ動作可能な超軽量ロボットVLAモデル「Ash」を公開",
@@ -273,30 +298,6 @@
       "first_seen": "2026-12-03T15:04:54.294Z",
       "kind": "feature",
       "kind_confidence": 0.59
-    },
-    {
-      "id": "1578059414391492749",
-      "title": "Meta、パーソナルAI専用ポケット端末「Muse Charm」を米国で発売",
-      "channel": "meta",
-      "category": "Meta",
-      "date": "2026-12-03T14:44:43.317Z",
-      "excerpt": "Metaは2026年12月3日、同社のパーソナルAIエージェント「Muse」専用に設計された初のハードウェア端末「Muse Charm」を、米国のMeta Lab店舗で販売開始したと発表しました。今週初めにMuse経由での販売が先行して始まっており、価格は2…",
-      "lead": "Metaは2026年12月3日、同社のパーソナルAIエージェント「Muse」専用に設計された初のハードウェア端末「Muse Charm」を、米国のMeta Lab店舗で販売開始したと発表しました。今週初めにMuse経由での販売が先行して始まっており、価格は299ドル、初回生産分は数量限定での提供となります。スマートフォンやPC、AIグラスが手元にない状況でも、音声や視覚情報を通じてAIへ迅速にタスクを委任できる新たなインターフェースとして位置付けられています。",
-      "headings": [
-        "ハードウェア仕様と技術的特徴",
-        "画面全体を使った体験設計と背景",
-        "市場への影響と課題",
-        "今後の展望"
-      ],
-      "source_url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-      "source_urls": [
-        "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
-      ],
-      "source_label": "about.fb.com",
-      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1578059414391492749",
-      "first_seen": "2026-12-03T14:44:43.317Z",
-      "kind": "other",
-      "kind_confidence": 0.49
     }
   ]
 }
