@@ -5,8 +5,40 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:52:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:43:44 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Multiverse Computing、エッジ動作可能な超軽量ロボットVLAモデル「Ash」を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578617849872650260</link>
+      <guid isPermaLink="false">afnjp-1578617849872650260</guid>
+      <pubDate>Sat, 05 Dec 2026 03:43:44 GMT</pubDate>
+      <category>その他</category>
+      <description>Multiverse Computingは2026年12月4日、Physical Intelligenceのオープンソースロボットモデル「π0.5」を約60%軽量化し、エッジデバイスでのローカル推論を実現した視覚・言語・行動モデル（VLA）「Ash」をHug…</description>
+    </item>
+    <item>
+      <title>AWS、AWS QuickとKiroの組織内利用状況を可視化する監視手法を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578617475224965131</link>
+      <guid isPermaLink="false">afnjp-1578617475224965131</guid>
+      <pubDate>Sat, 05 Dec 2026 03:42:15 GMT</pubDate>
+      <category>その他</category>
+      <description>AWSは2026年12月4日、業務向けAIワークスペース「AWS Quick」とAI開発支援ツール「Kiro」の組織全体における利用状況・定着度を可視化する実装ガイドを公開しました。オープンソースのセットアップスクリプトを用い、自社アカウントのAmazon …</description>
+    </item>
+    <item>
+      <title>Meta、RAG応用で広告推薦に長期履歴を活用する「Long Memory Search Modeling」を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1578617391552921630</link>
+      <guid isPermaLink="false">afnjp-1578617391552921630</guid>
+      <pubDate>Sat, 05 Dec 2026 03:41:55 GMT</pubDate>
+      <category>meta</category>
+      <description>Metaは2026年12月4日、ユーザーの長期的なエンゲージメント履歴を広告推薦モデルへ効率的に組み込む技術「Meta Long Memory Search Modeling」を公開しました。大規模言語モデル（LLM）の検索拡張生成（RAG）を応用し、Fac…</description>
+    </item>
+    <item>
+      <title>OpenAI、カリフォルニア州と州全体契約を締結し公務員向けAI導入を拡大</title>
+      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1578617293112483880</link>
+      <guid isPermaLink="false">afnjp-1578617293112483880</guid>
+      <pubDate>Sat, 05 Dec 2026 03:41:31 GMT</pubDate>
+      <category>open-ai</category>
+      <description>OpenAIの行政向け部門であるOpenAI for Governmentは2026年12月4日、カリフォルニア州政府および地方自治体の職員に向けてAIツールを提供する新たな州全体契約を発表しました。ユーザーごとの月額固定費を撤廃し、従量料金を50%割引する…</description>
+    </item>
     <item>
       <title>富士通、Transformerを10倍高速化する新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1578363254114095114</link>
@@ -70,38 +102,6 @@
       <pubDate>Thu, 03 Dec 2026 14:44:43 GMT</pubDate>
       <category>meta</category>
       <description>Metaは2026年12月3日、同社のパーソナルAIエージェント「Muse」専用に設計された初のハードウェア端末「Muse Charm」を、米国のMeta Lab店舗で販売開始したと発表しました。今週初めにMuse経由での販売が先行して始まっており、価格は2…</description>
-    </item>
-    <item>
-      <title>Mistral AI、物理基盤モデル「Mistral Crash Dynamics（Crashtral）」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1460897850354438283/threads/1578049129932922881</link>
-      <guid isPermaLink="false">afnjp-1578049129932922881</guid>
-      <pubDate>Thu, 03 Dec 2026 14:03:51 GMT</pubDate>
-      <category>mistral-ai</category>
-      <description>Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics（通称：Crashtral）」を早期プレビューとして発表しました。専門領域向けの「Forgedモデル」ファミリーに属し、車両の前面衝突時における構造変形を数秒で予測す…</description>
-    </item>
-    <item>
-      <title>Tether AI Research、10億パラメータ未満で4B級に迫る端末向けVLM「VisionPsy2」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1577974688141803521</link>
-      <guid isPermaLink="false">afnjp-1577974688141803521</guid>
-      <pubDate>Thu, 03 Dec 2026 09:08:03 GMT</pubDate>
-      <category>その他</category>
-      <description>Tether AI Research（Tether Data）は2026年12月3日、エッジデバイス向けの次世代軽量マルチモーダルモデルファミリー「VisionPsy2」を発表しました。フラッグシップの「VisionPsy2-850M」と超小型の「Visio…</description>
-    </item>
-    <item>
-      <title>OpenAIとSalesforceが提携拡大、ChatGPTとdotsにCRM業務を統合</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1577831813785849866</link>
-      <guid isPermaLink="false">afnjp-1577831813785849866</guid>
-      <pubDate>Wed, 02 Dec 2026 23:40:19 GMT</pubDate>
-      <category>open-ai</category>
-      <description>2026年12月2日、OpenAIとSalesforceはパートナーシップの拡大を発表しました。営業・マーケティング・収益管理のワークフローをChatGPTおよび自律型AIエージェント「dots」に統合するほか、Salesforce全社へのChatGPT E…</description>
-    </item>
-    <item>
-      <title>Google、次世代リアルタイム音声モデル「Gemini 4 Live」と「Gemini 4 Live Translate」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1577831103627268178</link>
-      <guid isPermaLink="false">afnjp-1577831103627268178</guid>
-      <pubDate>Wed, 02 Dec 2026 23:37:29 GMT</pubDate>
-      <category>gemini</category>
-      <description>2026年12月2日（現地時間）、Googleはリアルタイム音声対話モデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表しました。前世代から応答遅延を大幅に削減しつつ、推論能力や翻訳精度、視覚理解を強化…</description>
     </item>
   </channel>
 </rss>

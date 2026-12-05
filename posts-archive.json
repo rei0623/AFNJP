@@ -1,9 +1,108 @@
 {
-  "generated_at": "2026-12-05T03:17:33.288Z",
+  "generated_at": "2026-12-05T04:17:34.801Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 649,
+  "count": 653,
   "posts": [
+    {
+      "id": "1578617849872650260",
+      "title": "Multiverse Computing、エッジ動作可能な超軽量ロボットVLAモデル「Ash」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-05T03:43:44.711Z",
+      "excerpt": "Multiverse Computingは2026年12月4日、Physical Intelligenceのオープンソースロボットモデル「π0.5」を約60%軽量化し、エッジデバイスでのローカル推論を実現した視覚・言語・行動モデル（VLA）「Ash」をHug…",
+      "lead": "Multiverse Computingは2026年12月4日、Physical Intelligenceのオープンソースロボットモデル「π0.5」を約60%軽量化し、エッジデバイスでのローカル推論を実現した視覚・言語・行動モデル（VLA）「Ash」をHugging Faceで公開しました。汎用版の「Ash-Droid」と特化版の「Ash-Libero」の2種類が提供され、元のモデルより小型でありながら公開ベンチマークのスコアと推論速度を大幅に改善しています。",
+      "headings": [
+        "テンソルネットワーク解析を用いた4段階の最適化手法",
+        "約6割のサイズ削減とベンチマーク性能の向上",
+        "エッジ端末での実用化と導入時の留意点"
+      ],
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source_urls": [
+        "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1578617849872650260.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578617849872650260",
+      "first_seen": "2026-12-05T03:43:44.711Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1578617475224965131",
+      "title": "AWS、AWS QuickとKiroの組織内利用状況を可視化する監視手法を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-05T03:42:15.388Z",
+      "excerpt": "AWSは2026年12月4日、業務向けAIワークスペース「AWS Quick」とAI開発支援ツール「Kiro」の組織全体における利用状況・定着度を可視化する実装ガイドを公開しました。オープンソースのセットアップスクリプトを用い、自社アカウントのAmazon …",
+      "lead": "AWSは2026年12月4日、業務向けAIワークスペース「AWS Quick」とAI開発支援ツール「Kiro」の組織全体における利用状況・定着度を可視化する実装ガイドを公開しました。オープンソースのセットアップスクリプトを用い、自社アカウントのAmazon S3へログを集約することで、自然言語による集計やダッシュボード分析、部門別のコスト配賦までを一貫して構築できます。",
+      "headings": [
+        "自動構築される4つの基本データセット",
+        "Kiroおよび組織データとの拡張連携",
+        "セキュリティ管理と運用上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://aws.amazon.com/jp/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "source_urls": [
+        "https://aws.amazon.com/jp/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+      ],
+      "source_label": "aws.amazon.com",
+      "cover": "assets/posts/1578617475224965131.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578617475224965131",
+      "first_seen": "2026-12-05T03:42:15.388Z",
+      "kind": "tool",
+      "kind_confidence": 0.44
+    },
+    {
+      "id": "1578617391552921630",
+      "title": "Meta、RAG応用で広告推薦に長期履歴を活用する「Long Memory Search Modeling」を公開",
+      "channel": "meta",
+      "category": "Meta",
+      "date": "2026-12-05T03:41:55.439Z",
+      "excerpt": "Metaは2026年12月4日、ユーザーの長期的なエンゲージメント履歴を広告推薦モデルへ効率的に組み込む技術「Meta Long Memory Search Modeling」を公開しました。大規模言語モデル（LLM）の検索拡張生成（RAG）を応用し、Fac…",
+      "lead": "Metaは2026年12月4日、ユーザーの長期的なエンゲージメント履歴を広告推薦モデルへ効率的に組み込む技術「Meta Long Memory Search Modeling」を公開しました。大規模言語モデル（LLM）の検索拡張生成（RAG）を応用し、FacebookフィードおよびReelsでクリック率（CTR）を1%、コンバージョン率（CVR）を1.2%向上させつつ、線形な履歴拡張と比べ5〜10倍の計算効率を達成しています。",
+      "headings": [
+        "従来の「LastN」方式が抱えていた3つの課題",
+        "RAG応用アーキテクチャとインフラ最適化",
+        "推論・学習での活用と本番導入の成果",
+        "今後の展望"
+      ],
+      "source_url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+      ],
+      "source_label": "engineering.fb.com",
+      "cover": "assets/posts/1578617391552921630.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1578617391552921630",
+      "first_seen": "2026-12-05T03:41:55.439Z",
+      "kind": "research",
+      "kind_confidence": 0.77
+    },
+    {
+      "id": "1578617293112483880",
+      "title": "OpenAI、カリフォルニア州と州全体契約を締結し公務員向けAI導入を拡大",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-05T03:41:31.969Z",
+      "excerpt": "OpenAIの行政向け部門であるOpenAI for Governmentは2026年12月4日、カリフォルニア州政府および地方自治体の職員に向けてAIツールを提供する新たな州全体契約を発表しました。ユーザーごとの月額固定費を撤廃し、従量料金を50%割引する…",
+      "lead": "OpenAIの行政向け部門であるOpenAI for Governmentは2026年12月4日、カリフォルニア州政府および地方自治体の職員に向けてAIツールを提供する新たな州全体契約を発表しました。ユーザーごとの月額固定費を撤廃し、従量料金を50%割引する柔軟な契約条件により、同州で約4,000万人の住民を支える行政業務の効率化を後押しします。",
+      "headings": [
+        "契約内容と導入の仕組み",
+        "行政現場での想定用途と他州の先行事例",
+        "自治体と市場への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/ja-JP/index/expanding-ai-access-california-government/",
+      "source_urls": [
+        "https://openai.com/ja-JP/index/expanding-ai-access-california-government/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1578617293112483880.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1578617293112483880",
+      "first_seen": "2026-12-05T03:41:31.969Z",
+      "kind": "business",
+      "kind_confidence": 0.53
+    },
     {
       "id": "1578363254114095114",
       "title": "富士通、Transformerを10倍高速化する新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表",
