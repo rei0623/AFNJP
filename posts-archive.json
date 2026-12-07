@@ -1,9 +1,59 @@
 {
-  "generated_at": "2026-12-07T04:17:31.300Z",
+  "generated_at": "2026-12-07T05:17:32.088Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 654,
+  "count": 656,
   "posts": [
+    {
+      "id": "1579353397268582522",
+      "title": "ElevenLabs、音声に空間と環境を付与する「Audio Effects」を発表",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-07T04:26:32.876Z",
+      "excerpt": "ElevenLabsは2026年12月7日、「ElevenCreative」向けに新機能「Audio Effects」を公開しました。生成音声に電話回線風のフィルターや環境音、空間の残響などを単一の生成工程で直接適用できます。外部ソフトやプラグインによる後処…",
+      "lead": "ElevenLabsは2026年12月7日、「ElevenCreative」向けに新機能「Audio Effects」を公開しました。生成音声に電話回線風のフィルターや環境音、空間の残響などを単一の生成工程で直接適用できます。外部ソフトやプラグインによる後処理を不要とし、Text to SpeechやAgents、Flows、APIで即時利用可能です。",
+      "headings": [
+        "5つの音響コントロールと技術的特徴",
+        "従来のワークフローからの転換",
+        "各製品での実装と活用領域",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/introducing-audio-effects",
+      "source_urls": [
+        "https://elevenlabs.io/blog/introducing-audio-effects"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1579353397268582522.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579353397268582522",
+      "first_seen": "2026-12-07T04:26:32.876Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1579353213528703067",
+      "title": "ElevenLabs、ノード型制作環境「Flows」を刷新 動画編集や自動編集に対応",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-07T04:25:49.069Z",
+      "excerpt": "ElevenLabsは2026年12月7日、クリエイティブ向けワークフローツール「ElevenCreative Flows」のアップデートを発表しました。動画編集機能のキャンバス内統合、AIエージェントによる自動編集、音声設計ノードの追加など、計7領域で機能…",
+      "lead": "ElevenLabsは2026年12月7日、クリエイティブ向けワークフローツール「ElevenCreative Flows」のアップデートを発表しました。動画編集機能のキャンバス内統合、AIエージェントによる自動編集、音声設計ノードの追加など、計7領域で機能拡充が行われています。",
+      "headings": [
+        "背景と主な変更点",
+        "技術的詳細と新機能",
+        "影響と注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/whats-new-in-flows",
+      "source_urls": [
+        "https://elevenlabs.io/blog/whats-new-in-flows"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1579353213528703067.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579353213528703067",
+      "first_seen": "2026-12-07T04:25:49.069Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1578845360388841492",
       "title": "OpenAIとAnthropic、未公開AIによる暗号の弱点発見を共同発表",

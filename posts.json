@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-12-07T04:17:31.307Z",
+  "generated_at": "2026-12-07T05:17:32.093Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1579353397268582522",
+      "title": "ElevenLabs、音声に空間と環境を付与する「Audio Effects」を発表",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-07T04:26:32.876Z",
+      "excerpt": "ElevenLabsは2026年12月7日、「ElevenCreative」向けに新機能「Audio Effects」を公開しました。生成音声に電話回線風のフィルターや環境音、空間の残響などを単一の生成工程で直接適用できます。外部ソフトやプラグインによる後処…",
+      "lead": "ElevenLabsは2026年12月7日、「ElevenCreative」向けに新機能「Audio Effects」を公開しました。生成音声に電話回線風のフィルターや環境音、空間の残響などを単一の生成工程で直接適用できます。外部ソフトやプラグインによる後処理を不要とし、Text to SpeechやAgents、Flows、APIで即時利用可能です。",
+      "headings": [
+        "5つの音響コントロールと技術的特徴",
+        "従来のワークフローからの転換",
+        "各製品での実装と活用領域",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/introducing-audio-effects",
+      "source_urls": [
+        "https://elevenlabs.io/blog/introducing-audio-effects"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1579353397268582522.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579353397268582522",
+      "first_seen": "2026-12-07T04:26:32.876Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1579353213528703067",
+      "title": "ElevenLabs、ノード型制作環境「Flows」を刷新 動画編集や自動編集に対応",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-07T04:25:49.069Z",
+      "excerpt": "ElevenLabsは2026年12月7日、クリエイティブ向けワークフローツール「ElevenCreative Flows」のアップデートを発表しました。動画編集機能のキャンバス内統合、AIエージェントによる自動編集、音声設計ノードの追加など、計7領域で機能…",
+      "lead": "ElevenLabsは2026年12月7日、クリエイティブ向けワークフローツール「ElevenCreative Flows」のアップデートを発表しました。動画編集機能のキャンバス内統合、AIエージェントによる自動編集、音声設計ノードの追加など、計7領域で機能拡充が行われています。",
+      "headings": [
+        "背景と主な変更点",
+        "技術的詳細と新機能",
+        "影響と注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/whats-new-in-flows",
+      "source_urls": [
+        "https://elevenlabs.io/blog/whats-new-in-flows"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1579353213528703067.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579353213528703067",
+      "first_seen": "2026-12-07T04:25:49.069Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1578845360388841492",
       "title": "OpenAIとAnthropic、未公開AIによる暗号の弱点発見を共同発表",
@@ -248,56 +298,6 @@
       "first_seen": "2026-12-04T10:12:39.342Z",
       "kind": "feature",
       "kind_confidence": 0.65
-    },
-    {
-      "id": "1578350869664104468",
-      "title": "Google、Gemma 4基盤の医療向けオープンAI「MedGemma 2」を公開",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-12-04T10:02:51.669Z",
-      "excerpt": "Googleは2026年12月3日、医療分野のAI開発者向けオープンモデル「MedGemma 2」を公開しました。Gemma 4を基盤に拡張された臨床知識で学習されており、単なる質疑応答を超え、実際の臨床ワークフローを支援するエージェント型医療AIの基盤とし…",
-      "lead": "Googleは2026年12月3日、医療分野のAI開発者向けオープンモデル「MedGemma 2」を公開しました。Gemma 4を基盤に拡張された臨床知識で学習されており、単なる質疑応答を超え、実際の臨床ワークフローを支援するエージェント型医療AIの基盤として設計されています。サーバー向けの26Bモデルと、完全オフラインで端末上動作が可能なE4Bモデルの2種類が提供されます。",
-      "headings": [
-        "臨床ワークフローを支えるネイティブなツール連携",
-        "導入環境に応じた2つのモデルサイズ",
-        "背景と医療現場への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1578350869664104468.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1578350869664104468",
-      "first_seen": "2026-12-04T10:02:51.669Z",
-      "kind": "model",
-      "kind_confidence": 0.98
-    },
-    {
-      "id": "1578064493597163644",
-      "title": "NVIDIA、推論型AI「Alpamayo」を汎用ロボティクスへ拡張",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-03T15:04:54.294Z",
-      "excerpt": "NVIDIAは、自動運転車向けに展開してきた推論ベースAIプラットフォーム「Alpamayo」を、ヒューマノイドや産業車両、自律走行搬送ロボット（AMR）、四足歩行ロボットなどの多様なロボット領域へ拡張すると発表しました。20億パラメータの軽量VLA（視覚・…",
-      "lead": "NVIDIAは、自動運転車向けに展開してきた推論ベースAIプラットフォーム「Alpamayo」を、ヒューマノイドや産業車両、自律走行搬送ロボット（AMR）、四足歩行ロボットなどの多様なロボット領域へ拡張すると発表しました。20億パラメータの軽量VLA（視覚・言語・行動）モデルと適応学習レシピを公開し、屋内外の複雑な環境における自律ナビゲーションの実現を後押しします。",
-      "headings": [
-        "技術的詳細：20億パラメータのVLAモデルと適応レシピ",
-        "背景と文脈：乗用車から汎用ロボティクスへの展開",
-        "開発者・業界への影響と導入上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
-      "source_urls": [
-        "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
-      ],
-      "source_label": "developer.nvidia.com",
-      "cover": "assets/posts/1578064493597163644.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578064493597163644",
-      "first_seen": "2026-12-03T15:04:54.294Z",
-      "kind": "feature",
-      "kind_confidence": 0.59
     }
   ]
 }

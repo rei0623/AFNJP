@@ -5,8 +5,24 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:47:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:26:32 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ElevenLabs、音声に空間と環境を付与する「Audio Effects」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579353397268582522</link>
+      <guid isPermaLink="false">afnjp-1579353397268582522</guid>
+      <pubDate>Mon, 07 Dec 2026 04:26:32 GMT</pubDate>
+      <category>eleven-labs</category>
+      <description>ElevenLabsは2026年12月7日、「ElevenCreative」向けに新機能「Audio Effects」を公開しました。生成音声に電話回線風のフィルターや環境音、空間の残響などを単一の生成工程で直接適用できます。外部ソフトやプラグインによる後処…</description>
+    </item>
+    <item>
+      <title>ElevenLabs、ノード型制作環境「Flows」を刷新 動画編集や自動編集に対応</title>
+      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579353213528703067</link>
+      <guid isPermaLink="false">afnjp-1579353213528703067</guid>
+      <pubDate>Mon, 07 Dec 2026 04:25:49 GMT</pubDate>
+      <category>eleven-labs</category>
+      <description>ElevenLabsは2026年12月7日、クリエイティブ向けワークフローツール「ElevenCreative Flows」のアップデートを発表しました。動画編集機能のキャンバス内統合、AIエージェントによる自動編集、音声設計ノードの追加など、計7領域で機能…</description>
+    </item>
     <item>
       <title>OpenAIとAnthropic、未公開AIによる暗号の弱点発見を共同発表</title>
       <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1578845360388841492</link>
@@ -86,22 +102,6 @@
       <pubDate>Fri, 04 Dec 2026 10:12:39 GMT</pubDate>
       <category>gemini</category>
       <description>Googleは2026年12月3日（米国時間）、Gemini APIのInteractions APIにおいて、プロンプトキャッシュを維持したまま会話の途中でシステム指示や利用可能なツールを動的に更新できる機能のパブリックプレビューを開始しました。本機能はv…</description>
-    </item>
-    <item>
-      <title>Google、Gemma 4基盤の医療向けオープンAI「MedGemma 2」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1578350869664104468</link>
-      <guid isPermaLink="false">afnjp-1578350869664104468</guid>
-      <pubDate>Fri, 04 Dec 2026 10:02:51 GMT</pubDate>
-      <category>google</category>
-      <description>Googleは2026年12月3日、医療分野のAI開発者向けオープンモデル「MedGemma 2」を公開しました。Gemma 4を基盤に拡張された臨床知識で学習されており、単なる質疑応答を超え、実際の臨床ワークフローを支援するエージェント型医療AIの基盤とし…</description>
-    </item>
-    <item>
-      <title>NVIDIA、推論型AI「Alpamayo」を汎用ロボティクスへ拡張</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578064493597163644</link>
-      <guid isPermaLink="false">afnjp-1578064493597163644</guid>
-      <pubDate>Thu, 03 Dec 2026 15:04:54 GMT</pubDate>
-      <category>その他</category>
-      <description>NVIDIAは、自動運転車向けに展開してきた推論ベースAIプラットフォーム「Alpamayo」を、ヒューマノイドや産業車両、自律走行搬送ロボット（AMR）、四足歩行ロボットなどの多様なロボット領域へ拡張すると発表しました。20億パラメータの軽量VLA（視覚・…</description>
     </item>
   </channel>
 </rss>
