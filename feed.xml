@@ -5,8 +5,24 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:37:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:00:51 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Millennium、OpenAIとの複数年契約を拡大しChatGPTやCodexの活用を深化</title>
+      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1579860315431116932</link>
+      <guid isPermaLink="false">afnjp-1579860315431116932</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:51 GMT</pubDate>
+      <category>open-ai</category>
+      <description>2026年12月8日、OpenAIは世界的なオルタナティブ投資運用会社Millenniumとの複数年契約を拡大し、ChatGPT、Codex、およびOpenAIの専門知見へのアクセスを広げることを発表しました。金融機関、銀行、ヘッジファンドの間でGPT-6 …</description>
+    </item>
+    <item>
+      <title>Anthropic、QuickBooksの総勘定元帳を直接操作できるClaudeプラグインを提供開始</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1579860242601091202</link>
+      <guid isPermaLink="false">afnjp-1579860242601091202</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:34 GMT</pubDate>
+      <category>claude</category>
+      <description>Anthropicは2026年12月8日、Intuitとの提携により開発した「QuickBooks in Claude」および会計士向け「Intuit Accountant Suite（ベータ版）」プラグインの提供を開始しました。AIパートナー経由でQuic…</description>
+    </item>
     <item>
       <title>Google Labs「Pomelli」、写真や動画から販促用ショート動画を自動生成する3つの新形式を追加</title>
       <link>https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1579642976605573293</link>
@@ -86,22 +102,6 @@
       <pubDate>Fri, 04 Dec 2026 10:49:16 GMT</pubDate>
       <category>google-labs</category>
       <description>Google Labsは、AIとの共同制作によってブラウザ上で2Dおよび3Dゲームを構築・編集・共有できる実験的ツール「Pillowfort」を公開しました。「Create in minutes. Tinker forever.（数分で作り、いつまでも手を加…</description>
-    </item>
-    <item>
-      <title>Alibaba、100万トークン対応のオープンモデル「Qwen4-35B-A3B」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1419932032716243027/threads/1578362096922398720</link>
-      <guid isPermaLink="false">afnjp-1578362096922398720</guid>
-      <pubDate>Fri, 04 Dec 2026 10:47:28 GMT</pubDate>
-      <category>qwen</category>
-      <description>AlibabaのQwenチームは、次世代オープンモデルシリーズの先陣を切る「Qwen4-35B-A3B」をHugging Face上で公開しました。テキストに加えて画像や動画の入力に対応するネイティブマルチモーダル設計のMoE（Mixture-of-Expe…</description>
-    </item>
-    <item>
-      <title>計算制約下で2.74兆パラメータを扱う「MiniMax-M4」が公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1471542643900158023/threads/1578361645502173214</link>
-      <guid isPermaLink="false">afnjp-1578361645502173214</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:40 GMT</pubDate>
-      <category>minimax</category>
-      <description>MiniMaxはオープンウェイトのネイティブマルチモーダルMoEモデル「MiniMax-M4」をGitHubリポジトリおよびテクニカルレポートで公開しました。総パラメータ数2.74兆（1トークンあたりアクティブ660億）、最大100万トークンのコンテキストウ…</description>
     </item>
   </channel>
 </rss>
