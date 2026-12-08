@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-07T23:17:32.329Z",
+  "generated_at": "2026-12-08T00:17:34.953Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 656,
+  "count": 657,
   "posts": [
+    {
+      "id": "1579642976605573293",
+      "title": "Google Labs「Pomelli」、写真や動画から販促用ショート動画を自動生成する3つの新形式を追加",
+      "channel": "google-labs",
+      "category": "Google",
+      "date": "2026-12-07T23:37:13.970Z",
+      "excerpt": "Google Labsは2026年12月7日、中小企業向けの実験的AIマーケティングツール「Pomelli」において、手元の写真や動画クリップから販促用ショート動画を生成できる3種類の新しい動画フォーマットを追加したと発表しました。既存のブランド要素を維持し…",
+      "lead": "Google Labsは2026年12月7日、中小企業向けの実験的AIマーケティングツール「Pomelli」において、手元の写真や動画クリップから販促用ショート動画を生成できる3種類の新しい動画フォーマットを追加したと発表しました。既存のブランド要素を維持したまま、SNS向けの縦型動画やハイライト映像を無料で作成できるようになります。",
+      "headings": [
+        "新たに追加された3つの動画生成フォーマット",
+        "背景と「Business DNA」を軸とした進化",
+        "事業者への影響と利用上の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1579642976605573293.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1579642976605573293",
+      "first_seen": "2026-12-07T23:37:13.970Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
     {
       "id": "1579353397268582522",
       "title": "ElevenLabs、音声に空間と環境を付与する「Audio Effects」を発表",

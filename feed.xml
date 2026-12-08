@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:26:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:37:13 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Labs「Pomelli」、写真や動画から販促用ショート動画を自動生成する3つの新形式を追加</title>
+      <link>https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1579642976605573293</link>
+      <guid isPermaLink="false">afnjp-1579642976605573293</guid>
+      <pubDate>Mon, 07 Dec 2026 23:37:13 GMT</pubDate>
+      <category>google-labs</category>
+      <description>Google Labsは2026年12月7日、中小企業向けの実験的AIマーケティングツール「Pomelli」において、手元の写真や動画クリップから販促用ショート動画を生成できる3種類の新しい動画フォーマットを追加したと発表しました。既存のブランド要素を維持し…</description>
+    </item>
     <item>
       <title>ElevenLabs、音声に空間と環境を付与する「Audio Effects」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579353397268582522</link>
@@ -94,14 +102,6 @@
       <pubDate>Fri, 04 Dec 2026 10:45:40 GMT</pubDate>
       <category>minimax</category>
       <description>MiniMaxはオープンウェイトのネイティブマルチモーダルMoEモデル「MiniMax-M4」をGitHubリポジトリおよびテクニカルレポートで公開しました。総パラメータ数2.74兆（1トークンあたりアクティブ660億）、最大100万トークンのコンテキストウ…</description>
-    </item>
-    <item>
-      <title>Google、Gemini APIにキャッシュ維持のまま会話途中で指示やツールを変更できる新機能を追加</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1578353334543327252</link>
-      <guid isPermaLink="false">afnjp-1578353334543327252</guid>
-      <pubDate>Fri, 04 Dec 2026 10:12:39 GMT</pubDate>
-      <category>gemini</category>
-      <description>Googleは2026年12月3日（米国時間）、Gemini APIのInteractions APIにおいて、プロンプトキャッシュを維持したまま会話の途中でシステム指示や利用可能なツールを動的に更新できる機能のパブリックプレビューを開始しました。本機能はv…</description>
     </item>
   </channel>
 </rss>

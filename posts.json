@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-07T23:17:32.335Z",
+  "generated_at": "2026-12-08T00:17:34.960Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1579642976605573293",
+      "title": "Google Labs「Pomelli」、写真や動画から販促用ショート動画を自動生成する3つの新形式を追加",
+      "channel": "google-labs",
+      "category": "Google",
+      "date": "2026-12-07T23:37:13.970Z",
+      "excerpt": "Google Labsは2026年12月7日、中小企業向けの実験的AIマーケティングツール「Pomelli」において、手元の写真や動画クリップから販促用ショート動画を生成できる3種類の新しい動画フォーマットを追加したと発表しました。既存のブランド要素を維持し…",
+      "lead": "Google Labsは2026年12月7日、中小企業向けの実験的AIマーケティングツール「Pomelli」において、手元の写真や動画クリップから販促用ショート動画を生成できる3種類の新しい動画フォーマットを追加したと発表しました。既存のブランド要素を維持したまま、SNS向けの縦型動画やハイライト映像を無料で作成できるようになります。",
+      "headings": [
+        "新たに追加された3つの動画生成フォーマット",
+        "背景と「Business DNA」を軸とした進化",
+        "事業者への影響と利用上の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1579642976605573293.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1579642976605573293",
+      "first_seen": "2026-12-07T23:37:13.970Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
     {
       "id": "1579353397268582522",
       "title": "ElevenLabs、音声に空間と環境を付与する「Audio Effects」を発表",
@@ -274,30 +299,6 @@
       "first_seen": "2026-12-04T10:45:40.829Z",
       "kind": "model",
       "kind_confidence": 0.99
-    },
-    {
-      "id": "1578353334543327252",
-      "title": "Google、Gemini APIにキャッシュ維持のまま会話途中で指示やツールを変更できる新機能を追加",
-      "channel": "gemini",
-      "category": "Google",
-      "date": "2026-12-04T10:12:39.342Z",
-      "excerpt": "Googleは2026年12月3日（米国時間）、Gemini APIのInteractions APIにおいて、プロンプトキャッシュを維持したまま会話の途中でシステム指示や利用可能なツールを動的に更新できる機能のパブリックプレビューを開始しました。本機能はv…",
-      "lead": "Googleは2026年12月3日（米国時間）、Gemini APIのInteractions APIにおいて、プロンプトキャッシュを維持したまま会話の途中でシステム指示や利用可能なツールを動的に更新できる機能のパブリックプレビューを開始しました。本機能はv1betaエンドポイント経由ですべてのGemini 4モデルに対応しており、長時間稼働するAIエージェントの運用コストと応答遅延を抑えながら柔軟な制御を実現します。",
-      "headings": [
-        "従来の課題と新機能の背景",
-        "技術的詳細：system_inputによるキャッシュ維持とツール制御",
-        "活用シーンと導入上の注意点・料金体系"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1578353334543327252.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1578353334543327252",
-      "first_seen": "2026-12-04T10:12:39.342Z",
-      "kind": "feature",
-      "kind_confidence": 0.65
     }
   ]
 }
