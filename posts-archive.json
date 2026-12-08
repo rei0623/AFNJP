@@ -1,9 +1,83 @@
 {
-  "generated_at": "2026-12-08T17:17:33.660Z",
+  "generated_at": "2026-12-08T18:17:35.268Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 659,
+  "count": 662,
   "posts": [
+    {
+      "id": "1579916850316316803",
+      "title": "Meta、長文コストを大幅削減した高効率モデル「Muse Ember 1.1」を発表",
+      "channel": "muse-spark",
+      "category": "Meta",
+      "date": "2026-12-08T17:45:30.551Z",
+      "excerpt": "Metaは2026年12月8日、軽量・高効率AIモデルの最新版「Muse Ember 1.1」を発表しました。前世代のMuse Ember 1.0からエージェント、コーディング、マルチモーダル性能を底上げしつつ、タスクあたりの実行コストを約半分に抑制していま…",
+      "lead": "Metaは2026年12月8日、軽量・高効率AIモデルの最新版「Muse Ember 1.1」を発表しました。前世代のMuse Ember 1.0からエージェント、コーディング、マルチモーダル性能を底上げしつつ、タスクあたりの実行コストを約半分に抑制しています。12月15日までの無料提供に加え、長文プロンプトへの追加料金を撤廃した価格改定も実施されました。",
+      "headings": [
+        "アーキテクチャ刷新による長文処理コストの低減",
+        "エージェント・コーディング・マルチモーダル性能の進化",
+        "サブエージェント活用と提供体制・安全性"
+      ],
+      "source_url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "source_urls": [
+        "https://research.meta.ai/blog/muse-ember-1-1"
+      ],
+      "source_label": "research.meta.ai",
+      "cover": "assets/posts/1579916850316316803.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1491820892789936220/threads/1579916850316316803",
+      "first_seen": "2026-12-08T17:45:30.551Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1579915063366651925",
+      "title": "Google検索に最新画像モデル「Nano Banana 3」がグローバル展開開始",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-08T17:38:24.509Z",
+      "excerpt": "Googleは2026年12月8日、同社で最も高精度とされる最新の画像生成・編集モデル「Nano Banana 3」をGoogle検索にグローバル展開すると発表しました。検索画面やAIモード、Googleレンズから直接、高度な画像生成や細かな編集が行えるよう…",
+      "lead": "Googleは2026年12月8日、同社で最も高精度とされる最新の画像生成・編集モデル「Nano Banana 3」をGoogle検索にグローバル展開すると発表しました。検索画面やAIモード、Googleレンズから直接、高度な画像生成や細かな編集が行えるようになります。",
+      "headings": [
+        "技術的詳細と主な進化点",
+        "利用方法と導入の背景",
+        "ユーザーへの影響と利用上の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source_urls": [
+        "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1579915063366651925.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1579915063366651925",
+      "first_seen": "2026-12-08T17:38:24.509Z",
+      "kind": "model",
+      "kind_confidence": 0.77
+    },
+    {
+      "id": "1579914892507619429",
+      "title": "ElevenLabs、対話AIの文脈保持と業務自動化を実現する「Memory」「Routines」を発表",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-08T17:37:43.773Z",
+      "excerpt": "ElevenLabsは2026年12月8日、同社のAIエージェント基盤「ElevenAgents」において、顧客の文脈を継続的に記憶する「Memory」と、対話前後の業務を自動化する「Routines」の2つの新機能を発表しました。Routinesはパブリッ…",
+      "lead": "ElevenLabsは2026年12月8日、同社のAIエージェント基盤「ElevenAgents」において、顧客の文脈を継続的に記憶する「Memory」と、対話前後の業務を自動化する「Routines」の2つの新機能を発表しました。Routinesはパブリックベータ版、Memoryはプライベートベータ版として提供が開始されています。",
+      "headings": [
+        "対話の文脈を構造化する「Memory」と業務を繋ぐ「Routines」",
+        "予測可能性を重視した設計と導入の背景",
+        "業界別の活用領域とガバナンス機能",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/memory-and-routines",
+      "source_urls": [
+        "https://elevenlabs.io/blog/memory-and-routines"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1579914892507619429.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579914892507619429",
+      "first_seen": "2026-12-08T17:37:43.773Z",
+      "kind": "feature",
+      "kind_confidence": 0.85
+    },
     {
       "id": "1579860315431116932",
       "title": "Millennium、OpenAIとの複数年契約を拡大しChatGPTやCodexの活用を深化",

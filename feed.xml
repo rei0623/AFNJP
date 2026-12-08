@@ -5,8 +5,32 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:00:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:45:30 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta、長文コストを大幅削減した高効率モデル「Muse Ember 1.1」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1491820892789936220/threads/1579916850316316803</link>
+      <guid isPermaLink="false">afnjp-1579916850316316803</guid>
+      <pubDate>Tue, 08 Dec 2026 17:45:30 GMT</pubDate>
+      <category>muse-spark</category>
+      <description>Metaは2026年12月8日、軽量・高効率AIモデルの最新版「Muse Ember 1.1」を発表しました。前世代のMuse Ember 1.0からエージェント、コーディング、マルチモーダル性能を底上げしつつ、タスクあたりの実行コストを約半分に抑制していま…</description>
+    </item>
+    <item>
+      <title>Google検索に最新画像モデル「Nano Banana 3」がグローバル展開開始</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1579915063366651925</link>
+      <guid isPermaLink="false">afnjp-1579915063366651925</guid>
+      <pubDate>Tue, 08 Dec 2026 17:38:24 GMT</pubDate>
+      <category>gemini</category>
+      <description>Googleは2026年12月8日、同社で最も高精度とされる最新の画像生成・編集モデル「Nano Banana 3」をGoogle検索にグローバル展開すると発表しました。検索画面やAIモード、Googleレンズから直接、高度な画像生成や細かな編集が行えるよう…</description>
+    </item>
+    <item>
+      <title>ElevenLabs、対話AIの文脈保持と業務自動化を実現する「Memory」「Routines」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579914892507619429</link>
+      <guid isPermaLink="false">afnjp-1579914892507619429</guid>
+      <pubDate>Tue, 08 Dec 2026 17:37:43 GMT</pubDate>
+      <category>eleven-labs</category>
+      <description>ElevenLabsは2026年12月8日、同社のAIエージェント基盤「ElevenAgents」において、顧客の文脈を継続的に記憶する「Memory」と、対話前後の業務を自動化する「Routines」の2つの新機能を発表しました。Routinesはパブリッ…</description>
+    </item>
     <item>
       <title>Millennium、OpenAIとの複数年契約を拡大しChatGPTやCodexの活用を深化</title>
       <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1579860315431116932</link>
@@ -78,30 +102,6 @@
       <pubDate>Sat, 05 Dec 2026 03:41:55 GMT</pubDate>
       <category>meta</category>
       <description>Metaは2026年12月4日、ユーザーの長期的なエンゲージメント履歴を広告推薦モデルへ効率的に組み込む技術「Meta Long Memory Search Modeling」を公開しました。大規模言語モデル（LLM）の検索拡張生成（RAG）を応用し、Fac…</description>
-    </item>
-    <item>
-      <title>OpenAI、カリフォルニア州と州全体契約を締結し公務員向けAI導入を拡大</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1578617293112483880</link>
-      <guid isPermaLink="false">afnjp-1578617293112483880</guid>
-      <pubDate>Sat, 05 Dec 2026 03:41:31 GMT</pubDate>
-      <category>open-ai</category>
-      <description>OpenAIの行政向け部門であるOpenAI for Governmentは2026年12月4日、カリフォルニア州政府および地方自治体の職員に向けてAIツールを提供する新たな州全体契約を発表しました。ユーザーごとの月額固定費を撤廃し、従量料金を50%割引する…</description>
-    </item>
-    <item>
-      <title>富士通、Transformerを10倍高速化する新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1578363254114095114</link>
-      <guid isPermaLink="false">afnjp-1578363254114095114</guid>
-      <pubDate>Fri, 04 Dec 2026 10:52:04 GMT</pubDate>
-      <category>日本国内</category>
-      <description>富士通は2026年12月4日、Transformerベースの大規模言語モデル（LLM）を変換し、推論処理を約10倍高速化するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術を発表しました。あわせて、同アーキテクチャでフルスク…</description>
-    </item>
-    <item>
-      <title>Google Labs、AIゲーム制作キャンバス「Pillowfort」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1578362550335045763</link>
-      <guid isPermaLink="false">afnjp-1578362550335045763</guid>
-      <pubDate>Fri, 04 Dec 2026 10:49:16 GMT</pubDate>
-      <category>google-labs</category>
-      <description>Google Labsは、AIとの共同制作によってブラウザ上で2Dおよび3Dゲームを構築・編集・共有できる実験的ツール「Pillowfort」を公開しました。「Create in minutes. Tinker forever.（数分で作り、いつまでも手を加…</description>
     </item>
   </channel>
 </rss>
