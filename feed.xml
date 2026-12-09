@@ -5,8 +5,40 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:45:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:52:14 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS、数秒で文字起こしを返すAmazon Transcribe同期API「TranscribeAudio」を解説</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580009140028317747</link>
+      <guid isPermaLink="false">afnjp-1580009140028317747</guid>
+      <pubDate>Tue, 08 Dec 2026 23:52:14 GMT</pubDate>
+      <category>その他</category>
+      <description>AWSは2026年12月8日、同年11月20日に提供を開始したAmazon Transcribeの同期型文字起こしAPI「TranscribeAudio」の技術解説ブログを公開しました。録音済みの音声ファイルを1回のリクエストで送信するだけで、ジョブ管理やポ…</description>
+    </item>
+    <item>
+      <title>Anthropic、Slack向けエージェント「Claude Tag」を一般提供開始</title>
+      <link>https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1580009012504694845</link>
+      <guid isPermaLink="false">afnjp-1580009012504694845</guid>
+      <pubDate>Tue, 08 Dec 2026 23:51:43 GMT</pubDate>
+      <category>anthropic</category>
+      <description>Anthropicは2026年12月8日、Slack上でチームの一員のように協調動作するAIエージェント機能「Claude Tag」の一般提供（GA）を開始したと発表しました。6月のベータ公開以降、100カ国以上・2万社超の組織が毎週利用しています。一般提供…</description>
+    </item>
+    <item>
+      <title>AllenAIが科学論文・特許検索向け埋め込みモデル群「SPECTER3」と評価基盤「SPECTER-Bench」を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008911065448449</link>
+      <guid isPermaLink="false">afnjp-1580008911065448449</guid>
+      <pubDate>Tue, 08 Dec 2026 23:51:19 GMT</pubDate>
+      <category>その他</category>
+      <description>Allen Institute for AI（AllenAI）は、科学論文や特許の検索向けに特化した埋め込みモデル群「SPECTER3」と、学習・評価スイート「SPECTER-Bench」を発表しました。従来のSPECTER2における最大512トークンの入力…</description>
+    </item>
+    <item>
+      <title>Cloudflare、全プランでAI向けサイト発見支援機能「Share site and page insights」を標準提供へ</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008769604161720</link>
+      <guid isPermaLink="false">afnjp-1580008769604161720</guid>
+      <pubDate>Tue, 08 Dec 2026 23:50:45 GMT</pubDate>
+      <category>その他</category>
+      <description>Cloudflareは2026年12月8日、同社のネットワークを利用するすべてのWebサイトを対象に、検索エンジンやAIサービスによるページ発見を支援する新設定「Share site and page insights」を全プランへ拡大すると発表しました。2…</description>
+    </item>
     <item>
       <title>Meta、長文コストを大幅削減した高効率モデル「Muse Ember 1.1」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1491820892789936220/threads/1579916850316316803</link>
@@ -70,38 +102,6 @@
       <pubDate>Mon, 07 Dec 2026 04:25:49 GMT</pubDate>
       <category>eleven-labs</category>
       <description>ElevenLabsは2026年12月7日、クリエイティブ向けワークフローツール「ElevenCreative Flows」のアップデートを発表しました。動画編集機能のキャンバス内統合、AIエージェントによる自動編集、音声設計ノードの追加など、計7領域で機能…</description>
-    </item>
-    <item>
-      <title>OpenAIとAnthropic、未公開AIによる暗号の弱点発見を共同発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1578845360388841492</link>
-      <guid isPermaLink="false">afnjp-1578845360388841492</guid>
-      <pubDate>Sat, 05 Dec 2026 18:47:47 GMT</pubDate>
-      <category>open-ai</category>
-      <description>OpenAIとAnthropicは2026年12月5日、未公開モデルのテスト中に、インターネットを保護する暗号技術の一部に弱点をそれぞれ独立して発見したとする共同声明を発表しました。一般への差し迫った脅威はなく、NIST（米国国立標準技術研究所）の耐量子計算…</description>
-    </item>
-    <item>
-      <title>Multiverse Computing、エッジ動作可能な超軽量ロボットVLAモデル「Ash」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578617849872650260</link>
-      <guid isPermaLink="false">afnjp-1578617849872650260</guid>
-      <pubDate>Sat, 05 Dec 2026 03:43:44 GMT</pubDate>
-      <category>その他</category>
-      <description>Multiverse Computingは2026年12月4日、Physical Intelligenceのオープンソースロボットモデル「π0.5」を約60%軽量化し、エッジデバイスでのローカル推論を実現した視覚・言語・行動モデル（VLA）「Ash」をHug…</description>
-    </item>
-    <item>
-      <title>AWS、AWS QuickとKiroの組織内利用状況を可視化する監視手法を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578617475224965131</link>
-      <guid isPermaLink="false">afnjp-1578617475224965131</guid>
-      <pubDate>Sat, 05 Dec 2026 03:42:15 GMT</pubDate>
-      <category>その他</category>
-      <description>AWSは2026年12月4日、業務向けAIワークスペース「AWS Quick」とAI開発支援ツール「Kiro」の組織全体における利用状況・定着度を可視化する実装ガイドを公開しました。オープンソースのセットアップスクリプトを用い、自社アカウントのAmazon …</description>
-    </item>
-    <item>
-      <title>Meta、RAG応用で広告推薦に長期履歴を活用する「Long Memory Search Modeling」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1578617391552921630</link>
-      <guid isPermaLink="false">afnjp-1578617391552921630</guid>
-      <pubDate>Sat, 05 Dec 2026 03:41:55 GMT</pubDate>
-      <category>meta</category>
-      <description>Metaは2026年12月4日、ユーザーの長期的なエンゲージメント履歴を広告推薦モデルへ効率的に組み込む技術「Meta Long Memory Search Modeling」を公開しました。大規模言語モデル（LLM）の検索拡張生成（RAG）を応用し、Fac…</description>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,108 @@
 {
-  "generated_at": "2026-12-08T23:17:35.551Z",
+  "generated_at": "2026-12-09T00:17:35.222Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1580009140028317747",
+      "title": "AWS、数秒で文字起こしを返すAmazon Transcribe同期API「TranscribeAudio」を解説",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-08T23:52:14.133Z",
+      "excerpt": "AWSは2026年12月8日、同年11月20日に提供を開始したAmazon Transcribeの同期型文字起こしAPI「TranscribeAudio」の技術解説ブログを公開しました。録音済みの音声ファイルを1回のリクエストで送信するだけで、ジョブ管理やポ…",
+      "lead": "AWSは2026年12月8日、同年11月20日に提供を開始したAmazon Transcribeの同期型文字起こしAPI「TranscribeAudio」の技術解説ブログを公開しました。録音済みの音声ファイルを1回のリクエストで送信するだけで、ジョブ管理やポーリングを行わずに数秒以内に完全な文字起こし結果を単一レスポンスで取得できます。",
+      "headings": [
+        "従来のバッチ・ストリーミング方式との違い",
+        "単一リクエストで利用できる機能と仕様",
+        "開発者への影響と導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://aws.amazon.com/jp/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "source_urls": [
+        "https://aws.amazon.com/jp/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+      ],
+      "source_label": "aws.amazon.com",
+      "cover": "assets/posts/1580009140028317747.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580009140028317747",
+      "first_seen": "2026-12-08T23:52:14.133Z",
+      "kind": "tool",
+      "kind_confidence": 0.46
+    },
+    {
+      "id": "1580009012504694845",
+      "title": "Anthropic、Slack向けエージェント「Claude Tag」を一般提供開始",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-08T23:51:43.729Z",
+      "excerpt": "Anthropicは2026年12月8日、Slack上でチームの一員のように協調動作するAIエージェント機能「Claude Tag」の一般提供（GA）を開始したと発表しました。6月のベータ公開以降、100カ国以上・2万社超の組織が毎週利用しています。一般提供…",
+      "lead": "Anthropicは2026年12月8日、Slack上でチームの一員のように協調動作するAIエージェント機能「Claude Tag」の一般提供（GA）を開始したと発表しました。6月のベータ公開以降、100カ国以上・2万社超の組織が毎週利用しています。一般提供にあたり、個人用コネクタ連携やSlack Connect対応、Enterprise向け管理APIなど、実運用を見据えた機能が拡充されました。",
+      "headings": [
+        "スレッド内の自律動作と外部ツール連携",
+        "管理者向け統制とセキュリティ設計",
+        "料金体系と導入時の制約事項",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-tag-generally-available-in-slack",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-tag-generally-available-in-slack"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1580009012504694845.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1580009012504694845",
+      "first_seen": "2026-12-08T23:51:43.729Z",
+      "kind": "feature",
+      "kind_confidence": 0.79
+    },
+    {
+      "id": "1580008911065448449",
+      "title": "AllenAIが科学論文・特許検索向け埋め込みモデル群「SPECTER3」と評価基盤「SPECTER-Bench」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-08T23:51:19.544Z",
+      "excerpt": "Allen Institute for AI（AllenAI）は、科学論文や特許の検索向けに特化した埋め込みモデル群「SPECTER3」と、学習・評価スイート「SPECTER-Bench」を発表しました。従来のSPECTER2における最大512トークンの入力…",
+      "lead": "Allen Institute for AI（AllenAI）は、科学論文や特許の検索向けに特化した埋め込みモデル群「SPECTER3」と、学習・評価スイート「SPECTER-Bench」を発表しました。従来のSPECTER2における最大512トークンの入力制限やタスク別アダプタ構成から刷新され、最大32,000トークンの長文対応やタスク指示プロンプト、特許データおよび研究エージェント由来のクエリへの対応を取り入れています。",
+      "headings": [
+        "SPECTER2からの進化とモデルラインナップ",
+        "学習レシピとSPECTER-Benchによる評価",
+        "導入時の留意点と影響",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/blog/allenai/specter3",
+      "source_urls": [
+        "https://huggingface.co/blog/allenai/specter3"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1580008911065448449.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008911065448449",
+      "first_seen": "2026-12-08T23:51:19.544Z",
+      "kind": "model",
+      "kind_confidence": 0.89
+    },
+    {
+      "id": "1580008769604161720",
+      "title": "Cloudflare、全プランでAI向けサイト発見支援機能「Share site and page insights」を標準提供へ",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-08T23:50:45.817Z",
+      "excerpt": "Cloudflareは2026年12月8日、同社のネットワークを利用するすべてのWebサイトを対象に、検索エンジンやAIサービスによるページ発見を支援する新設定「Share site and page insights」を全プランへ拡大すると発表しました。2…",
+      "lead": "Cloudflareは2026年12月8日、同社のネットワークを利用するすべてのWebサイトを対象に、検索エンジンやAIサービスによるページ発見を支援する新設定「Share site and page insights」を全プランへ拡大すると発表しました。2026年12月8日以降の新規登録サイトには即時適用され、既存サイトについても2027年1月15日から順次インサイトの共有が開始されます。",
+      "headings": [
+        "発表の背景とパイロット実証の成果",
+        "共有されるデータの仕組みとプライバシー保護",
+        "サイト運営者の制御権限と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.cloudflare.com/ai-discovery/",
+      "source_urls": [
+        "https://blog.cloudflare.com/ai-discovery/"
+      ],
+      "source_label": "blog.cloudflare.com",
+      "cover": "assets/posts/1580008769604161720.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008769604161720",
+      "first_seen": "2026-12-08T23:50:45.817Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
     {
       "id": "1579916850316316803",
       "title": "Meta、長文コストを大幅削減した高効率モデル「Muse Ember 1.1」を発表",
@@ -201,105 +301,6 @@
       "first_seen": "2026-12-07T04:25:49.069Z",
       "kind": "feature",
       "kind_confidence": 0.99
-    },
-    {
-      "id": "1578845360388841492",
-      "title": "OpenAIとAnthropic、未公開AIによる暗号の弱点発見を共同発表",
-      "channel": "open-ai",
-      "category": "Open AI",
-      "date": "2026-12-05T18:47:47.445Z",
-      "excerpt": "OpenAIとAnthropicは2026年12月5日、未公開モデルのテスト中に、インターネットを保護する暗号技術の一部に弱点をそれぞれ独立して発見したとする共同声明を発表しました。一般への差し迫った脅威はなく、NIST（米国国立標準技術研究所）の耐量子計算…",
-      "lead": "OpenAIとAnthropicは2026年12月5日、未公開モデルのテスト中に、インターネットを保護する暗号技術の一部に弱点をそれぞれ独立して発見したとする共同声明を発表しました。一般への差し迫った脅威はなく、NIST（米国国立標準技術研究所）の耐量子計算機暗号（PQC）標準にも影響しないと説明しています。両社は自社システムの移行を2027年前半へ前倒しする方針です。",
-      "headings": [
-        "発見の概要と技術的な位置づけ",
-        "政府機関との連携と検証の意義",
-        "移行の前倒しとセキュリティ強化",
-        "今後の展望"
-      ],
-      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "source_urls": [
-        "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1578845360388841492.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1578845360388841492",
-      "first_seen": "2026-12-05T18:47:47.445Z",
-      "kind": "research",
-      "kind_confidence": 0.83
-    },
-    {
-      "id": "1578617849872650260",
-      "title": "Multiverse Computing、エッジ動作可能な超軽量ロボットVLAモデル「Ash」を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-05T03:43:44.711Z",
-      "excerpt": "Multiverse Computingは2026年12月4日、Physical Intelligenceのオープンソースロボットモデル「π0.5」を約60%軽量化し、エッジデバイスでのローカル推論を実現した視覚・言語・行動モデル（VLA）「Ash」をHug…",
-      "lead": "Multiverse Computingは2026年12月4日、Physical Intelligenceのオープンソースロボットモデル「π0.5」を約60%軽量化し、エッジデバイスでのローカル推論を実現した視覚・言語・行動モデル（VLA）「Ash」をHugging Faceで公開しました。汎用版の「Ash-Droid」と特化版の「Ash-Libero」の2種類が提供され、元のモデルより小型でありながら公開ベンチマークのスコアと推論速度を大幅に改善しています。",
-      "headings": [
-        "テンソルネットワーク解析を用いた4段階の最適化手法",
-        "約6割のサイズ削減とベンチマーク性能の向上",
-        "エッジ端末での実用化と導入時の留意点"
-      ],
-      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source_urls": [
-        "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1578617849872650260.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578617849872650260",
-      "first_seen": "2026-12-05T03:43:44.711Z",
-      "kind": "model",
-      "kind_confidence": 0.99
-    },
-    {
-      "id": "1578617475224965131",
-      "title": "AWS、AWS QuickとKiroの組織内利用状況を可視化する監視手法を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-05T03:42:15.388Z",
-      "excerpt": "AWSは2026年12月4日、業務向けAIワークスペース「AWS Quick」とAI開発支援ツール「Kiro」の組織全体における利用状況・定着度を可視化する実装ガイドを公開しました。オープンソースのセットアップスクリプトを用い、自社アカウントのAmazon …",
-      "lead": "AWSは2026年12月4日、業務向けAIワークスペース「AWS Quick」とAI開発支援ツール「Kiro」の組織全体における利用状況・定着度を可視化する実装ガイドを公開しました。オープンソースのセットアップスクリプトを用い、自社アカウントのAmazon S3へログを集約することで、自然言語による集計やダッシュボード分析、部門別のコスト配賦までを一貫して構築できます。",
-      "headings": [
-        "自動構築される4つの基本データセット",
-        "Kiroおよび組織データとの拡張連携",
-        "セキュリティ管理と運用上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://aws.amazon.com/jp/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "source_urls": [
-        "https://aws.amazon.com/jp/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
-      ],
-      "source_label": "aws.amazon.com",
-      "cover": "assets/posts/1578617475224965131.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1578617475224965131",
-      "first_seen": "2026-12-05T03:42:15.388Z",
-      "kind": "tool",
-      "kind_confidence": 0.44
-    },
-    {
-      "id": "1578617391552921630",
-      "title": "Meta、RAG応用で広告推薦に長期履歴を活用する「Long Memory Search Modeling」を公開",
-      "channel": "meta",
-      "category": "Meta",
-      "date": "2026-12-05T03:41:55.439Z",
-      "excerpt": "Metaは2026年12月4日、ユーザーの長期的なエンゲージメント履歴を広告推薦モデルへ効率的に組み込む技術「Meta Long Memory Search Modeling」を公開しました。大規模言語モデル（LLM）の検索拡張生成（RAG）を応用し、Fac…",
-      "lead": "Metaは2026年12月4日、ユーザーの長期的なエンゲージメント履歴を広告推薦モデルへ効率的に組み込む技術「Meta Long Memory Search Modeling」を公開しました。大規模言語モデル（LLM）の検索拡張生成（RAG）を応用し、FacebookフィードおよびReelsでクリック率（CTR）を1%、コンバージョン率（CVR）を1.2%向上させつつ、線形な履歴拡張と比べ5〜10倍の計算効率を達成しています。",
-      "headings": [
-        "従来の「LastN」方式が抱えていた3つの課題",
-        "RAG応用アーキテクチャとインフラ最適化",
-        "推論・学習での活用と本番導入の成果",
-        "今後の展望"
-      ],
-      "source_url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
-      "source_urls": [
-        "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
-      ],
-      "source_label": "engineering.fb.com",
-      "cover": "assets/posts/1578617391552921630.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1578617391552921630",
-      "first_seen": "2026-12-05T03:41:55.439Z",
-      "kind": "research",
-      "kind_confidence": 0.77
     }
   ]
 }

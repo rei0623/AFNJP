@@ -1,9 +1,109 @@
 {
-  "generated_at": "2026-12-08T23:17:35.545Z",
+  "generated_at": "2026-12-09T00:17:35.214Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 662,
+  "count": 666,
   "posts": [
+    {
+      "id": "1580009140028317747",
+      "title": "AWS、数秒で文字起こしを返すAmazon Transcribe同期API「TranscribeAudio」を解説",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-08T23:52:14.133Z",
+      "excerpt": "AWSは2026年12月8日、同年11月20日に提供を開始したAmazon Transcribeの同期型文字起こしAPI「TranscribeAudio」の技術解説ブログを公開しました。録音済みの音声ファイルを1回のリクエストで送信するだけで、ジョブ管理やポ…",
+      "lead": "AWSは2026年12月8日、同年11月20日に提供を開始したAmazon Transcribeの同期型文字起こしAPI「TranscribeAudio」の技術解説ブログを公開しました。録音済みの音声ファイルを1回のリクエストで送信するだけで、ジョブ管理やポーリングを行わずに数秒以内に完全な文字起こし結果を単一レスポンスで取得できます。",
+      "headings": [
+        "従来のバッチ・ストリーミング方式との違い",
+        "単一リクエストで利用できる機能と仕様",
+        "開発者への影響と導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://aws.amazon.com/jp/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "source_urls": [
+        "https://aws.amazon.com/jp/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+      ],
+      "source_label": "aws.amazon.com",
+      "cover": "assets/posts/1580009140028317747.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580009140028317747",
+      "first_seen": "2026-12-08T23:52:14.133Z",
+      "kind": "tool",
+      "kind_confidence": 0.46
+    },
+    {
+      "id": "1580009012504694845",
+      "title": "Anthropic、Slack向けエージェント「Claude Tag」を一般提供開始",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-08T23:51:43.729Z",
+      "excerpt": "Anthropicは2026年12月8日、Slack上でチームの一員のように協調動作するAIエージェント機能「Claude Tag」の一般提供（GA）を開始したと発表しました。6月のベータ公開以降、100カ国以上・2万社超の組織が毎週利用しています。一般提供…",
+      "lead": "Anthropicは2026年12月8日、Slack上でチームの一員のように協調動作するAIエージェント機能「Claude Tag」の一般提供（GA）を開始したと発表しました。6月のベータ公開以降、100カ国以上・2万社超の組織が毎週利用しています。一般提供にあたり、個人用コネクタ連携やSlack Connect対応、Enterprise向け管理APIなど、実運用を見据えた機能が拡充されました。",
+      "headings": [
+        "スレッド内の自律動作と外部ツール連携",
+        "管理者向け統制とセキュリティ設計",
+        "料金体系と導入時の制約事項",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-tag-generally-available-in-slack",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-tag-generally-available-in-slack"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1580009012504694845.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1580009012504694845",
+      "first_seen": "2026-12-08T23:51:43.729Z",
+      "kind": "feature",
+      "kind_confidence": 0.79
+    },
+    {
+      "id": "1580008911065448449",
+      "title": "AllenAIが科学論文・特許検索向け埋め込みモデル群「SPECTER3」と評価基盤「SPECTER-Bench」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-08T23:51:19.544Z",
+      "excerpt": "Allen Institute for AI（AllenAI）は、科学論文や特許の検索向けに特化した埋め込みモデル群「SPECTER3」と、学習・評価スイート「SPECTER-Bench」を発表しました。従来のSPECTER2における最大512トークンの入力…",
+      "lead": "Allen Institute for AI（AllenAI）は、科学論文や特許の検索向けに特化した埋め込みモデル群「SPECTER3」と、学習・評価スイート「SPECTER-Bench」を発表しました。従来のSPECTER2における最大512トークンの入力制限やタスク別アダプタ構成から刷新され、最大32,000トークンの長文対応やタスク指示プロンプト、特許データおよび研究エージェント由来のクエリへの対応を取り入れています。",
+      "headings": [
+        "SPECTER2からの進化とモデルラインナップ",
+        "学習レシピとSPECTER-Benchによる評価",
+        "導入時の留意点と影響",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/blog/allenai/specter3",
+      "source_urls": [
+        "https://huggingface.co/blog/allenai/specter3"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1580008911065448449.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008911065448449",
+      "first_seen": "2026-12-08T23:51:19.544Z",
+      "kind": "model",
+      "kind_confidence": 0.89
+    },
+    {
+      "id": "1580008769604161720",
+      "title": "Cloudflare、全プランでAI向けサイト発見支援機能「Share site and page insights」を標準提供へ",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-08T23:50:45.817Z",
+      "excerpt": "Cloudflareは2026年12月8日、同社のネットワークを利用するすべてのWebサイトを対象に、検索エンジンやAIサービスによるページ発見を支援する新設定「Share site and page insights」を全プランへ拡大すると発表しました。2…",
+      "lead": "Cloudflareは2026年12月8日、同社のネットワークを利用するすべてのWebサイトを対象に、検索エンジンやAIサービスによるページ発見を支援する新設定「Share site and page insights」を全プランへ拡大すると発表しました。2026年12月8日以降の新規登録サイトには即時適用され、既存サイトについても2027年1月15日から順次インサイトの共有が開始されます。",
+      "headings": [
+        "発表の背景とパイロット実証の成果",
+        "共有されるデータの仕組みとプライバシー保護",
+        "サイト運営者の制御権限と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.cloudflare.com/ai-discovery/",
+      "source_urls": [
+        "https://blog.cloudflare.com/ai-discovery/"
+      ],
+      "source_label": "blog.cloudflare.com",
+      "cover": "assets/posts/1580008769604161720.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008769604161720",
+      "first_seen": "2026-12-08T23:50:45.817Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
     {
       "id": "1579916850316316803",
       "title": "Meta、長文コストを大幅削減した高効率モデル「Muse Ember 1.1」を発表",
