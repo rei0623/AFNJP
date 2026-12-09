@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-09T14:17:32.381Z",
+  "generated_at": "2026-12-09T15:17:32.090Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1580234568383074435",
+      "title": "Google、法人向け「Geminiエージェント」を世界展開——マルチモデル対応と自律型「minis」を導入",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-09T14:48:00.441Z",
+      "excerpt": "2026年12月9日、GoogleおよびAlphabetのCEOであるサンダー・ピチャイ氏は、法人向け汎用AIエージェント「Geminiエージェント」の提供範囲をWebおよびモバイル向けに世界規模へ拡大すると発表しました。2026年10月の初公開から2か月で…",
+      "lead": "2026年12月9日、GoogleおよびAlphabetのCEOであるサンダー・ピチャイ氏は、法人向け汎用AIエージェント「Geminiエージェント」の提供範囲をWebおよびモバイル向けに世界規模へ拡大すると発表しました。2026年10月の初公開から2か月での本格展開となり、Google Workspaceとの深い統合に加え、ノーコードで定型業務を担う「minis」や、競合他社の最先端モデルを含むマルチモデル対応が盛り込まれています。",
+      "headings": [
+        "業務環境への統合とデータ基盤の直接連携",
+        "自律型「minis」と主要3社のマルチモデル戦略",
+        "導入背景と企業・開発現場への影響"
+      ],
+      "source_url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source_urls": [
+        "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1580234568383074435.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580234568383074435",
+      "first_seen": "2026-12-09T14:48:00.441Z",
+      "kind": "feature",
+      "kind_confidence": 0.81
+    },
     {
       "id": "1580009140028317747",
       "title": "AWS、数秒で文字起こしを返すAmazon Transcribe同期API「TranscribeAudio」を解説",
@@ -276,31 +300,6 @@
       "first_seen": "2026-12-07T04:26:32.876Z",
       "kind": "feature",
       "kind_confidence": 1
-    },
-    {
-      "id": "1579353213528703067",
-      "title": "ElevenLabs、ノード型制作環境「Flows」を刷新 動画編集や自動編集に対応",
-      "channel": "eleven-labs",
-      "category": "その他",
-      "date": "2026-12-07T04:25:49.069Z",
-      "excerpt": "ElevenLabsは2026年12月7日、クリエイティブ向けワークフローツール「ElevenCreative Flows」のアップデートを発表しました。動画編集機能のキャンバス内統合、AIエージェントによる自動編集、音声設計ノードの追加など、計7領域で機能…",
-      "lead": "ElevenLabsは2026年12月7日、クリエイティブ向けワークフローツール「ElevenCreative Flows」のアップデートを発表しました。動画編集機能のキャンバス内統合、AIエージェントによる自動編集、音声設計ノードの追加など、計7領域で機能拡充が行われています。",
-      "headings": [
-        "背景と主な変更点",
-        "技術的詳細と新機能",
-        "影響と注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://elevenlabs.io/blog/whats-new-in-flows",
-      "source_urls": [
-        "https://elevenlabs.io/blog/whats-new-in-flows"
-      ],
-      "source_label": "elevenlabs.io",
-      "cover": "assets/posts/1579353213528703067.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579353213528703067",
-      "first_seen": "2026-12-07T04:25:49.069Z",
-      "kind": "feature",
-      "kind_confidence": 0.99
     }
   ]
 }
