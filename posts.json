@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-09T21:17:31.416Z",
+  "generated_at": "2026-12-09T22:17:33.166Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1580343905457803375",
+      "title": "Meta、Instagramのアルゴリズムを解説する動画ポッドキャスト「ReelTalk」を開始",
+      "channel": "meta",
+      "category": "Meta",
+      "date": "2026-12-09T22:02:28.431Z",
+      "excerpt": "Metaは2026年12月9日、Instagramの推薦アルゴリズムの仕組みとユーザー向けの制御機能を解説するオリジナル動画ポッドキャスト「ReelTalk」をオーストラリアで開始すると発表しました。オーストラリアのクリエイターであるジミー・リース氏がホスト…",
+      "lead": "Metaは2026年12月9日、Instagramの推薦アルゴリズムの仕組みとユーザー向けの制御機能を解説するオリジナル動画ポッドキャスト「ReelTalk」をオーストラリアで開始すると発表しました。オーストラリアのクリエイターであるジミー・リース氏がホストを務め、Instagramのプロダクト担当副社長（VP of Product）であるテッサ・ライオンズ氏へコミュニティからの疑問を直接投げかける構成です。",
+      "headings": [
+        "単一ではないInstagramのアルゴリズム構造",
+        "ユーザーが推薦と利用時間を制御する仕組み",
+        "背景とプラットフォーム透明性への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
+      ],
+      "source_label": "about.fb.com",
+      "cover": "assets/posts/1580343905457803375.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1580343905457803375",
+      "first_seen": "2026-12-09T22:02:28.431Z",
+      "kind": "feature",
+      "kind_confidence": 0.53
+    },
     {
       "id": "1580234568383074435",
       "title": "Google、法人向け「Geminiエージェント」を世界展開——マルチモデル対応と自律型「minis」を導入",
@@ -273,31 +298,6 @@
       "cover": "assets/posts/1579642976605573293.webp",
       "url": "https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1579642976605573293",
       "first_seen": "2026-12-07T23:37:13.970Z",
-      "kind": "feature",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1579353397268582522",
-      "title": "ElevenLabs、音声に空間と環境を付与する「Audio Effects」を発表",
-      "channel": "eleven-labs",
-      "category": "その他",
-      "date": "2026-12-07T04:26:32.876Z",
-      "excerpt": "ElevenLabsは2026年12月7日、「ElevenCreative」向けに新機能「Audio Effects」を公開しました。生成音声に電話回線風のフィルターや環境音、空間の残響などを単一の生成工程で直接適用できます。外部ソフトやプラグインによる後処…",
-      "lead": "ElevenLabsは2026年12月7日、「ElevenCreative」向けに新機能「Audio Effects」を公開しました。生成音声に電話回線風のフィルターや環境音、空間の残響などを単一の生成工程で直接適用できます。外部ソフトやプラグインによる後処理を不要とし、Text to SpeechやAgents、Flows、APIで即時利用可能です。",
-      "headings": [
-        "5つの音響コントロールと技術的特徴",
-        "従来のワークフローからの転換",
-        "各製品での実装と活用領域",
-        "今後の展望"
-      ],
-      "source_url": "https://elevenlabs.io/blog/introducing-audio-effects",
-      "source_urls": [
-        "https://elevenlabs.io/blog/introducing-audio-effects"
-      ],
-      "source_label": "elevenlabs.io",
-      "cover": "assets/posts/1579353397268582522.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579353397268582522",
-      "first_seen": "2026-12-07T04:26:32.876Z",
       "kind": "feature",
       "kind_confidence": 1
     }

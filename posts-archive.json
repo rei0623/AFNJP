@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-09T21:17:31.411Z",
+  "generated_at": "2026-12-09T22:17:33.152Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 667,
+  "count": 668,
   "posts": [
+    {
+      "id": "1580343905457803375",
+      "title": "Meta、Instagramのアルゴリズムを解説する動画ポッドキャスト「ReelTalk」を開始",
+      "channel": "meta",
+      "category": "Meta",
+      "date": "2026-12-09T22:02:28.431Z",
+      "excerpt": "Metaは2026年12月9日、Instagramの推薦アルゴリズムの仕組みとユーザー向けの制御機能を解説するオリジナル動画ポッドキャスト「ReelTalk」をオーストラリアで開始すると発表しました。オーストラリアのクリエイターであるジミー・リース氏がホスト…",
+      "lead": "Metaは2026年12月9日、Instagramの推薦アルゴリズムの仕組みとユーザー向けの制御機能を解説するオリジナル動画ポッドキャスト「ReelTalk」をオーストラリアで開始すると発表しました。オーストラリアのクリエイターであるジミー・リース氏がホストを務め、Instagramのプロダクト担当副社長（VP of Product）であるテッサ・ライオンズ氏へコミュニティからの疑問を直接投げかける構成です。",
+      "headings": [
+        "単一ではないInstagramのアルゴリズム構造",
+        "ユーザーが推薦と利用時間を制御する仕組み",
+        "背景とプラットフォーム透明性への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
+      ],
+      "source_label": "about.fb.com",
+      "cover": "assets/posts/1580343905457803375.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1580343905457803375",
+      "first_seen": "2026-12-09T22:02:28.431Z",
+      "kind": "feature",
+      "kind_confidence": 0.53
+    },
     {
       "id": "1580234568383074435",
       "title": "Google、法人向け「Geminiエージェント」を世界展開——マルチモデル対応と自律型「minis」を導入",
