@@ -1,8 +1,82 @@
 {
-  "generated_at": "2026-12-10T10:17:39.500Z",
+  "generated_at": "2026-12-10T11:17:50.996Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1580532645526511616",
+      "title": "Microsoft、AI時代の記憶基盤へ進化するAzure Storage刷新を発表",
+      "channel": "microsoft",
+      "category": "Microsoft",
+      "date": "2026-12-10T10:32:27.570Z",
+      "excerpt": "Microsoftは2026年12月9日、Ignite 2026で披露した「Azure AI core」の中核として、Azure Storageの大幅な刷新を発表しました。従来の基幹業務やクラウドネイティブ要件に加え、ステートレスなAIの文脈や状態を保持する…",
+      "lead": "Microsoftは2026年12月9日、Ignite 2026で披露した「Azure AI core」の中核として、Azure Storageの大幅な刷新を発表しました。従来の基幹業務やクラウドネイティブ要件に加え、ステートレスなAIの文脈や状態を保持する「AIのメモリ」としての機能を強化しています。",
+      "headings": [
+        "AI学習・推論・エージェント向けの新機能",
+        "クラウドネイティブ・基幹業務基盤の進化",
+        "企業・開発者への影響と注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "source_urls": [
+        "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"
+      ],
+      "source_label": "azure.microsoft.com",
+      "cover": "assets/posts/1580532645526511616.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1580532645526511616",
+      "first_seen": "2026-12-10T10:32:27.570Z",
+      "kind": "feature",
+      "kind_confidence": 0.98
+    },
+    {
+      "id": "1580532555315421226",
+      "title": "Tether AI Research、スマホからGPUまで動作する多言語音声認識モデル「TranscribePsy2」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-10T10:32:06.062Z",
+      "excerpt": "Tether AI Researchは2026年12月10日、第2世代のオープン音声認識（ASR）モデルファミリー「TranscribePsy2」を公開しました。欧州25言語に対応する627Mパラメータの「TranscribePsy2-0.6B」と、主要8言…",
+      "lead": "Tether AI Researchは2026年12月10日、第2世代のオープン音声認識（ASR）モデルファミリー「TranscribePsy2」を公開しました。欧州25言語に対応する627Mパラメータの「TranscribePsy2-0.6B」と、主要8言語に特化した254Mパラメータの「TranscribePsy2-250M-EU-sub」の2モデルで構成され、サーバー向けGPUからスマートフォンやノートPCのエッジ環境まで幅広く動作します。",
+      "headings": [
+        "モデル概要とベンチマーク性能",
+        "技術的詳細と実行環境",
+        "影響と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source_urls": [
+        "https://huggingface.co/blog/qvac/transcribepsy2"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1580532555315421226.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580532555315421226",
+      "first_seen": "2026-12-10T10:32:06.062Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1580531984634089502",
+      "title": "Monid、AIエージェント向け「Free TikTok API」を公開 動画検索や文字起こしを無料で提供",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-10T10:29:50.001Z",
+      "excerpt": "AIエージェント向けのツール統合プラットフォームを展開するMonidは、TikTokの公開データを無料で取得できる「Free TikTok API」を提供しています。サブスクリプション契約や個別のAPI契約を結ぶことなく、AIエージェントから動画検索、アカウ…",
+      "lead": "AIエージェント向けのツール統合プラットフォームを展開するMonidは、TikTokの公開データを無料で取得できる「Free TikTok API」を提供しています。サブスクリプション契約や個別のAPI契約を結ぶことなく、AIエージェントから動画検索、アカウント分析、コメント取得、さらには動画の文字起こしまでを実行できる点が特徴です。",
+      "headings": [
+        "6種類のエンドポイントと無料枠の仕様",
+        "SKILL.mdによる即時導入と4,400超のツール連携",
+        "開発者・マーケティング現場への影響と注意点"
+      ],
+      "source_url": "https://monid.ai/lp/free-tiktok-api",
+      "source_urls": [
+        "https://monid.ai/lp/free-tiktok-api"
+      ],
+      "source_label": "monid.ai",
+      "cover": "assets/posts/1580531984634089502.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580531984634089502",
+      "first_seen": "2026-12-10T10:29:50.001Z",
+      "kind": "tool",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1580373674924576808",
       "title": "Google、Gemini NotebookにGemini 4推論モデルを導入 ハルシネーション93%削減と大幅な高速化を実現",
@@ -225,81 +299,6 @@
       "first_seen": "2026-12-08T17:45:30.551Z",
       "kind": "model",
       "kind_confidence": 0.99
-    },
-    {
-      "id": "1579915063366651925",
-      "title": "Google検索に最新画像モデル「Nano Banana 3」がグローバル展開開始",
-      "channel": "gemini",
-      "category": "Google",
-      "date": "2026-12-08T17:38:24.509Z",
-      "excerpt": "Googleは2026年12月8日、同社で最も高精度とされる最新の画像生成・編集モデル「Nano Banana 3」をGoogle検索にグローバル展開すると発表しました。検索画面やAIモード、Googleレンズから直接、高度な画像生成や細かな編集が行えるよう…",
-      "lead": "Googleは2026年12月8日、同社で最も高精度とされる最新の画像生成・編集モデル「Nano Banana 3」をGoogle検索にグローバル展開すると発表しました。検索画面やAIモード、Googleレンズから直接、高度な画像生成や細かな編集が行えるようになります。",
-      "headings": [
-        "技術的詳細と主な進化点",
-        "利用方法と導入の背景",
-        "ユーザーへの影響と利用上の制約",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source_urls": [
-        "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1579915063366651925.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1579915063366651925",
-      "first_seen": "2026-12-08T17:38:24.509Z",
-      "kind": "model",
-      "kind_confidence": 0.77
-    },
-    {
-      "id": "1579914892507619429",
-      "title": "ElevenLabs、対話AIの文脈保持と業務自動化を実現する「Memory」「Routines」を発表",
-      "channel": "eleven-labs",
-      "category": "その他",
-      "date": "2026-12-08T17:37:43.773Z",
-      "excerpt": "ElevenLabsは2026年12月8日、同社のAIエージェント基盤「ElevenAgents」において、顧客の文脈を継続的に記憶する「Memory」と、対話前後の業務を自動化する「Routines」の2つの新機能を発表しました。Routinesはパブリッ…",
-      "lead": "ElevenLabsは2026年12月8日、同社のAIエージェント基盤「ElevenAgents」において、顧客の文脈を継続的に記憶する「Memory」と、対話前後の業務を自動化する「Routines」の2つの新機能を発表しました。Routinesはパブリックベータ版、Memoryはプライベートベータ版として提供が開始されています。",
-      "headings": [
-        "対話の文脈を構造化する「Memory」と業務を繋ぐ「Routines」",
-        "予測可能性を重視した設計と導入の背景",
-        "業界別の活用領域とガバナンス機能",
-        "今後の展望"
-      ],
-      "source_url": "https://elevenlabs.io/blog/memory-and-routines",
-      "source_urls": [
-        "https://elevenlabs.io/blog/memory-and-routines"
-      ],
-      "source_label": "elevenlabs.io",
-      "cover": "assets/posts/1579914892507619429.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579914892507619429",
-      "first_seen": "2026-12-08T17:37:43.773Z",
-      "kind": "feature",
-      "kind_confidence": 0.85
-    },
-    {
-      "id": "1579860315431116932",
-      "title": "Millennium、OpenAIとの複数年契約を拡大しChatGPTやCodexの活用を深化",
-      "channel": "open-ai",
-      "category": "Open AI",
-      "date": "2026-12-08T14:00:51.584Z",
-      "excerpt": "2026年12月8日、OpenAIは世界的なオルタナティブ投資運用会社Millenniumとの複数年契約を拡大し、ChatGPT、Codex、およびOpenAIの専門知見へのアクセスを広げることを発表しました。金融機関、銀行、ヘッジファンドの間でGPT-6 …",
-      "lead": "2026年12月8日、OpenAIは世界的なオルタナティブ投資運用会社Millenniumとの複数年契約を拡大し、ChatGPT、Codex、およびOpenAIの専門知見へのアクセスを広げることを発表しました。金融機関、銀行、ヘッジファンドの間でGPT-6 AstraやGPT-6.2 Solなどの導入が加速する中、複雑な金融ワークフローでのAI活用をさらに深化させる取り組みです。",
-      "headings": [
-        "契約拡大の内容と技術的ポイント",
-        "早期導入の実績と金融業界での文脈",
-        "金融実務とエンタープライズ市場への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://openai.com/index/millennium-expands-openai-access/",
-      "source_urls": [
-        "https://openai.com/index/millennium-expands-openai-access/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1579860315431116932.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1579860315431116932",
-      "first_seen": "2026-12-08T14:00:51.584Z",
-      "kind": "business",
-      "kind_confidence": 0.81
     }
   ]
 }

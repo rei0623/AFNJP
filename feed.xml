@@ -5,8 +5,32 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:32:27 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft、AI時代の記憶基盤へ進化するAzure Storage刷新を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1580532645526511616</link>
+      <guid isPermaLink="false">afnjp-1580532645526511616</guid>
+      <pubDate>Thu, 10 Dec 2026 10:32:27 GMT</pubDate>
+      <category>microsoft</category>
+      <description>Microsoftは2026年12月9日、Ignite 2026で披露した「Azure AI core」の中核として、Azure Storageの大幅な刷新を発表しました。従来の基幹業務やクラウドネイティブ要件に加え、ステートレスなAIの文脈や状態を保持する…</description>
+    </item>
+    <item>
+      <title>Tether AI Research、スマホからGPUまで動作する多言語音声認識モデル「TranscribePsy2」を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580532555315421226</link>
+      <guid isPermaLink="false">afnjp-1580532555315421226</guid>
+      <pubDate>Thu, 10 Dec 2026 10:32:06 GMT</pubDate>
+      <category>その他</category>
+      <description>Tether AI Researchは2026年12月10日、第2世代のオープン音声認識（ASR）モデルファミリー「TranscribePsy2」を公開しました。欧州25言語に対応する627Mパラメータの「TranscribePsy2-0.6B」と、主要8言…</description>
+    </item>
+    <item>
+      <title>Monid、AIエージェント向け「Free TikTok API」を公開 動画検索や文字起こしを無料で提供</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580531984634089502</link>
+      <guid isPermaLink="false">afnjp-1580531984634089502</guid>
+      <pubDate>Thu, 10 Dec 2026 10:29:50 GMT</pubDate>
+      <category>その他</category>
+      <description>AIエージェント向けのツール統合プラットフォームを展開するMonidは、TikTokの公開データを無料で取得できる「Free TikTok API」を提供しています。サブスクリプション契約や個別のAPI契約を結ぶことなく、AIエージェントから動画検索、アカウ…</description>
+    </item>
     <item>
       <title>Google、Gemini NotebookにGemini 4推論モデルを導入 ハルシネーション93%削減と大幅な高速化を実現</title>
       <link>https://discord.com/channels/1415350002255007784/1418011435287707648/threads/1580373674924576808</link>
@@ -78,30 +102,6 @@
       <pubDate>Tue, 08 Dec 2026 17:45:30 GMT</pubDate>
       <category>muse-spark</category>
       <description>Metaは2026年12月8日、軽量・高効率AIモデルの最新版「Muse Ember 1.1」を発表しました。前世代のMuse Ember 1.0からエージェント、コーディング、マルチモーダル性能を底上げしつつ、タスクあたりの実行コストを約半分に抑制していま…</description>
-    </item>
-    <item>
-      <title>Google検索に最新画像モデル「Nano Banana 3」がグローバル展開開始</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1579915063366651925</link>
-      <guid isPermaLink="false">afnjp-1579915063366651925</guid>
-      <pubDate>Tue, 08 Dec 2026 17:38:24 GMT</pubDate>
-      <category>gemini</category>
-      <description>Googleは2026年12月8日、同社で最も高精度とされる最新の画像生成・編集モデル「Nano Banana 3」をGoogle検索にグローバル展開すると発表しました。検索画面やAIモード、Googleレンズから直接、高度な画像生成や細かな編集が行えるよう…</description>
-    </item>
-    <item>
-      <title>ElevenLabs、対話AIの文脈保持と業務自動化を実現する「Memory」「Routines」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1579914892507619429</link>
-      <guid isPermaLink="false">afnjp-1579914892507619429</guid>
-      <pubDate>Tue, 08 Dec 2026 17:37:43 GMT</pubDate>
-      <category>eleven-labs</category>
-      <description>ElevenLabsは2026年12月8日、同社のAIエージェント基盤「ElevenAgents」において、顧客の文脈を継続的に記憶する「Memory」と、対話前後の業務を自動化する「Routines」の2つの新機能を発表しました。Routinesはパブリッ…</description>
-    </item>
-    <item>
-      <title>Millennium、OpenAIとの複数年契約を拡大しChatGPTやCodexの活用を深化</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1579860315431116932</link>
-      <guid isPermaLink="false">afnjp-1579860315431116932</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:51 GMT</pubDate>
-      <category>open-ai</category>
-      <description>2026年12月8日、OpenAIは世界的なオルタナティブ投資運用会社Millenniumとの複数年契約を拡大し、ChatGPT、Codex、およびOpenAIの専門知見へのアクセスを広げることを発表しました。金融機関、銀行、ヘッジファンドの間でGPT-6 …</description>
     </item>
   </channel>
 </rss>
