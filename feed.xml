@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:32:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:12:17 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google、Gemini搭載スマートグラスを販売開始 70言語超のリアルタイム翻訳やカメラ連携を実現</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580587968433881140</link>
+      <guid isPermaLink="false">afnjp-1580587968433881140</guid>
+      <pubDate>Thu, 10 Dec 2026 14:12:17 GMT</pubDate>
+      <category>google</category>
+      <description>Googleは2026年12月10日、Samsungとの協業のもと、アイウェアブランドのGentle MonsterおよびWarby Parkerと展開する「インテリジェントアイウェア」の販売をオンラインおよび実店舗で開始しました。Googleの生成AI「G…</description>
+    </item>
     <item>
       <title>Microsoft、AI時代の記憶基盤へ進化するAzure Storage刷新を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1580532645526511616</link>
@@ -94,14 +102,6 @@
       <pubDate>Tue, 08 Dec 2026 23:50:45 GMT</pubDate>
       <category>その他</category>
       <description>Cloudflareは2026年12月8日、同社のネットワークを利用するすべてのWebサイトを対象に、検索エンジンやAIサービスによるページ発見を支援する新設定「Share site and page insights」を全プランへ拡大すると発表しました。2…</description>
-    </item>
-    <item>
-      <title>Meta、長文コストを大幅削減した高効率モデル「Muse Ember 1.1」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1491820892789936220/threads/1579916850316316803</link>
-      <guid isPermaLink="false">afnjp-1579916850316316803</guid>
-      <pubDate>Tue, 08 Dec 2026 17:45:30 GMT</pubDate>
-      <category>muse-spark</category>
-      <description>Metaは2026年12月8日、軽量・高効率AIモデルの最新版「Muse Ember 1.1」を発表しました。前世代のMuse Ember 1.0からエージェント、コーディング、マルチモーダル性能を底上げしつつ、タスクあたりの実行コストを約半分に抑制していま…</description>
     </item>
   </channel>
 </rss>

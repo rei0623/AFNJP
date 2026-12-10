@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-10T13:17:31.931Z",
+  "generated_at": "2026-12-10T14:17:35.644Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1580587968433881140",
+      "title": "Google、Gemini搭載スマートグラスを販売開始 70言語超のリアルタイム翻訳やカメラ連携を実現",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-10T14:12:17.579Z",
+      "excerpt": "Googleは2026年12月10日、Samsungとの協業のもと、アイウェアブランドのGentle MonsterおよびWarby Parkerと展開する「インテリジェントアイウェア」の販売をオンラインおよび実店舗で開始しました。Googleの生成AI「G…",
+      "lead": "Googleは2026年12月10日、Samsungとの協業のもと、アイウェアブランドのGentle MonsterおよびWarby Parkerと展開する「インテリジェントアイウェア」の販売をオンラインおよび実店舗で開始しました。Googleの生成AI「Gemini」を統合した日常使いの眼鏡型デバイスであり、画面を見ずに音声や視界情報を通じてハンズフリーで支援を受けられる点が特徴です。",
+      "headings": [
+        "ハードウェア構成とマルチモーダルAIの連携",
+        "リアルタイム翻訳とエコシステム統合の狙い",
+        "市場への影響と現時点の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1580587968433881140.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580587968433881140",
+      "first_seen": "2026-12-10T14:12:17.579Z",
+      "kind": "feature",
+      "kind_confidence": 0.38
+    },
     {
       "id": "1580532645526511616",
       "title": "Microsoft、AI時代の記憶基盤へ進化するAzure Storage刷新を発表",
@@ -275,30 +300,6 @@
       "first_seen": "2026-12-08T23:50:45.817Z",
       "kind": "feature",
       "kind_confidence": 1
-    },
-    {
-      "id": "1579916850316316803",
-      "title": "Meta、長文コストを大幅削減した高効率モデル「Muse Ember 1.1」を発表",
-      "channel": "muse-spark",
-      "category": "Meta",
-      "date": "2026-12-08T17:45:30.551Z",
-      "excerpt": "Metaは2026年12月8日、軽量・高効率AIモデルの最新版「Muse Ember 1.1」を発表しました。前世代のMuse Ember 1.0からエージェント、コーディング、マルチモーダル性能を底上げしつつ、タスクあたりの実行コストを約半分に抑制していま…",
-      "lead": "Metaは2026年12月8日、軽量・高効率AIモデルの最新版「Muse Ember 1.1」を発表しました。前世代のMuse Ember 1.0からエージェント、コーディング、マルチモーダル性能を底上げしつつ、タスクあたりの実行コストを約半分に抑制しています。12月15日までの無料提供に加え、長文プロンプトへの追加料金を撤廃した価格改定も実施されました。",
-      "headings": [
-        "アーキテクチャ刷新による長文処理コストの低減",
-        "エージェント・コーディング・マルチモーダル性能の進化",
-        "サブエージェント活用と提供体制・安全性"
-      ],
-      "source_url": "https://research.meta.ai/blog/muse-ember-1-1",
-      "source_urls": [
-        "https://research.meta.ai/blog/muse-ember-1-1"
-      ],
-      "source_label": "research.meta.ai",
-      "cover": "assets/posts/1579916850316316803.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1491820892789936220/threads/1579916850316316803",
-      "first_seen": "2026-12-08T17:45:30.551Z",
-      "kind": "model",
-      "kind_confidence": 0.99
     }
   ]
 }
