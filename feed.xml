@@ -5,8 +5,24 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:02:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:46 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google、Gemini NotebookにGemini 4推論モデルを導入 ハルシネーション93%削減と大幅な高速化を実現</title>
+      <link>https://discord.com/channels/1415350002255007784/1418011435287707648/threads/1580373674924576808</link>
+      <guid isPermaLink="false">afnjp-1580373674924576808</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:46 GMT</pubDate>
+      <category>gemini-notebook</category>
+      <description>Googleは、リサーチ・学習支援ツール「Gemini Notebook」のチャット機能に最新の「Gemini 4」推論モデルを導入する大型アップデートを発表しました。Google AIサブスクライバー向けに提供が開始されており、ハルシネーションの93%削減…</description>
+    </item>
+    <item>
+      <title>Google AI Ultra、外部コーディングエージェント7種でGemini 4を開放</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580373578552180817</link>
+      <guid isPermaLink="false">afnjp-1580373578552180817</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:23 GMT</pubDate>
+      <category>gemini</category>
+      <description>Googleは2026年12月9日、個人向けサブスクリプション「Google AI Ultra」の契約者を対象に、サードパーティ製コーディングエージェント上で最新のGemini 4モデルを直接利用できる30日間のパイロットプログラムを開始しました。既存のGo…</description>
+    </item>
     <item>
       <title>Meta、Instagramのアルゴリズムを解説する動画ポッドキャスト「ReelTalk」を開始</title>
       <link>https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1580343905457803375</link>
@@ -86,22 +102,6 @@
       <pubDate>Tue, 08 Dec 2026 14:00:51 GMT</pubDate>
       <category>open-ai</category>
       <description>2026年12月8日、OpenAIは世界的なオルタナティブ投資運用会社Millenniumとの複数年契約を拡大し、ChatGPT、Codex、およびOpenAIの専門知見へのアクセスを広げることを発表しました。金融機関、銀行、ヘッジファンドの間でGPT-6 …</description>
-    </item>
-    <item>
-      <title>Anthropic、QuickBooksの総勘定元帳を直接操作できるClaudeプラグインを提供開始</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1579860242601091202</link>
-      <guid isPermaLink="false">afnjp-1579860242601091202</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:34 GMT</pubDate>
-      <category>claude</category>
-      <description>Anthropicは2026年12月8日、Intuitとの提携により開発した「QuickBooks in Claude」および会計士向け「Intuit Accountant Suite（ベータ版）」プラグインの提供を開始しました。AIパートナー経由でQuic…</description>
-    </item>
-    <item>
-      <title>Google Labs「Pomelli」、写真や動画から販促用ショート動画を自動生成する3つの新形式を追加</title>
-      <link>https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1579642976605573293</link>
-      <guid isPermaLink="false">afnjp-1579642976605573293</guid>
-      <pubDate>Mon, 07 Dec 2026 23:37:13 GMT</pubDate>
-      <category>google-labs</category>
-      <description>Google Labsは2026年12月7日、中小企業向けの実験的AIマーケティングツール「Pomelli」において、手元の写真や動画クリップから販促用ショート動画を生成できる3種類の新しい動画フォーマットを追加したと発表しました。既存のブランド要素を維持し…</description>
     </item>
   </channel>
 </rss>

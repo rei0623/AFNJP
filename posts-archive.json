@@ -1,9 +1,59 @@
 {
-  "generated_at": "2026-12-09T23:17:31.213Z",
+  "generated_at": "2026-12-10T00:17:34.125Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 668,
+  "count": 670,
   "posts": [
+    {
+      "id": "1580373674924576808",
+      "title": "Google、Gemini NotebookにGemini 4推論モデルを導入 ハルシネーション93%削減と大幅な高速化を実現",
+      "channel": "gemini-notebook",
+      "category": "Google",
+      "date": "2026-12-10T00:00:46.025Z",
+      "excerpt": "Googleは、リサーチ・学習支援ツール「Gemini Notebook」のチャット機能に最新の「Gemini 4」推論モデルを導入する大型アップデートを発表しました。Google AIサブスクライバー向けに提供が開始されており、ハルシネーションの93%削減…",
+      "lead": "Googleは、リサーチ・学習支援ツール「Gemini Notebook」のチャット機能に最新の「Gemini 4」推論モデルを導入する大型アップデートを発表しました。Google AIサブスクライバー向けに提供が開始されており、ハルシネーションの93%削減や複雑なクエリの33%以上の高速化に加え、Web検索の完全無効化などソース制御機能も強化されています。",
+      "headings": [
+        "Gemini 4による推論・検索・計算処理の強化",
+        "応答速度の向上とGemini Decisions APIの導入",
+        "ソース制御の拡充と実務・学習への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1580373674924576808.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1418011435287707648/threads/1580373674924576808",
+      "first_seen": "2026-12-10T00:00:46.025Z",
+      "kind": "feature",
+      "kind_confidence": 0.79
+    },
+    {
+      "id": "1580373578552180817",
+      "title": "Google AI Ultra、外部コーディングエージェント7種でGemini 4を開放",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-10T00:00:23.048Z",
+      "excerpt": "Googleは2026年12月9日、個人向けサブスクリプション「Google AI Ultra」の契約者を対象に、サードパーティ製コーディングエージェント上で最新のGemini 4モデルを直接利用できる30日間のパイロットプログラムを開始しました。既存のGo…",
+      "lead": "Googleは2026年12月9日、個人向けサブスクリプション「Google AI Ultra」の契約者を対象に、サードパーティ製コーディングエージェント上で最新のGemini 4モデルを直接利用できる30日間のパイロットプログラムを開始しました。既存のGoogle Antigravityなどの利用枠を消費せず、専用の月間利用枠で試用できます。",
+      "headings": [
+        "対象ツールと利用可能な4つのモデル",
+        "認証の安全性と既存環境との位置づけ",
+        "対象アカウントの制約と規約上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1580373578552180817.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580373578552180817",
+      "first_seen": "2026-12-10T00:00:23.048Z",
+      "kind": "feature",
+      "kind_confidence": 0.7
+    },
     {
       "id": "1580343905457803375",
       "title": "Meta、Instagramのアルゴリズムを解説する動画ポッドキャスト「ReelTalk」を開始",
