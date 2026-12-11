@@ -1,9 +1,83 @@
 {
-  "generated_at": "2026-12-11T02:17:35.203Z",
+  "generated_at": "2026-12-11T03:17:33.099Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 674,
+  "count": 677,
   "posts": [
+    {
+      "id": "1580783151058522232",
+      "title": "Google、次世代音声認識モデル「Gemini Transcribe 1」と「Live 1」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-11T03:07:52.743Z",
+      "excerpt": "Googleは2026年12月10日、新たな命名体系を採用した音声認識モデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表しました。リアルタイムの音声エージェント向けストリーミング処理と、最長8時間の録…",
+      "lead": "Googleは2026年12月10日、新たな命名体系を採用した音声認識モデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表しました。リアルタイムの音声エージェント向けストリーミング処理と、最長8時間の録音を扱うバッチ処理の双方で精度と速度を高めています。開発者向けAPIや法人向け基盤に加え、YouTubeの自動字幕など一般向け製品にも展開されます。",
+      "headings": [
+        "2つのモデル構成と技術的詳細",
+        "ベンチマーク結果と従来モデルからの進化",
+        "開発者・企業への影響と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1580783151058522232.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580783151058522232",
+      "first_seen": "2026-12-11T03:07:52.743Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1580782950881169590",
+      "title": "Anthropic、「Claude Duet」を一般公開しウェイトリストを廃止",
+      "channel": "claude",
+      "category": "Anthropic",
+      "date": "2026-12-11T03:07:05.017Z",
+      "excerpt": "Anthropicは2026年12月10日、業務向けプロアクティブAIエージェント「Claude Duet」のリサーチプレビューを終了し、ウェイトリストを廃止したと発表しました。150か国以上でPro、Max、Ultra、Teamプランの契約者向けに提供を開…",
+      "lead": "Anthropicは2026年12月10日、業務向けプロアクティブAIエージェント「Claude Duet」のリサーチプレビューを終了し、ウェイトリストを廃止したと発表しました。150か国以上でPro、Max、Ultra、Teamプランの契約者向けに提供を開始しており、iOS、Android、MacおよびWebから利用できます。Enterpriseプランについては、営業窓口またはアカウントチームを通じたプライベートベータの申請を受け付けています。",
+      "headings": [
+        "4つの主要改善と他製品との連携強化",
+        "クラウド実行基盤と多層的な安全設計",
+        "導入の意義と運用上の注意点"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1580782950881169590.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1580782950881169590",
+      "first_seen": "2026-12-11T03:07:05.017Z",
+      "kind": "feature",
+      "kind_confidence": 0.41
+    },
+    {
+      "id": "1580782773327634443",
+      "title": "Google、Gemini in Chromeの「スキル」機能を大幅刷新 参照ファイル添付や自動適用に対応",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-11T03:06:22.685Z",
+      "excerpt": "Googleは2026年12月10日、デスクトップ版ChromeのAI機能「Gemini in Chrome」における「スキル（Skills）」の3つのアップデートを発表しました。参照ファイルの添付、チャット形式でのスキル構築、そして閲覧中のページに応じたス…",
+      "lead": "Googleは2026年12月10日、デスクトップ版ChromeのAI機能「Gemini in Chrome」における「スキル（Skills）」の3つのアップデートを発表しました。参照ファイルの添付、チャット形式でのスキル構築、そして閲覧中のページに応じたスキルの自動適用に対応し、ブラウザ上での反復作業の自動化を大きく前進させています。",
+      "headings": [
+        "3つの主要アップデートと技術的特徴",
+        "背景とセキュリティ設計の重要性",
+        "利用環境と導入上のポイント",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "source_urls": [
+        "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1580782773327634443.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580782773327634443",
+      "first_seen": "2026-12-11T03:06:22.685Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
     {
       "id": "1580587968433881140",
       "title": "Google、Gemini搭載スマートグラスを販売開始 70言語超のリアルタイム翻訳やカメラ連携を実現",

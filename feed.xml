@@ -5,8 +5,32 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:12:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:07:52 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google、次世代音声認識モデル「Gemini Transcribe 1」と「Live 1」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580783151058522232</link>
+      <guid isPermaLink="false">afnjp-1580783151058522232</guid>
+      <pubDate>Fri, 11 Dec 2026 03:07:52 GMT</pubDate>
+      <category>gemini</category>
+      <description>Googleは2026年12月10日、新たな命名体系を採用した音声認識モデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表しました。リアルタイムの音声エージェント向けストリーミング処理と、最長8時間の録…</description>
+    </item>
+    <item>
+      <title>Anthropic、「Claude Duet」を一般公開しウェイトリストを廃止</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1580782950881169590</link>
+      <guid isPermaLink="false">afnjp-1580782950881169590</guid>
+      <pubDate>Fri, 11 Dec 2026 03:07:05 GMT</pubDate>
+      <category>claude</category>
+      <description>Anthropicは2026年12月10日、業務向けプロアクティブAIエージェント「Claude Duet」のリサーチプレビューを終了し、ウェイトリストを廃止したと発表しました。150か国以上でPro、Max、Ultra、Teamプランの契約者向けに提供を開…</description>
+    </item>
+    <item>
+      <title>Google、Gemini in Chromeの「スキル」機能を大幅刷新 参照ファイル添付や自動適用に対応</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580782773327634443</link>
+      <guid isPermaLink="false">afnjp-1580782773327634443</guid>
+      <pubDate>Fri, 11 Dec 2026 03:06:22 GMT</pubDate>
+      <category>google</category>
+      <description>Googleは2026年12月10日、デスクトップ版ChromeのAI機能「Gemini in Chrome」における「スキル（Skills）」の3つのアップデートを発表しました。参照ファイルの添付、チャット形式でのスキル構築、そして閲覧中のページに応じたス…</description>
+    </item>
     <item>
       <title>Google、Gemini搭載スマートグラスを販売開始 70言語超のリアルタイム翻訳やカメラ連携を実現</title>
       <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580587968433881140</link>
@@ -78,30 +102,6 @@
       <pubDate>Tue, 08 Dec 2026 23:52:14 GMT</pubDate>
       <category>その他</category>
       <description>AWSは2026年12月8日、同年11月20日に提供を開始したAmazon Transcribeの同期型文字起こしAPI「TranscribeAudio」の技術解説ブログを公開しました。録音済みの音声ファイルを1回のリクエストで送信するだけで、ジョブ管理やポ…</description>
-    </item>
-    <item>
-      <title>Anthropic、Slack向けエージェント「Claude Tag」を一般提供開始</title>
-      <link>https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1580009012504694845</link>
-      <guid isPermaLink="false">afnjp-1580009012504694845</guid>
-      <pubDate>Tue, 08 Dec 2026 23:51:43 GMT</pubDate>
-      <category>anthropic</category>
-      <description>Anthropicは2026年12月8日、Slack上でチームの一員のように協調動作するAIエージェント機能「Claude Tag」の一般提供（GA）を開始したと発表しました。6月のベータ公開以降、100カ国以上・2万社超の組織が毎週利用しています。一般提供…</description>
-    </item>
-    <item>
-      <title>AllenAIが科学論文・特許検索向け埋め込みモデル群「SPECTER3」と評価基盤「SPECTER-Bench」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008911065448449</link>
-      <guid isPermaLink="false">afnjp-1580008911065448449</guid>
-      <pubDate>Tue, 08 Dec 2026 23:51:19 GMT</pubDate>
-      <category>その他</category>
-      <description>Allen Institute for AI（AllenAI）は、科学論文や特許の検索向けに特化した埋め込みモデル群「SPECTER3」と、学習・評価スイート「SPECTER-Bench」を発表しました。従来のSPECTER2における最大512トークンの入力…</description>
-    </item>
-    <item>
-      <title>Cloudflare、全プランでAI向けサイト発見支援機能「Share site and page insights」を標準提供へ</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008769604161720</link>
-      <guid isPermaLink="false">afnjp-1580008769604161720</guid>
-      <pubDate>Tue, 08 Dec 2026 23:50:45 GMT</pubDate>
-      <category>その他</category>
-      <description>Cloudflareは2026年12月8日、同社のネットワークを利用するすべてのWebサイトを対象に、検索エンジンやAIサービスによるページ発見を支援する新設定「Share site and page insights」を全プランへ拡大すると発表しました。2…</description>
     </item>
   </channel>
 </rss>

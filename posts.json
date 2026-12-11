@@ -1,8 +1,82 @@
 {
-  "generated_at": "2026-12-11T02:17:35.210Z",
+  "generated_at": "2026-12-11T03:17:33.107Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1580783151058522232",
+      "title": "Google、次世代音声認識モデル「Gemini Transcribe 1」と「Live 1」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-11T03:07:52.743Z",
+      "excerpt": "Googleは2026年12月10日、新たな命名体系を採用した音声認識モデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表しました。リアルタイムの音声エージェント向けストリーミング処理と、最長8時間の録…",
+      "lead": "Googleは2026年12月10日、新たな命名体系を採用した音声認識モデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表しました。リアルタイムの音声エージェント向けストリーミング処理と、最長8時間の録音を扱うバッチ処理の双方で精度と速度を高めています。開発者向けAPIや法人向け基盤に加え、YouTubeの自動字幕など一般向け製品にも展開されます。",
+      "headings": [
+        "2つのモデル構成と技術的詳細",
+        "ベンチマーク結果と従来モデルからの進化",
+        "開発者・企業への影響と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1580783151058522232.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580783151058522232",
+      "first_seen": "2026-12-11T03:07:52.743Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1580782950881169590",
+      "title": "Anthropic、「Claude Duet」を一般公開しウェイトリストを廃止",
+      "channel": "claude",
+      "category": "Anthropic",
+      "date": "2026-12-11T03:07:05.017Z",
+      "excerpt": "Anthropicは2026年12月10日、業務向けプロアクティブAIエージェント「Claude Duet」のリサーチプレビューを終了し、ウェイトリストを廃止したと発表しました。150か国以上でPro、Max、Ultra、Teamプランの契約者向けに提供を開…",
+      "lead": "Anthropicは2026年12月10日、業務向けプロアクティブAIエージェント「Claude Duet」のリサーチプレビューを終了し、ウェイトリストを廃止したと発表しました。150か国以上でPro、Max、Ultra、Teamプランの契約者向けに提供を開始しており、iOS、Android、MacおよびWebから利用できます。Enterpriseプランについては、営業窓口またはアカウントチームを通じたプライベートベータの申請を受け付けています。",
+      "headings": [
+        "4つの主要改善と他製品との連携強化",
+        "クラウド実行基盤と多層的な安全設計",
+        "導入の意義と運用上の注意点"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1580782950881169590.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1580782950881169590",
+      "first_seen": "2026-12-11T03:07:05.017Z",
+      "kind": "feature",
+      "kind_confidence": 0.41
+    },
+    {
+      "id": "1580782773327634443",
+      "title": "Google、Gemini in Chromeの「スキル」機能を大幅刷新 参照ファイル添付や自動適用に対応",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-11T03:06:22.685Z",
+      "excerpt": "Googleは2026年12月10日、デスクトップ版ChromeのAI機能「Gemini in Chrome」における「スキル（Skills）」の3つのアップデートを発表しました。参照ファイルの添付、チャット形式でのスキル構築、そして閲覧中のページに応じたス…",
+      "lead": "Googleは2026年12月10日、デスクトップ版ChromeのAI機能「Gemini in Chrome」における「スキル（Skills）」の3つのアップデートを発表しました。参照ファイルの添付、チャット形式でのスキル構築、そして閲覧中のページに応じたスキルの自動適用に対応し、ブラウザ上での反復作業の自動化を大きく前進させています。",
+      "headings": [
+        "3つの主要アップデートと技術的特徴",
+        "背景とセキュリティ設計の重要性",
+        "利用環境と導入上のポイント",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "source_urls": [
+        "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1580782773327634443.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580782773327634443",
+      "first_seen": "2026-12-11T03:06:22.685Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
     {
       "id": "1580587968433881140",
       "title": "Google、Gemini搭載スマートグラスを販売開始 70言語超のリアルタイム翻訳やカメラ連携を実現",
@@ -225,81 +299,6 @@
       "first_seen": "2026-12-08T23:52:14.133Z",
       "kind": "tool",
       "kind_confidence": 0.46
-    },
-    {
-      "id": "1580009012504694845",
-      "title": "Anthropic、Slack向けエージェント「Claude Tag」を一般提供開始",
-      "channel": "anthropic",
-      "category": "Anthropic",
-      "date": "2026-12-08T23:51:43.729Z",
-      "excerpt": "Anthropicは2026年12月8日、Slack上でチームの一員のように協調動作するAIエージェント機能「Claude Tag」の一般提供（GA）を開始したと発表しました。6月のベータ公開以降、100カ国以上・2万社超の組織が毎週利用しています。一般提供…",
-      "lead": "Anthropicは2026年12月8日、Slack上でチームの一員のように協調動作するAIエージェント機能「Claude Tag」の一般提供（GA）を開始したと発表しました。6月のベータ公開以降、100カ国以上・2万社超の組織が毎週利用しています。一般提供にあたり、個人用コネクタ連携やSlack Connect対応、Enterprise向け管理APIなど、実運用を見据えた機能が拡充されました。",
-      "headings": [
-        "スレッド内の自律動作と外部ツール連携",
-        "管理者向け統制とセキュリティ設計",
-        "料金体系と導入時の制約事項",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/claude-tag-generally-available-in-slack",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/claude-tag-generally-available-in-slack"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1580009012504694845.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1580009012504694845",
-      "first_seen": "2026-12-08T23:51:43.729Z",
-      "kind": "feature",
-      "kind_confidence": 0.79
-    },
-    {
-      "id": "1580008911065448449",
-      "title": "AllenAIが科学論文・特許検索向け埋め込みモデル群「SPECTER3」と評価基盤「SPECTER-Bench」を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-08T23:51:19.544Z",
-      "excerpt": "Allen Institute for AI（AllenAI）は、科学論文や特許の検索向けに特化した埋め込みモデル群「SPECTER3」と、学習・評価スイート「SPECTER-Bench」を発表しました。従来のSPECTER2における最大512トークンの入力…",
-      "lead": "Allen Institute for AI（AllenAI）は、科学論文や特許の検索向けに特化した埋め込みモデル群「SPECTER3」と、学習・評価スイート「SPECTER-Bench」を発表しました。従来のSPECTER2における最大512トークンの入力制限やタスク別アダプタ構成から刷新され、最大32,000トークンの長文対応やタスク指示プロンプト、特許データおよび研究エージェント由来のクエリへの対応を取り入れています。",
-      "headings": [
-        "SPECTER2からの進化とモデルラインナップ",
-        "学習レシピとSPECTER-Benchによる評価",
-        "導入時の留意点と影響",
-        "今後の展望"
-      ],
-      "source_url": "https://huggingface.co/blog/allenai/specter3",
-      "source_urls": [
-        "https://huggingface.co/blog/allenai/specter3"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1580008911065448449.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008911065448449",
-      "first_seen": "2026-12-08T23:51:19.544Z",
-      "kind": "model",
-      "kind_confidence": 0.89
-    },
-    {
-      "id": "1580008769604161720",
-      "title": "Cloudflare、全プランでAI向けサイト発見支援機能「Share site and page insights」を標準提供へ",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-08T23:50:45.817Z",
-      "excerpt": "Cloudflareは2026年12月8日、同社のネットワークを利用するすべてのWebサイトを対象に、検索エンジンやAIサービスによるページ発見を支援する新設定「Share site and page insights」を全プランへ拡大すると発表しました。2…",
-      "lead": "Cloudflareは2026年12月8日、同社のネットワークを利用するすべてのWebサイトを対象に、検索エンジンやAIサービスによるページ発見を支援する新設定「Share site and page insights」を全プランへ拡大すると発表しました。2026年12月8日以降の新規登録サイトには即時適用され、既存サイトについても2027年1月15日から順次インサイトの共有が開始されます。",
-      "headings": [
-        "発表の背景とパイロット実証の成果",
-        "共有されるデータの仕組みとプライバシー保護",
-        "サイト運営者の制御権限と導入上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.cloudflare.com/ai-discovery/",
-      "source_urls": [
-        "https://blog.cloudflare.com/ai-discovery/"
-      ],
-      "source_label": "blog.cloudflare.com",
-      "cover": "assets/posts/1580008769604161720.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580008769604161720",
-      "first_seen": "2026-12-08T23:50:45.817Z",
-      "kind": "feature",
-      "kind_confidence": 1
     }
   ]
 }
