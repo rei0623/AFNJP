@@ -5,8 +5,24 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:33:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:55:15 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ローカル環境で再生速度超えの楽曲生成を実現する「ACE Music v1 Flash」公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1581081965707268288</link>
+      <guid isPermaLink="false">afnjp-1581081965707268288</guid>
+      <pubDate>Fri, 11 Dec 2026 22:55:15 GMT</pubDate>
+      <category>その他</category>
+      <description>ACE-Musicは、ローカル環境向けに特化した楽曲生成モデル「ACE Music v1 Flash」のリポジトリを公開しました。テキストの説明や任意の歌詞から、最大10分・48kHzステレオの楽曲を30言語またはインストゥルメンタルで生成し、再生速度を上回…</description>
+    </item>
+    <item>
+      <title>OpenAI、新フラッグシップ「GPT-6.3 Astra」を発表：動画・音声の直接認識と大幅なコスト効率化を実現</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1581072662330081331</link>
+      <guid isPermaLink="false">afnjp-1581072662330081331</guid>
+      <pubDate>Fri, 11 Dec 2026 22:18:17 GMT</pubDate>
+      <category>chatgpt</category>
+      <description>OpenAIは、最も高度な業務に向けた新フラッグシップモデル「GPT-6.3 Astra」を発表しました。コーディング、ビジュアルデザイン、専門業務の性能を引き上げつつ、APIの提供速度を25%向上させ、競合モデルを大きく下回るタスク当たりコストを実現してい…</description>
+    </item>
     <item>
       <title>ElevenLabs、耐量子暗号（PQC）への移行を加速し音声通信を保護</title>
       <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1580985998651686922</link>
@@ -86,22 +102,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:46 GMT</pubDate>
       <category>gemini-notebook</category>
       <description>Googleは、リサーチ・学習支援ツール「Gemini Notebook」のチャット機能に最新の「Gemini 4」推論モデルを導入する大型アップデートを発表しました。Google AIサブスクライバー向けに提供が開始されており、ハルシネーションの93%削減…</description>
-    </item>
-    <item>
-      <title>Google AI Ultra、外部コーディングエージェント7種でGemini 4を開放</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580373578552180817</link>
-      <guid isPermaLink="false">afnjp-1580373578552180817</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:23 GMT</pubDate>
-      <category>gemini</category>
-      <description>Googleは2026年12月9日、個人向けサブスクリプション「Google AI Ultra」の契約者を対象に、サードパーティ製コーディングエージェント上で最新のGemini 4モデルを直接利用できる30日間のパイロットプログラムを開始しました。既存のGo…</description>
-    </item>
-    <item>
-      <title>Meta、Instagramのアルゴリズムを解説する動画ポッドキャスト「ReelTalk」を開始</title>
-      <link>https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1580343905457803375</link>
-      <guid isPermaLink="false">afnjp-1580343905457803375</guid>
-      <pubDate>Wed, 09 Dec 2026 22:02:28 GMT</pubDate>
-      <category>meta</category>
-      <description>Metaは2026年12月9日、Instagramの推薦アルゴリズムの仕組みとユーザー向けの制御機能を解説するオリジナル動画ポッドキャスト「ReelTalk」をオーストラリアで開始すると発表しました。オーストラリアのクリエイターであるジミー・リース氏がホスト…</description>
     </item>
   </channel>
 </rss>

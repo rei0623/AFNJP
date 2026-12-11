@@ -1,9 +1,58 @@
 {
-  "generated_at": "2026-12-11T22:17:38.217Z",
+  "generated_at": "2026-12-11T23:17:35.379Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 679,
+  "count": 681,
   "posts": [
+    {
+      "id": "1581081965707268288",
+      "title": "ローカル環境で再生速度超えの楽曲生成を実現する「ACE Music v1 Flash」公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-11T22:55:15.707Z",
+      "excerpt": "ACE-Musicは、ローカル環境向けに特化した楽曲生成モデル「ACE Music v1 Flash」のリポジトリを公開しました。テキストの説明や任意の歌詞から、最大10分・48kHzステレオの楽曲を30言語またはインストゥルメンタルで生成し、再生速度を上回…",
+      "lead": "ACE-Musicは、ローカル環境向けに特化した楽曲生成モデル「ACE Music v1 Flash」のリポジトリを公開しました。テキストの説明や任意の歌詞から、最大10分・48kHzステレオの楽曲を30言語またはインストゥルメンタルで生成し、再生速度を上回るリアルタイムストリーミングを可能にします。",
+      "headings": [
+        "技術的詳細",
+        "背景と文脈",
+        "影響と利用上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source_urls": [
+        "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      ],
+      "source_label": "github.com",
+      "cover": "assets/posts/1581081965707268288.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1581081965707268288",
+      "first_seen": "2026-12-11T22:55:15.707Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1581072662330081331",
+      "title": "OpenAI、新フラッグシップ「GPT-6.3 Astra」を発表：動画・音声の直接認識と大幅なコスト効率化を実現",
+      "channel": "chatgpt",
+      "category": "Open AI",
+      "date": "2026-12-11T22:18:17.609Z",
+      "excerpt": "OpenAIは、最も高度な業務に向けた新フラッグシップモデル「GPT-6.3 Astra」を発表しました。コーディング、ビジュアルデザイン、専門業務の性能を引き上げつつ、APIの提供速度を25%向上させ、競合モデルを大きく下回るタスク当たりコストを実現してい…",
+      "lead": "OpenAIは、最も高度な業務に向けた新フラッグシップモデル「GPT-6.3 Astra」を発表しました。コーディング、ビジュアルデザイン、専門業務の性能を引き上げつつ、APIの提供速度を25%向上させ、競合モデルを大きく下回るタスク当たりコストを実現しています。Astraシリーズとして初めて動きと音を直接認識する能力を備え、長時間の自律推論を行う「持続モード」も導入されました。",
+      "headings": [
+        "技術的詳細：動画・音声の直接認識と「持続モード」",
+        "主要ベンチマークと競合モデルとの比較",
+        "開発者・企業への影響と運用上の注意点"
+      ],
+      "source_url": "https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/",
+      "source_urls": [
+        "https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1581072662330081331.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1581072662330081331",
+      "first_seen": "2026-12-11T22:18:17.609Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1580985998651686922",
       "title": "ElevenLabs、耐量子暗号（PQC）への移行を加速し音声通信を保護",

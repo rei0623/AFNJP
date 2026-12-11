@@ -1,8 +1,57 @@
 {
-  "generated_at": "2026-12-11T22:17:38.223Z",
+  "generated_at": "2026-12-11T23:17:35.384Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1581081965707268288",
+      "title": "ローカル環境で再生速度超えの楽曲生成を実現する「ACE Music v1 Flash」公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-11T22:55:15.707Z",
+      "excerpt": "ACE-Musicは、ローカル環境向けに特化した楽曲生成モデル「ACE Music v1 Flash」のリポジトリを公開しました。テキストの説明や任意の歌詞から、最大10分・48kHzステレオの楽曲を30言語またはインストゥルメンタルで生成し、再生速度を上回…",
+      "lead": "ACE-Musicは、ローカル環境向けに特化した楽曲生成モデル「ACE Music v1 Flash」のリポジトリを公開しました。テキストの説明や任意の歌詞から、最大10分・48kHzステレオの楽曲を30言語またはインストゥルメンタルで生成し、再生速度を上回るリアルタイムストリーミングを可能にします。",
+      "headings": [
+        "技術的詳細",
+        "背景と文脈",
+        "影響と利用上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source_urls": [
+        "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      ],
+      "source_label": "github.com",
+      "cover": "assets/posts/1581081965707268288.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1581081965707268288",
+      "first_seen": "2026-12-11T22:55:15.707Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1581072662330081331",
+      "title": "OpenAI、新フラッグシップ「GPT-6.3 Astra」を発表：動画・音声の直接認識と大幅なコスト効率化を実現",
+      "channel": "chatgpt",
+      "category": "Open AI",
+      "date": "2026-12-11T22:18:17.609Z",
+      "excerpt": "OpenAIは、最も高度な業務に向けた新フラッグシップモデル「GPT-6.3 Astra」を発表しました。コーディング、ビジュアルデザイン、専門業務の性能を引き上げつつ、APIの提供速度を25%向上させ、競合モデルを大きく下回るタスク当たりコストを実現してい…",
+      "lead": "OpenAIは、最も高度な業務に向けた新フラッグシップモデル「GPT-6.3 Astra」を発表しました。コーディング、ビジュアルデザイン、専門業務の性能を引き上げつつ、APIの提供速度を25%向上させ、競合モデルを大きく下回るタスク当たりコストを実現しています。Astraシリーズとして初めて動きと音を直接認識する能力を備え、長時間の自律推論を行う「持続モード」も導入されました。",
+      "headings": [
+        "技術的詳細：動画・音声の直接認識と「持続モード」",
+        "主要ベンチマークと競合モデルとの比較",
+        "開発者・企業への影響と運用上の注意点"
+      ],
+      "source_url": "https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/",
+      "source_urls": [
+        "https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1581072662330081331.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1581072662330081331",
+      "first_seen": "2026-12-11T22:18:17.609Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1580985998651686922",
       "title": "ElevenLabs、耐量子暗号（PQC）への移行を加速し音声通信を保護",
@@ -250,56 +299,6 @@
       "first_seen": "2026-12-10T00:00:46.025Z",
       "kind": "feature",
       "kind_confidence": 0.79
-    },
-    {
-      "id": "1580373578552180817",
-      "title": "Google AI Ultra、外部コーディングエージェント7種でGemini 4を開放",
-      "channel": "gemini",
-      "category": "Google",
-      "date": "2026-12-10T00:00:23.048Z",
-      "excerpt": "Googleは2026年12月9日、個人向けサブスクリプション「Google AI Ultra」の契約者を対象に、サードパーティ製コーディングエージェント上で最新のGemini 4モデルを直接利用できる30日間のパイロットプログラムを開始しました。既存のGo…",
-      "lead": "Googleは2026年12月9日、個人向けサブスクリプション「Google AI Ultra」の契約者を対象に、サードパーティ製コーディングエージェント上で最新のGemini 4モデルを直接利用できる30日間のパイロットプログラムを開始しました。既存のGoogle Antigravityなどの利用枠を消費せず、専用の月間利用枠で試用できます。",
-      "headings": [
-        "対象ツールと利用可能な4つのモデル",
-        "認証の安全性と既存環境との位置づけ",
-        "対象アカウントの制約と規約上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1580373578552180817.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580373578552180817",
-      "first_seen": "2026-12-10T00:00:23.048Z",
-      "kind": "feature",
-      "kind_confidence": 0.7
-    },
-    {
-      "id": "1580343905457803375",
-      "title": "Meta、Instagramのアルゴリズムを解説する動画ポッドキャスト「ReelTalk」を開始",
-      "channel": "meta",
-      "category": "Meta",
-      "date": "2026-12-09T22:02:28.431Z",
-      "excerpt": "Metaは2026年12月9日、Instagramの推薦アルゴリズムの仕組みとユーザー向けの制御機能を解説するオリジナル動画ポッドキャスト「ReelTalk」をオーストラリアで開始すると発表しました。オーストラリアのクリエイターであるジミー・リース氏がホスト…",
-      "lead": "Metaは2026年12月9日、Instagramの推薦アルゴリズムの仕組みとユーザー向けの制御機能を解説するオリジナル動画ポッドキャスト「ReelTalk」をオーストラリアで開始すると発表しました。オーストラリアのクリエイターであるジミー・リース氏がホストを務め、Instagramのプロダクト担当副社長（VP of Product）であるテッサ・ライオンズ氏へコミュニティからの疑問を直接投げかける構成です。",
-      "headings": [
-        "単一ではないInstagramのアルゴリズム構造",
-        "ユーザーが推薦と利用時間を制御する仕組み",
-        "背景とプラットフォーム透明性への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
-      "source_urls": [
-        "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
-      ],
-      "source_label": "about.fb.com",
-      "cover": "assets/posts/1580343905457803375.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1580343905457803375",
-      "first_seen": "2026-12-09T22:02:28.431Z",
-      "kind": "feature",
-      "kind_confidence": 0.53
     }
   ]
 }
