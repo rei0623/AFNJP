@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-11T16:17:35.181Z",
+  "generated_at": "2026-12-11T17:17:31.230Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 678,
+  "count": 679,
   "posts": [
+    {
+      "id": "1580985998651686922",
+      "title": "ElevenLabs、耐量子暗号（PQC）への移行を加速し音声通信を保護",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-11T16:33:55.378Z",
+      "excerpt": "ElevenLabsは2026年12月11日、量子コンピュータによる将来的な解読リスクに備え、耐量子暗号（PQC）による通信保護の本格導入を発表しました。ElevenAPI、ElevenCreative、およびElevenAgentsの電話回線などの主要接続…",
+      "lead": "ElevenLabsは2026年12月11日、量子コンピュータによる将来的な解読リスクに備え、耐量子暗号（PQC）による通信保護の本格導入を発表しました。ElevenAPI、ElevenCreative、およびElevenAgentsの電話回線などの主要接続において、ハイブリッド耐量子鍵交換がすでに稼働しています。",
+      "headings": [
+        "技術的詳細と現在の対応状況",
+        "移行を加速する背景と脅威",
+        "利用者への影響と残る課題",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/post-quantum",
+      "source_urls": [
+        "https://elevenlabs.io/blog/post-quantum"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1580985998651686922.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1580985998651686922",
+      "first_seen": "2026-12-11T16:33:55.378Z",
+      "kind": "feature",
+      "kind_confidence": 0.84
+    },
     {
       "id": "1580966510887698473",
       "title": "Google DeepMind、送電網の混雑をミリ秒単位で緩和するAIモデル「CANOS-PST」「CANOS-Switch」を発表",

@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:16:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:33:55 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ElevenLabs、耐量子暗号（PQC）への移行を加速し音声通信を保護</title>
+      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1580985998651686922</link>
+      <guid isPermaLink="false">afnjp-1580985998651686922</guid>
+      <pubDate>Fri, 11 Dec 2026 16:33:55 GMT</pubDate>
+      <category>eleven-labs</category>
+      <description>ElevenLabsは2026年12月11日、量子コンピュータによる将来的な解読リスクに備え、耐量子暗号（PQC）による通信保護の本格導入を発表しました。ElevenAPI、ElevenCreative、およびElevenAgentsの電話回線などの主要接続…</description>
+    </item>
     <item>
       <title>Google DeepMind、送電網の混雑をミリ秒単位で緩和するAIモデル「CANOS-PST」「CANOS-Switch」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580966510887698473</link>
@@ -94,14 +102,6 @@
       <pubDate>Wed, 09 Dec 2026 22:02:28 GMT</pubDate>
       <category>meta</category>
       <description>Metaは2026年12月9日、Instagramの推薦アルゴリズムの仕組みとユーザー向けの制御機能を解説するオリジナル動画ポッドキャスト「ReelTalk」をオーストラリアで開始すると発表しました。オーストラリアのクリエイターであるジミー・リース氏がホスト…</description>
-    </item>
-    <item>
-      <title>Google、法人向け「Geminiエージェント」を世界展開——マルチモデル対応と自律型「minis」を導入</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580234568383074435</link>
-      <guid isPermaLink="false">afnjp-1580234568383074435</guid>
-      <pubDate>Wed, 09 Dec 2026 14:48:00 GMT</pubDate>
-      <category>gemini</category>
-      <description>2026年12月9日、GoogleおよびAlphabetのCEOであるサンダー・ピチャイ氏は、法人向け汎用AIエージェント「Geminiエージェント」の提供範囲をWebおよびモバイル向けに世界規模へ拡大すると発表しました。2026年10月の初公開から2か月で…</description>
     </item>
   </channel>
 </rss>
