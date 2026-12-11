@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:07:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:16:29 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google DeepMind、送電網の混雑をミリ秒単位で緩和するAIモデル「CANOS-PST」「CANOS-Switch」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580966510887698473</link>
+      <guid isPermaLink="false">afnjp-1580966510887698473</guid>
+      <pubDate>Fri, 11 Dec 2026 15:16:29 GMT</pubDate>
+      <category>google</category>
+      <description>Google DeepMindのエネルギーグリッドチームは2026年12月11日、電力送電網の混雑をミリ秒単位で解消する2つの新たな機械学習モデル「CANOS-PST」および「CANOS-Switch」を発表しました。既存の送電設備を高速かつ最適に制御するこ…</description>
+    </item>
     <item>
       <title>Google、次世代音声認識モデル「Gemini Transcribe 1」と「Live 1」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580783151058522232</link>
@@ -94,14 +102,6 @@
       <pubDate>Wed, 09 Dec 2026 14:48:00 GMT</pubDate>
       <category>gemini</category>
       <description>2026年12月9日、GoogleおよびAlphabetのCEOであるサンダー・ピチャイ氏は、法人向け汎用AIエージェント「Geminiエージェント」の提供範囲をWebおよびモバイル向けに世界規模へ拡大すると発表しました。2026年10月の初公開から2か月で…</description>
-    </item>
-    <item>
-      <title>AWS、数秒で文字起こしを返すAmazon Transcribe同期API「TranscribeAudio」を解説</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580009140028317747</link>
-      <guid isPermaLink="false">afnjp-1580009140028317747</guid>
-      <pubDate>Tue, 08 Dec 2026 23:52:14 GMT</pubDate>
-      <category>その他</category>
-      <description>AWSは2026年12月8日、同年11月20日に提供を開始したAmazon Transcribeの同期型文字起こしAPI「TranscribeAudio」の技術解説ブログを公開しました。録音済みの音声ファイルを1回のリクエストで送信するだけで、ジョブ管理やポ…</description>
     </item>
   </channel>
 </rss>

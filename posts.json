@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-11T14:17:36.347Z",
+  "generated_at": "2026-12-11T15:17:33.289Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1580966510887698473",
+      "title": "Google DeepMind、送電網の混雑をミリ秒単位で緩和するAIモデル「CANOS-PST」「CANOS-Switch」を発表",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-11T15:16:29.133Z",
+      "excerpt": "Google DeepMindのエネルギーグリッドチームは2026年12月11日、電力送電網の混雑をミリ秒単位で解消する2つの新たな機械学習モデル「CANOS-PST」および「CANOS-Switch」を発表しました。既存の送電設備を高速かつ最適に制御するこ…",
+      "lead": "Google DeepMindのエネルギーグリッドチームは2026年12月11日、電力送電網の混雑をミリ秒単位で解消する2つの新たな機械学習モデル「CANOS-PST」および「CANOS-Switch」を発表しました。既存の送電設備を高速かつ最適に制御することで、高額な発電調整コストの削減と再生可能エネルギーの受け入れ拡大を目指します。",
+      "headings": [
+        "送電網の混雑と従来手法の課題",
+        "物理制約を組み込んだGNNによる高速最適化",
+        "電力業界への影響と実運用に向けた課題",
+        "今後の展望"
+      ],
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source_urls": [
+        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      ],
+      "source_label": "deepmind.google",
+      "cover": "assets/posts/1580966510887698473.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580966510887698473",
+      "first_seen": "2026-12-11T15:16:29.133Z",
+      "kind": "model",
+      "kind_confidence": 0.98
+    },
     {
       "id": "1580783151058522232",
       "title": "Google、次世代音声認識モデル「Gemini Transcribe 1」と「Live 1」を発表",
@@ -274,31 +299,6 @@
       "first_seen": "2026-12-09T14:48:00.441Z",
       "kind": "feature",
       "kind_confidence": 0.81
-    },
-    {
-      "id": "1580009140028317747",
-      "title": "AWS、数秒で文字起こしを返すAmazon Transcribe同期API「TranscribeAudio」を解説",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-08T23:52:14.133Z",
-      "excerpt": "AWSは2026年12月8日、同年11月20日に提供を開始したAmazon Transcribeの同期型文字起こしAPI「TranscribeAudio」の技術解説ブログを公開しました。録音済みの音声ファイルを1回のリクエストで送信するだけで、ジョブ管理やポ…",
-      "lead": "AWSは2026年12月8日、同年11月20日に提供を開始したAmazon Transcribeの同期型文字起こしAPI「TranscribeAudio」の技術解説ブログを公開しました。録音済みの音声ファイルを1回のリクエストで送信するだけで、ジョブ管理やポーリングを行わずに数秒以内に完全な文字起こし結果を単一レスポンスで取得できます。",
-      "headings": [
-        "従来のバッチ・ストリーミング方式との違い",
-        "単一リクエストで利用できる機能と仕様",
-        "開発者への影響と導入時の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://aws.amazon.com/jp/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-      "source_urls": [
-        "https://aws.amazon.com/jp/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
-      ],
-      "source_label": "aws.amazon.com",
-      "cover": "assets/posts/1580009140028317747.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580009140028317747",
-      "first_seen": "2026-12-08T23:52:14.133Z",
-      "kind": "tool",
-      "kind_confidence": 0.46
     }
   ]
 }

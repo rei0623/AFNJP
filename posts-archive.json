@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-11T14:17:36.340Z",
+  "generated_at": "2026-12-11T15:17:33.284Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 677,
+  "count": 678,
   "posts": [
+    {
+      "id": "1580966510887698473",
+      "title": "Google DeepMind、送電網の混雑をミリ秒単位で緩和するAIモデル「CANOS-PST」「CANOS-Switch」を発表",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-11T15:16:29.133Z",
+      "excerpt": "Google DeepMindのエネルギーグリッドチームは2026年12月11日、電力送電網の混雑をミリ秒単位で解消する2つの新たな機械学習モデル「CANOS-PST」および「CANOS-Switch」を発表しました。既存の送電設備を高速かつ最適に制御するこ…",
+      "lead": "Google DeepMindのエネルギーグリッドチームは2026年12月11日、電力送電網の混雑をミリ秒単位で解消する2つの新たな機械学習モデル「CANOS-PST」および「CANOS-Switch」を発表しました。既存の送電設備を高速かつ最適に制御することで、高額な発電調整コストの削減と再生可能エネルギーの受け入れ拡大を目指します。",
+      "headings": [
+        "送電網の混雑と従来手法の課題",
+        "物理制約を組み込んだGNNによる高速最適化",
+        "電力業界への影響と実運用に向けた課題",
+        "今後の展望"
+      ],
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source_urls": [
+        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      ],
+      "source_label": "deepmind.google",
+      "cover": "assets/posts/1580966510887698473.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580966510887698473",
+      "first_seen": "2026-12-11T15:16:29.133Z",
+      "kind": "model",
+      "kind_confidence": 0.98
+    },
     {
       "id": "1580783151058522232",
       "title": "Google、次世代音声認識モデル「Gemini Transcribe 1」と「Live 1」を発表",
