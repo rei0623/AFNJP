@@ -5,8 +5,56 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:55:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:08:49 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google、単一会話でタスクを自律実行する「新Geminiエージェント」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582142343841189999</link>
+      <guid isPermaLink="false">afnjp-1582142343841189999</guid>
+      <pubDate>Mon, 14 Dec 2026 21:08:49 GMT</pubDate>
+      <category>gemini</category>
+      <description>Googleは、1つの継続的な会話スレッド上で日常の用事を先回りして処理する「新しいGeminiエージェント」を発表しました。同時に、新モデル「Gemini 4 Live」を搭載し、音声やカメラ映像からバックグラウンドでタスクを実行できる強化版「Gemini…</description>
+    </item>
+    <item>
+      <title>Microsoft、Windows 11向け超軽量リアルタイム超解像モデル群を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1582142151469564105</link>
+      <guid isPermaLink="false">afnjp-1582142151469564105</guid>
+      <pubDate>Mon, 14 Dec 2026 21:08:03 GMT</pubDate>
+      <category>microsoft</category>
+      <description>2026年12月14日、MicrosoftはWindows 11 PC上でライブ映像やゲームをリアルタイムに高画質化する小型の超解像モデル群を発表しました。ネットワーク回線やコーデック、クラウド環境に依存せず、デバイス上でミリ秒単位のフレーム予算内に推論を完…</description>
+    </item>
+    <item>
+      <title>Anthropic、Claudeでスマホ用カスタムウィジェットを作成できる新機能をベータ提供</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1582141963984052234</link>
+      <guid isPermaLink="false">afnjp-1582141963984052234</guid>
+      <pubDate>Mon, 14 Dec 2026 21:07:18 GMT</pubDate>
+      <category>claude</category>
+      <description>Anthropicは2026年12月14日、iPhone、iPad、Androidのホーム画面に配置できるカスタムウィジェットをClaudeへの指示で作成できる新機能をベータ版として発表しました。自然言語で表示内容やデザインを指定でき、外部アプリとの連携やバ…</description>
+    </item>
+    <item>
+      <title>Anthropic、Claude Enterprise向けにモデルルーター「Auto」のベータ版を提供開始</title>
+      <link>https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582141846048604180</link>
+      <guid isPermaLink="false">afnjp-1582141846048604180</guid>
+      <pubDate>Mon, 14 Dec 2026 21:06:50 GMT</pubDate>
+      <category>anthropic</category>
+      <description>Anthropicは2026年12月14日、チャット機能とCoworkを統合した「統合Claude体験」向けのモデルルーター機能を、Claude Enterpriseのベータ版として提供開始しました。管理者が有効化するとモデル選択の既定値が「Auto」となり…</description>
+    </item>
+    <item>
+      <title>OpenAIが高速画面操作インターフェース「Skydive」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1582141647507169531</link>
+      <guid isPermaLink="false">afnjp-1582141647507169531</guid>
+      <pubDate>Mon, 14 Dec 2026 21:06:03 GMT</pubDate>
+      <category>open-ai</category>
+      <description>OpenAIは2026年12月14日、音声やテキストの指示からMac上のアプリをリアルタイムで操作する新インターフェース「Skydive」を発表しました。従来のコンピュータ利用機能と比べて10倍超の高速化を実現し、画面上のオーバーレイ描画や音声・テキストのシ…</description>
+    </item>
+    <item>
+      <title>Google、Gemini Liveを大幅刷新 音声対話しながら複数タスクを並列実行するエージェントへ進化</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582141393894252594</link>
+      <guid isPermaLink="false">afnjp-1582141393894252594</guid>
+      <pubDate>Mon, 14 Dec 2026 21:05:03 GMT</pubDate>
+      <category>gemini</category>
+      <description>Googleは、音声対話機能「Gemini Live」において過去最大規模となるアップデートを発表しました。従来の質問応答型アシスタントから、複数アプリの操作や情報整理を自律的に進めるパーソナルエージェントへと進化し、AndroidおよびiOS向けに70以上…</description>
+    </item>
     <item>
       <title>ローカル環境で再生速度超えの楽曲生成を実現する「ACE Music v1 Flash」公開</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1581081965707268288</link>
@@ -54,54 +102,6 @@
       <pubDate>Fri, 11 Dec 2026 03:07:05 GMT</pubDate>
       <category>claude</category>
       <description>Anthropicは2026年12月10日、業務向けプロアクティブAIエージェント「Claude Duet」のリサーチプレビューを終了し、ウェイトリストを廃止したと発表しました。150か国以上でPro、Max、Ultra、Teamプランの契約者向けに提供を開…</description>
-    </item>
-    <item>
-      <title>Google、Gemini in Chromeの「スキル」機能を大幅刷新 参照ファイル添付や自動適用に対応</title>
-      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580782773327634443</link>
-      <guid isPermaLink="false">afnjp-1580782773327634443</guid>
-      <pubDate>Fri, 11 Dec 2026 03:06:22 GMT</pubDate>
-      <category>google</category>
-      <description>Googleは2026年12月10日、デスクトップ版ChromeのAI機能「Gemini in Chrome」における「スキル（Skills）」の3つのアップデートを発表しました。参照ファイルの添付、チャット形式でのスキル構築、そして閲覧中のページに応じたス…</description>
-    </item>
-    <item>
-      <title>Google、Gemini搭載スマートグラスを販売開始 70言語超のリアルタイム翻訳やカメラ連携を実現</title>
-      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580587968433881140</link>
-      <guid isPermaLink="false">afnjp-1580587968433881140</guid>
-      <pubDate>Thu, 10 Dec 2026 14:12:17 GMT</pubDate>
-      <category>google</category>
-      <description>Googleは2026年12月10日、Samsungとの協業のもと、アイウェアブランドのGentle MonsterおよびWarby Parkerと展開する「インテリジェントアイウェア」の販売をオンラインおよび実店舗で開始しました。Googleの生成AI「G…</description>
-    </item>
-    <item>
-      <title>Microsoft、AI時代の記憶基盤へ進化するAzure Storage刷新を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1580532645526511616</link>
-      <guid isPermaLink="false">afnjp-1580532645526511616</guid>
-      <pubDate>Thu, 10 Dec 2026 10:32:27 GMT</pubDate>
-      <category>microsoft</category>
-      <description>Microsoftは2026年12月9日、Ignite 2026で披露した「Azure AI core」の中核として、Azure Storageの大幅な刷新を発表しました。従来の基幹業務やクラウドネイティブ要件に加え、ステートレスなAIの文脈や状態を保持する…</description>
-    </item>
-    <item>
-      <title>Tether AI Research、スマホからGPUまで動作する多言語音声認識モデル「TranscribePsy2」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580532555315421226</link>
-      <guid isPermaLink="false">afnjp-1580532555315421226</guid>
-      <pubDate>Thu, 10 Dec 2026 10:32:06 GMT</pubDate>
-      <category>その他</category>
-      <description>Tether AI Researchは2026年12月10日、第2世代のオープン音声認識（ASR）モデルファミリー「TranscribePsy2」を公開しました。欧州25言語に対応する627Mパラメータの「TranscribePsy2-0.6B」と、主要8言…</description>
-    </item>
-    <item>
-      <title>Monid、AIエージェント向け「Free TikTok API」を公開 動画検索や文字起こしを無料で提供</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580531984634089502</link>
-      <guid isPermaLink="false">afnjp-1580531984634089502</guid>
-      <pubDate>Thu, 10 Dec 2026 10:29:50 GMT</pubDate>
-      <category>その他</category>
-      <description>AIエージェント向けのツール統合プラットフォームを展開するMonidは、TikTokの公開データを無料で取得できる「Free TikTok API」を提供しています。サブスクリプション契約や個別のAPI契約を結ぶことなく、AIエージェントから動画検索、アカウ…</description>
-    </item>
-    <item>
-      <title>Google、Gemini NotebookにGemini 4推論モデルを導入 ハルシネーション93%削減と大幅な高速化を実現</title>
-      <link>https://discord.com/channels/1415350002255007784/1418011435287707648/threads/1580373674924576808</link>
-      <guid isPermaLink="false">afnjp-1580373674924576808</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:46 GMT</pubDate>
-      <category>gemini-notebook</category>
-      <description>Googleは、リサーチ・学習支援ツール「Gemini Notebook」のチャット機能に最新の「Gemini 4」推論モデルを導入する大型アップデートを発表しました。Google AIサブスクライバー向けに提供が開始されており、ハルシネーションの93%削減…</description>
     </item>
   </channel>
 </rss>

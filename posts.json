@@ -1,8 +1,157 @@
 {
-  "generated_at": "2026-12-14T20:17:34.760Z",
+  "generated_at": "2026-12-14T21:17:33.741Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1582142343841189999",
+      "title": "Google、単一会話でタスクを自律実行する「新Geminiエージェント」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-14T21:08:49.555Z",
+      "excerpt": "Googleは、1つの継続的な会話スレッド上で日常の用事を先回りして処理する「新しいGeminiエージェント」を発表しました。同時に、新モデル「Gemini 4 Live」を搭載し、音声やカメラ映像からバックグラウンドでタスクを実行できる強化版「Gemini…",
+      "lead": "Googleは、1つの継続的な会話スレッド上で日常の用事を先回りして処理する「新しいGeminiエージェント」を発表しました。同時に、新モデル「Gemini 4 Live」を搭載し、音声やカメラ映像からバックグラウンドでタスクを実行できる強化版「Gemini Live」も無料で提供開始しています。",
+      "headings": [
+        "継続スレッドと専用VMによる安全設計",
+        "アプリ横断の代行機能とGemini Liveの刷新",
+        "提供範囲と現時点の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582142343841189999.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582142343841189999",
+      "first_seen": "2026-12-14T21:08:49.555Z",
+      "kind": "feature",
+      "kind_confidence": 0.5
+    },
+    {
+      "id": "1582142151469564105",
+      "title": "Microsoft、Windows 11向け超軽量リアルタイム超解像モデル群を発表",
+      "channel": "microsoft",
+      "category": "Microsoft",
+      "date": "2026-12-14T21:08:03.690Z",
+      "excerpt": "2026年12月14日、MicrosoftはWindows 11 PC上でライブ映像やゲームをリアルタイムに高画質化する小型の超解像モデル群を発表しました。ネットワーク回線やコーデック、クラウド環境に依存せず、デバイス上でミリ秒単位のフレーム予算内に推論を完…",
+      "lead": "2026年12月14日、MicrosoftはWindows 11 PC上でライブ映像やゲームをリアルタイムに高画質化する小型の超解像モデル群を発表しました。ネットワーク回線やコーデック、クラウド環境に依存せず、デバイス上でミリ秒単位のフレーム予算内に推論を完結させる点が特徴です。顔領域に特化したCPU向けモデルはINT8形式のONNXファイルで約200KBと極めて軽量であり、NPU搭載のCopilot+ PCから複数世代のCPUまで幅広いハードウェアで動作します。",
+      "headings": [
+        "リアルタイム映像超解像の制約と特化型設計",
+        "学習時拡張・推論時集約を実現する「FoldNet」",
+        "ハードウェア横断の展開と120fps対応の性能"
+      ],
+      "source_url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+      "source_urls": [
+        "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/"
+      ],
+      "source_label": "commandline.microsoft.com",
+      "cover": "assets/posts/1582142151469564105.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1582142151469564105",
+      "first_seen": "2026-12-14T21:08:03.690Z",
+      "kind": "model",
+      "kind_confidence": 0.94
+    },
+    {
+      "id": "1582141963984052234",
+      "title": "Anthropic、Claudeでスマホ用カスタムウィジェットを作成できる新機能をベータ提供",
+      "channel": "claude",
+      "category": "Anthropic",
+      "date": "2026-12-14T21:07:18.990Z",
+      "excerpt": "Anthropicは2026年12月14日、iPhone、iPad、Androidのホーム画面に配置できるカスタムウィジェットをClaudeへの指示で作成できる新機能をベータ版として発表しました。自然言語で表示内容やデザインを指定でき、外部アプリとの連携やバ…",
+      "lead": "Anthropicは2026年12月14日、iPhone、iPad、Androidのホーム画面に配置できるカスタムウィジェットをClaudeへの指示で作成できる新機能をベータ版として発表しました。自然言語で表示内容やデザインを指定でき、外部アプリとの連携やバックグラウンドでの自動更新にも対応します。Pro、Max、Ultraプランのユーザーが対象で、最新のClaudeアプリへのアップデートにより利用を開始できます。",
+      "headings": [
+        "自然言語による作成と具体的な活用例",
+        "動作の仕組みと技術的な制約",
+        "ユーザーとエコシステムへの影響",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/make-widgets",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/make-widgets"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1582141963984052234.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1582141963984052234",
+      "first_seen": "2026-12-14T21:07:18.990Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582141846048604180",
+      "title": "Anthropic、Claude Enterprise向けにモデルルーター「Auto」のベータ版を提供開始",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-14T21:06:50.872Z",
+      "excerpt": "Anthropicは2026年12月14日、チャット機能とCoworkを統合した「統合Claude体験」向けのモデルルーター機能を、Claude Enterpriseのベータ版として提供開始しました。管理者が有効化するとモデル選択の既定値が「Auto」となり…",
+      "lead": "Anthropicは2026年12月14日、チャット機能とCoworkを統合した「統合Claude体験」向けのモデルルーター機能を、Claude Enterpriseのベータ版として提供開始しました。管理者が有効化するとモデル選択の既定値が「Auto」となり、タスクの難易度に応じてClaude Haiku 5.5、Sonnet 5.5、Opus 5.5とエフォートレベルを自動で振り分けます。",
+      "headings": [
+        "タスク別の自動振り分けとキャッシュ維持の仕組み",
+        "導入の背景とコスト管理への影響",
+        "権限設定と現時点の制約事項",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/auto-model-router",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/auto-model-router"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1582141846048604180.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582141846048604180",
+      "first_seen": "2026-12-14T21:06:50.872Z",
+      "kind": "feature",
+      "kind_confidence": 0.98
+    },
+    {
+      "id": "1582141647507169531",
+      "title": "OpenAIが高速画面操作インターフェース「Skydive」を発表",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-14T21:06:03.536Z",
+      "excerpt": "OpenAIは2026年12月14日、音声やテキストの指示からMac上のアプリをリアルタイムで操作する新インターフェース「Skydive」を発表しました。従来のコンピュータ利用機能と比べて10倍超の高速化を実現し、画面上のオーバーレイ描画や音声・テキストのシ…",
+      "lead": "OpenAIは2026年12月14日、音声やテキストの指示からMac上のアプリをリアルタイムで操作する新インターフェース「Skydive」を発表しました。従来のコンピュータ利用機能と比べて10倍超の高速化を実現し、画面上のオーバーレイ描画や音声・テキストのシームレスな切り替えにも対応しています。",
+      "headings": [
+        "リアルタイム映像ストリームによる高速化",
+        "GPT-6モデル群とベンチマークでの位置づけ",
+        "安全性設計と利用上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/meet-skydive/",
+      "source_urls": [
+        "https://openai.com/index/meet-skydive/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1582141647507169531.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1582141647507169531",
+      "first_seen": "2026-12-14T21:06:03.536Z",
+      "kind": "tool",
+      "kind_confidence": 0.85
+    },
+    {
+      "id": "1582141393894252594",
+      "title": "Google、Gemini Liveを大幅刷新 音声対話しながら複数タスクを並列実行するエージェントへ進化",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-14T21:05:03.070Z",
+      "excerpt": "Googleは、音声対話機能「Gemini Live」において過去最大規模となるアップデートを発表しました。従来の質問応答型アシスタントから、複数アプリの操作や情報整理を自律的に進めるパーソナルエージェントへと進化し、AndroidおよびiOS向けに70以上…",
+      "lead": "Googleは、音声対話機能「Gemini Live」において過去最大規模となるアップデートを発表しました。従来の質問応答型アシスタントから、複数アプリの操作や情報整理を自律的に進めるパーソナルエージェントへと進化し、AndroidおよびiOS向けに70以上の言語・方言で無料提供が開始されています。",
+      "headings": [
+        "対話を止めない並列処理と非同期実行",
+        "カメラ・画面共有とアプリ操作の連携",
+        "利用拡大の背景と制御・安全性の設計",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582141393894252594.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582141393894252594",
+      "first_seen": "2026-12-14T21:05:03.070Z",
+      "kind": "feature",
+      "kind_confidence": 0.95
+    },
     {
       "id": "1581081965707268288",
       "title": "ローカル環境で再生速度超えの楽曲生成を実現する「ACE Music v1 Flash」公開",
@@ -150,155 +299,6 @@
       "first_seen": "2026-12-11T03:07:05.017Z",
       "kind": "feature",
       "kind_confidence": 0.41
-    },
-    {
-      "id": "1580782773327634443",
-      "title": "Google、Gemini in Chromeの「スキル」機能を大幅刷新 参照ファイル添付や自動適用に対応",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-12-11T03:06:22.685Z",
-      "excerpt": "Googleは2026年12月10日、デスクトップ版ChromeのAI機能「Gemini in Chrome」における「スキル（Skills）」の3つのアップデートを発表しました。参照ファイルの添付、チャット形式でのスキル構築、そして閲覧中のページに応じたス…",
-      "lead": "Googleは2026年12月10日、デスクトップ版ChromeのAI機能「Gemini in Chrome」における「スキル（Skills）」の3つのアップデートを発表しました。参照ファイルの添付、チャット形式でのスキル構築、そして閲覧中のページに応じたスキルの自動適用に対応し、ブラウザ上での反復作業の自動化を大きく前進させています。",
-      "headings": [
-        "3つの主要アップデートと技術的特徴",
-        "背景とセキュリティ設計の重要性",
-        "利用環境と導入上のポイント",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-      "source_urls": [
-        "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1580782773327634443.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580782773327634443",
-      "first_seen": "2026-12-11T03:06:22.685Z",
-      "kind": "feature",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1580587968433881140",
-      "title": "Google、Gemini搭載スマートグラスを販売開始 70言語超のリアルタイム翻訳やカメラ連携を実現",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-12-10T14:12:17.579Z",
-      "excerpt": "Googleは2026年12月10日、Samsungとの協業のもと、アイウェアブランドのGentle MonsterおよびWarby Parkerと展開する「インテリジェントアイウェア」の販売をオンラインおよび実店舗で開始しました。Googleの生成AI「G…",
-      "lead": "Googleは2026年12月10日、Samsungとの協業のもと、アイウェアブランドのGentle MonsterおよびWarby Parkerと展開する「インテリジェントアイウェア」の販売をオンラインおよび実店舗で開始しました。Googleの生成AI「Gemini」を統合した日常使いの眼鏡型デバイスであり、画面を見ずに音声や視界情報を通じてハンズフリーで支援を受けられる点が特徴です。",
-      "headings": [
-        "ハードウェア構成とマルチモーダルAIの連携",
-        "リアルタイム翻訳とエコシステム統合の狙い",
-        "市場への影響と現時点の制約",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1580587968433881140.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580587968433881140",
-      "first_seen": "2026-12-10T14:12:17.579Z",
-      "kind": "feature",
-      "kind_confidence": 0.38
-    },
-    {
-      "id": "1580532645526511616",
-      "title": "Microsoft、AI時代の記憶基盤へ進化するAzure Storage刷新を発表",
-      "channel": "microsoft",
-      "category": "Microsoft",
-      "date": "2026-12-10T10:32:27.570Z",
-      "excerpt": "Microsoftは2026年12月9日、Ignite 2026で披露した「Azure AI core」の中核として、Azure Storageの大幅な刷新を発表しました。従来の基幹業務やクラウドネイティブ要件に加え、ステートレスなAIの文脈や状態を保持する…",
-      "lead": "Microsoftは2026年12月9日、Ignite 2026で披露した「Azure AI core」の中核として、Azure Storageの大幅な刷新を発表しました。従来の基幹業務やクラウドネイティブ要件に加え、ステートレスなAIの文脈や状態を保持する「AIのメモリ」としての機能を強化しています。",
-      "headings": [
-        "AI学習・推論・エージェント向けの新機能",
-        "クラウドネイティブ・基幹業務基盤の進化",
-        "企業・開発者への影響と注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-      "source_urls": [
-        "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"
-      ],
-      "source_label": "azure.microsoft.com",
-      "cover": "assets/posts/1580532645526511616.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1580532645526511616",
-      "first_seen": "2026-12-10T10:32:27.570Z",
-      "kind": "feature",
-      "kind_confidence": 0.98
-    },
-    {
-      "id": "1580532555315421226",
-      "title": "Tether AI Research、スマホからGPUまで動作する多言語音声認識モデル「TranscribePsy2」を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-10T10:32:06.062Z",
-      "excerpt": "Tether AI Researchは2026年12月10日、第2世代のオープン音声認識（ASR）モデルファミリー「TranscribePsy2」を公開しました。欧州25言語に対応する627Mパラメータの「TranscribePsy2-0.6B」と、主要8言…",
-      "lead": "Tether AI Researchは2026年12月10日、第2世代のオープン音声認識（ASR）モデルファミリー「TranscribePsy2」を公開しました。欧州25言語に対応する627Mパラメータの「TranscribePsy2-0.6B」と、主要8言語に特化した254Mパラメータの「TranscribePsy2-250M-EU-sub」の2モデルで構成され、サーバー向けGPUからスマートフォンやノートPCのエッジ環境まで幅広く動作します。",
-      "headings": [
-        "モデル概要とベンチマーク性能",
-        "技術的詳細と実行環境",
-        "影響と導入上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source_urls": [
-        "https://huggingface.co/blog/qvac/transcribepsy2"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1580532555315421226.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580532555315421226",
-      "first_seen": "2026-12-10T10:32:06.062Z",
-      "kind": "model",
-      "kind_confidence": 0.99
-    },
-    {
-      "id": "1580531984634089502",
-      "title": "Monid、AIエージェント向け「Free TikTok API」を公開 動画検索や文字起こしを無料で提供",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-10T10:29:50.001Z",
-      "excerpt": "AIエージェント向けのツール統合プラットフォームを展開するMonidは、TikTokの公開データを無料で取得できる「Free TikTok API」を提供しています。サブスクリプション契約や個別のAPI契約を結ぶことなく、AIエージェントから動画検索、アカウ…",
-      "lead": "AIエージェント向けのツール統合プラットフォームを展開するMonidは、TikTokの公開データを無料で取得できる「Free TikTok API」を提供しています。サブスクリプション契約や個別のAPI契約を結ぶことなく、AIエージェントから動画検索、アカウント分析、コメント取得、さらには動画の文字起こしまでを実行できる点が特徴です。",
-      "headings": [
-        "6種類のエンドポイントと無料枠の仕様",
-        "SKILL.mdによる即時導入と4,400超のツール連携",
-        "開発者・マーケティング現場への影響と注意点"
-      ],
-      "source_url": "https://monid.ai/lp/free-tiktok-api",
-      "source_urls": [
-        "https://monid.ai/lp/free-tiktok-api"
-      ],
-      "source_label": "monid.ai",
-      "cover": "assets/posts/1580531984634089502.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1580531984634089502",
-      "first_seen": "2026-12-10T10:29:50.001Z",
-      "kind": "tool",
-      "kind_confidence": 0.99
-    },
-    {
-      "id": "1580373674924576808",
-      "title": "Google、Gemini NotebookにGemini 4推論モデルを導入 ハルシネーション93%削減と大幅な高速化を実現",
-      "channel": "gemini-notebook",
-      "category": "Google",
-      "date": "2026-12-10T00:00:46.025Z",
-      "excerpt": "Googleは、リサーチ・学習支援ツール「Gemini Notebook」のチャット機能に最新の「Gemini 4」推論モデルを導入する大型アップデートを発表しました。Google AIサブスクライバー向けに提供が開始されており、ハルシネーションの93%削減…",
-      "lead": "Googleは、リサーチ・学習支援ツール「Gemini Notebook」のチャット機能に最新の「Gemini 4」推論モデルを導入する大型アップデートを発表しました。Google AIサブスクライバー向けに提供が開始されており、ハルシネーションの93%削減や複雑なクエリの33%以上の高速化に加え、Web検索の完全無効化などソース制御機能も強化されています。",
-      "headings": [
-        "Gemini 4による推論・検索・計算処理の強化",
-        "応答速度の向上とGemini Decisions APIの導入",
-        "ソース制御の拡充と実務・学習への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1580373674924576808.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1418011435287707648/threads/1580373674924576808",
-      "first_seen": "2026-12-10T00:00:46.025Z",
-      "kind": "feature",
-      "kind_confidence": 0.79
     }
   ]
 }

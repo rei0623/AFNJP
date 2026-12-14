@@ -1,9 +1,158 @@
 {
-  "generated_at": "2026-12-14T20:17:34.752Z",
+  "generated_at": "2026-12-14T21:17:33.736Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 681,
+  "count": 687,
   "posts": [
+    {
+      "id": "1582142343841189999",
+      "title": "Google、単一会話でタスクを自律実行する「新Geminiエージェント」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-14T21:08:49.555Z",
+      "excerpt": "Googleは、1つの継続的な会話スレッド上で日常の用事を先回りして処理する「新しいGeminiエージェント」を発表しました。同時に、新モデル「Gemini 4 Live」を搭載し、音声やカメラ映像からバックグラウンドでタスクを実行できる強化版「Gemini…",
+      "lead": "Googleは、1つの継続的な会話スレッド上で日常の用事を先回りして処理する「新しいGeminiエージェント」を発表しました。同時に、新モデル「Gemini 4 Live」を搭載し、音声やカメラ映像からバックグラウンドでタスクを実行できる強化版「Gemini Live」も無料で提供開始しています。",
+      "headings": [
+        "継続スレッドと専用VMによる安全設計",
+        "アプリ横断の代行機能とGemini Liveの刷新",
+        "提供範囲と現時点の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582142343841189999.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582142343841189999",
+      "first_seen": "2026-12-14T21:08:49.555Z",
+      "kind": "feature",
+      "kind_confidence": 0.5
+    },
+    {
+      "id": "1582142151469564105",
+      "title": "Microsoft、Windows 11向け超軽量リアルタイム超解像モデル群を発表",
+      "channel": "microsoft",
+      "category": "Microsoft",
+      "date": "2026-12-14T21:08:03.690Z",
+      "excerpt": "2026年12月14日、MicrosoftはWindows 11 PC上でライブ映像やゲームをリアルタイムに高画質化する小型の超解像モデル群を発表しました。ネットワーク回線やコーデック、クラウド環境に依存せず、デバイス上でミリ秒単位のフレーム予算内に推論を完…",
+      "lead": "2026年12月14日、MicrosoftはWindows 11 PC上でライブ映像やゲームをリアルタイムに高画質化する小型の超解像モデル群を発表しました。ネットワーク回線やコーデック、クラウド環境に依存せず、デバイス上でミリ秒単位のフレーム予算内に推論を完結させる点が特徴です。顔領域に特化したCPU向けモデルはINT8形式のONNXファイルで約200KBと極めて軽量であり、NPU搭載のCopilot+ PCから複数世代のCPUまで幅広いハードウェアで動作します。",
+      "headings": [
+        "リアルタイム映像超解像の制約と特化型設計",
+        "学習時拡張・推論時集約を実現する「FoldNet」",
+        "ハードウェア横断の展開と120fps対応の性能"
+      ],
+      "source_url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+      "source_urls": [
+        "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/"
+      ],
+      "source_label": "commandline.microsoft.com",
+      "cover": "assets/posts/1582142151469564105.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1582142151469564105",
+      "first_seen": "2026-12-14T21:08:03.690Z",
+      "kind": "model",
+      "kind_confidence": 0.94
+    },
+    {
+      "id": "1582141963984052234",
+      "title": "Anthropic、Claudeでスマホ用カスタムウィジェットを作成できる新機能をベータ提供",
+      "channel": "claude",
+      "category": "Anthropic",
+      "date": "2026-12-14T21:07:18.990Z",
+      "excerpt": "Anthropicは2026年12月14日、iPhone、iPad、Androidのホーム画面に配置できるカスタムウィジェットをClaudeへの指示で作成できる新機能をベータ版として発表しました。自然言語で表示内容やデザインを指定でき、外部アプリとの連携やバ…",
+      "lead": "Anthropicは2026年12月14日、iPhone、iPad、Androidのホーム画面に配置できるカスタムウィジェットをClaudeへの指示で作成できる新機能をベータ版として発表しました。自然言語で表示内容やデザインを指定でき、外部アプリとの連携やバックグラウンドでの自動更新にも対応します。Pro、Max、Ultraプランのユーザーが対象で、最新のClaudeアプリへのアップデートにより利用を開始できます。",
+      "headings": [
+        "自然言語による作成と具体的な活用例",
+        "動作の仕組みと技術的な制約",
+        "ユーザーとエコシステムへの影響",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/make-widgets",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/make-widgets"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1582141963984052234.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1582141963984052234",
+      "first_seen": "2026-12-14T21:07:18.990Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582141846048604180",
+      "title": "Anthropic、Claude Enterprise向けにモデルルーター「Auto」のベータ版を提供開始",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-14T21:06:50.872Z",
+      "excerpt": "Anthropicは2026年12月14日、チャット機能とCoworkを統合した「統合Claude体験」向けのモデルルーター機能を、Claude Enterpriseのベータ版として提供開始しました。管理者が有効化するとモデル選択の既定値が「Auto」となり…",
+      "lead": "Anthropicは2026年12月14日、チャット機能とCoworkを統合した「統合Claude体験」向けのモデルルーター機能を、Claude Enterpriseのベータ版として提供開始しました。管理者が有効化するとモデル選択の既定値が「Auto」となり、タスクの難易度に応じてClaude Haiku 5.5、Sonnet 5.5、Opus 5.5とエフォートレベルを自動で振り分けます。",
+      "headings": [
+        "タスク別の自動振り分けとキャッシュ維持の仕組み",
+        "導入の背景とコスト管理への影響",
+        "権限設定と現時点の制約事項",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/auto-model-router",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/auto-model-router"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1582141846048604180.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582141846048604180",
+      "first_seen": "2026-12-14T21:06:50.872Z",
+      "kind": "feature",
+      "kind_confidence": 0.98
+    },
+    {
+      "id": "1582141647507169531",
+      "title": "OpenAIが高速画面操作インターフェース「Skydive」を発表",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-14T21:06:03.536Z",
+      "excerpt": "OpenAIは2026年12月14日、音声やテキストの指示からMac上のアプリをリアルタイムで操作する新インターフェース「Skydive」を発表しました。従来のコンピュータ利用機能と比べて10倍超の高速化を実現し、画面上のオーバーレイ描画や音声・テキストのシ…",
+      "lead": "OpenAIは2026年12月14日、音声やテキストの指示からMac上のアプリをリアルタイムで操作する新インターフェース「Skydive」を発表しました。従来のコンピュータ利用機能と比べて10倍超の高速化を実現し、画面上のオーバーレイ描画や音声・テキストのシームレスな切り替えにも対応しています。",
+      "headings": [
+        "リアルタイム映像ストリームによる高速化",
+        "GPT-6モデル群とベンチマークでの位置づけ",
+        "安全性設計と利用上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/meet-skydive/",
+      "source_urls": [
+        "https://openai.com/index/meet-skydive/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1582141647507169531.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1582141647507169531",
+      "first_seen": "2026-12-14T21:06:03.536Z",
+      "kind": "tool",
+      "kind_confidence": 0.85
+    },
+    {
+      "id": "1582141393894252594",
+      "title": "Google、Gemini Liveを大幅刷新 音声対話しながら複数タスクを並列実行するエージェントへ進化",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-14T21:05:03.070Z",
+      "excerpt": "Googleは、音声対話機能「Gemini Live」において過去最大規模となるアップデートを発表しました。従来の質問応答型アシスタントから、複数アプリの操作や情報整理を自律的に進めるパーソナルエージェントへと進化し、AndroidおよびiOS向けに70以上…",
+      "lead": "Googleは、音声対話機能「Gemini Live」において過去最大規模となるアップデートを発表しました。従来の質問応答型アシスタントから、複数アプリの操作や情報整理を自律的に進めるパーソナルエージェントへと進化し、AndroidおよびiOS向けに70以上の言語・方言で無料提供が開始されています。",
+      "headings": [
+        "対話を止めない並列処理と非同期実行",
+        "カメラ・画面共有とアプリ操作の連携",
+        "利用拡大の背景と制御・安全性の設計",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582141393894252594.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582141393894252594",
+      "first_seen": "2026-12-14T21:05:03.070Z",
+      "kind": "feature",
+      "kind_confidence": 0.95
+    },
     {
       "id": "1581081965707268288",
       "title": "ローカル環境で再生速度超えの楽曲生成を実現する「ACE Music v1 Flash」公開",
