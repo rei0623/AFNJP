@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-15T11:17:35.776Z",
+  "generated_at": "2026-12-15T12:17:35.909Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1582364985189994632",
+      "title": "ElevenLabs、歌唱にも対応する多言語吹き替えモデル「Eleven Dubbing v2.5」を発表",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-15T11:53:31.389Z",
+      "excerpt": "音声AIを手掛けるElevenLabsは2026年12月15日、元の話者の感情や演技を保ったまま90以上の言語へ吹き替えを行える最新モデル「Eleven Dubbing v2.5」を発表しました。同社によれば、確認されている範囲で歌唱の吹き替えにも対応した世…",
+      "lead": "音声AIを手掛けるElevenLabsは2026年12月15日、元の話者の感情や演技を保ったまま90以上の言語へ吹き替えを行える最新モデル「Eleven Dubbing v2.5」を発表しました。同社によれば、確認されている範囲で歌唱の吹き替えにも対応した世界初のモデルとされています。発表当日よりElevenCreative、ElevenAPI、ElevenMusicで提供が開始されており、Vimeo、monday.com、eToroがローンチパートナーとして採用しています。",
+      "headings": [
+        "ステム分離不要で歌唱吹き替えを実現する技術設計",
+        "従来モデル「v2」からの大幅な精度改善",
+        "企業導入と開発者ワークフローへの影響",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "source_urls": [
+        "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1582364985189994632.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1582364985189994632",
+      "first_seen": "2026-12-15T11:53:31.389Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1582185897267564665",
       "title": "マルチエージェントとLark連携を備えた法人向けAI「Dola for Business」が登場",
@@ -274,31 +299,6 @@
       "first_seen": "2026-12-11T22:18:17.609Z",
       "kind": "model",
       "kind_confidence": 1
-    },
-    {
-      "id": "1580985998651686922",
-      "title": "ElevenLabs、耐量子暗号（PQC）への移行を加速し音声通信を保護",
-      "channel": "eleven-labs",
-      "category": "その他",
-      "date": "2026-12-11T16:33:55.378Z",
-      "excerpt": "ElevenLabsは2026年12月11日、量子コンピュータによる将来的な解読リスクに備え、耐量子暗号（PQC）による通信保護の本格導入を発表しました。ElevenAPI、ElevenCreative、およびElevenAgentsの電話回線などの主要接続…",
-      "lead": "ElevenLabsは2026年12月11日、量子コンピュータによる将来的な解読リスクに備え、耐量子暗号（PQC）による通信保護の本格導入を発表しました。ElevenAPI、ElevenCreative、およびElevenAgentsの電話回線などの主要接続において、ハイブリッド耐量子鍵交換がすでに稼働しています。",
-      "headings": [
-        "技術的詳細と現在の対応状況",
-        "移行を加速する背景と脅威",
-        "利用者への影響と残る課題",
-        "今後の展望"
-      ],
-      "source_url": "https://elevenlabs.io/blog/post-quantum",
-      "source_urls": [
-        "https://elevenlabs.io/blog/post-quantum"
-      ],
-      "source_label": "elevenlabs.io",
-      "cover": "assets/posts/1580985998651686922.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1580985998651686922",
-      "first_seen": "2026-12-11T16:33:55.378Z",
-      "kind": "feature",
-      "kind_confidence": 0.84
     }
   ]
 }

@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-15T11:17:35.770Z",
+  "generated_at": "2026-12-15T12:17:35.901Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 690,
+  "count": 691,
   "posts": [
+    {
+      "id": "1582364985189994632",
+      "title": "ElevenLabs、歌唱にも対応する多言語吹き替えモデル「Eleven Dubbing v2.5」を発表",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-15T11:53:31.389Z",
+      "excerpt": "音声AIを手掛けるElevenLabsは2026年12月15日、元の話者の感情や演技を保ったまま90以上の言語へ吹き替えを行える最新モデル「Eleven Dubbing v2.5」を発表しました。同社によれば、確認されている範囲で歌唱の吹き替えにも対応した世…",
+      "lead": "音声AIを手掛けるElevenLabsは2026年12月15日、元の話者の感情や演技を保ったまま90以上の言語へ吹き替えを行える最新モデル「Eleven Dubbing v2.5」を発表しました。同社によれば、確認されている範囲で歌唱の吹き替えにも対応した世界初のモデルとされています。発表当日よりElevenCreative、ElevenAPI、ElevenMusicで提供が開始されており、Vimeo、monday.com、eToroがローンチパートナーとして採用しています。",
+      "headings": [
+        "ステム分離不要で歌唱吹き替えを実現する技術設計",
+        "従来モデル「v2」からの大幅な精度改善",
+        "企業導入と開発者ワークフローへの影響",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "source_urls": [
+        "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1582364985189994632.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1582364985189994632",
+      "first_seen": "2026-12-15T11:53:31.389Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1582185897267564665",
       "title": "マルチエージェントとLark連携を備えた法人向けAI「Dola for Business」が登場",

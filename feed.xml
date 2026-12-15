@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:01:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:53:31 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ElevenLabs、歌唱にも対応する多言語吹き替えモデル「Eleven Dubbing v2.5」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1582364985189994632</link>
+      <guid isPermaLink="false">afnjp-1582364985189994632</guid>
+      <pubDate>Tue, 15 Dec 2026 11:53:31 GMT</pubDate>
+      <category>eleven-labs</category>
+      <description>音声AIを手掛けるElevenLabsは2026年12月15日、元の話者の感情や演技を保ったまま90以上の言語へ吹き替えを行える最新モデル「Eleven Dubbing v2.5」を発表しました。同社によれば、確認されている範囲で歌唱の吹き替えにも対応した世…</description>
+    </item>
     <item>
       <title>マルチエージェントとLark連携を備えた法人向けAI「Dola for Business」が登場</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582185897267564665</link>
@@ -94,14 +102,6 @@
       <pubDate>Fri, 11 Dec 2026 22:18:17 GMT</pubDate>
       <category>chatgpt</category>
       <description>OpenAIは、最も高度な業務に向けた新フラッグシップモデル「GPT-6.3 Astra」を発表しました。コーディング、ビジュアルデザイン、専門業務の性能を引き上げつつ、APIの提供速度を25%向上させ、競合モデルを大きく下回るタスク当たりコストを実現してい…</description>
-    </item>
-    <item>
-      <title>ElevenLabs、耐量子暗号（PQC）への移行を加速し音声通信を保護</title>
-      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1580985998651686922</link>
-      <guid isPermaLink="false">afnjp-1580985998651686922</guid>
-      <pubDate>Fri, 11 Dec 2026 16:33:55 GMT</pubDate>
-      <category>eleven-labs</category>
-      <description>ElevenLabsは2026年12月11日、量子コンピュータによる将来的な解読リスクに備え、耐量子暗号（PQC）による通信保護の本格導入を発表しました。ElevenAPI、ElevenCreative、およびElevenAgentsの電話回線などの主要接続…</description>
     </item>
   </channel>
 </rss>
