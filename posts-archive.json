@@ -1,9 +1,83 @@
 {
-  "generated_at": "2026-12-14T23:17:34.267Z",
+  "generated_at": "2026-12-15T00:17:31.326Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 687,
+  "count": 690,
   "posts": [
+    {
+      "id": "1582185897267564665",
+      "title": "マルチエージェントとLark連携を備えた法人向けAI「Dola for Business」が登場",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-15T00:01:53.501Z",
+      "excerpt": "SPRING (SG) PTE. LTD.が提供するAIプラットフォーム「Dola」の法人向けサービス「Dola for Business」が公開されました。チームのナレッジや業務ツールを横断し、複数のAIエージェント連携、ブラウザやアプリの操作、主要モデル…",
+      "lead": "SPRING (SG) PTE. LTD.が提供するAIプラットフォーム「Dola」の法人向けサービス「Dola for Business」が公開されました。チームのナレッジや業務ツールを横断し、複数のAIエージェント連携、ブラウザやアプリの操作、主要モデルの選択機能に企業向けアクセス制御を組み合わせた業務実行環境として設計されています。",
+      "headings": [
+        "業務コンテキストを統合する技術構成",
+        "マルチモデル対応と生成機能の拡充",
+        "企業向けガバナンスと料金体系",
+        "導入のメリットと留意点",
+        "今後の展望"
+      ],
+      "source_url": "https://www.dola.com/en/business",
+      "source_urls": [
+        "https://www.dola.com/en/business"
+      ],
+      "source_label": "dola.com",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582185897267564665",
+      "first_seen": "2026-12-15T00:01:53.501Z",
+      "kind": "feature",
+      "kind_confidence": 0.75
+    },
+    {
+      "id": "1582185631243571312",
+      "title": "Sunoが音楽生成モデル「v6.1」「v6.1-wild」を公開、音質と制御性を大幅強化",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-15T00:00:50.076Z",
+      "excerpt": "音楽生成AIプラットフォームを展開するSunoは2026年12月14日、最新モデル「v6.1」および「v6.1-wild」をサブスクライバー向けに順次提供開始すると発表しました。業界パートナーであるWMG、BMG、Believeと共同開発を進めるv6世代の基…",
+      "lead": "音楽生成AIプラットフォームを展開するSunoは2026年12月14日、最新モデル「v6.1」および「v6.1-wild」をサブスクライバー向けに順次提供開始すると発表しました。業界パートナーであるWMG、BMG、Believeと共同開発を進めるv6世代の基盤を継承しつつ、過去数か月にわたりコミュニティから寄せられた課題を反映し、音質の一貫性、楽曲制御の精度、表現の多様性を引き上げています。",
+      "headings": [
+        "音質の一貫性とステム分離の精度向上",
+        "プロンプト制御・MIDI連携と「v6.1-wild」の表現拡張",
+        "制作現場への影響と導入時の留意点",
+        "今後の展望"
+      ],
+      "source_url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "source_urls": [
+        "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration"
+      ],
+      "source_label": "suno.com",
+      "cover": "assets/posts/1582185631243571312.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582185631243571312",
+      "first_seen": "2026-12-15T00:00:50.076Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582185518765187133",
+      "title": "DeepSeek、新モデル「DeepSeek-V4.1-Flash-1214」をMITライセンスで公開",
+      "channel": "deep-seek",
+      "category": "その他",
+      "date": "2026-12-15T00:00:23.259Z",
+      "excerpt": "DeepSeekは、画像とテキストの入力に対応する大規模モデル「DeepSeek-V4.1-Flash-1214」をHugging Face上で公開しました。従来の「DeepSeek-V4.1-Flash」および「DeepSeek-V4.1-Flash-10…",
+      "lead": "DeepSeekは、画像とテキストの入力に対応する大規模モデル「DeepSeek-V4.1-Flash-1214」をHugging Face上で公開しました。従来の「DeepSeek-V4.1-Flash」および「DeepSeek-V4.1-Flash-1017」の課題を体系的に改善したアップグレード版であり、並列ツール呼び出しによる処理時間の大幅短縮と高いエージェント性能を両立しています。",
+      "headings": [
+        "技術的詳細と主要仕様",
+        "ベンチマーク性能と従来モデルからの進化",
+        "開発者・企業への影響と導入時の注意点"
+      ],
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source_urls": [
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1582185518765187133.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1419690651490193470/threads/1582185518765187133",
+      "first_seen": "2026-12-15T00:00:23.259Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1582142343841189999",
       "title": "Google、単一会話でタスクを自律実行する「新Geminiエージェント」を発表",

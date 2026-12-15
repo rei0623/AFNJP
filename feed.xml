@@ -5,8 +5,32 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:08:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:01:53 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>マルチエージェントとLark連携を備えた法人向けAI「Dola for Business」が登場</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582185897267564665</link>
+      <guid isPermaLink="false">afnjp-1582185897267564665</guid>
+      <pubDate>Tue, 15 Dec 2026 00:01:53 GMT</pubDate>
+      <category>その他</category>
+      <description>SPRING (SG) PTE. LTD.が提供するAIプラットフォーム「Dola」の法人向けサービス「Dola for Business」が公開されました。チームのナレッジや業務ツールを横断し、複数のAIエージェント連携、ブラウザやアプリの操作、主要モデル…</description>
+    </item>
+    <item>
+      <title>Sunoが音楽生成モデル「v6.1」「v6.1-wild」を公開、音質と制御性を大幅強化</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582185631243571312</link>
+      <guid isPermaLink="false">afnjp-1582185631243571312</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:50 GMT</pubDate>
+      <category>その他</category>
+      <description>音楽生成AIプラットフォームを展開するSunoは2026年12月14日、最新モデル「v6.1」および「v6.1-wild」をサブスクライバー向けに順次提供開始すると発表しました。業界パートナーであるWMG、BMG、Believeと共同開発を進めるv6世代の基…</description>
+    </item>
+    <item>
+      <title>DeepSeek、新モデル「DeepSeek-V4.1-Flash-1214」をMITライセンスで公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1419690651490193470/threads/1582185518765187133</link>
+      <guid isPermaLink="false">afnjp-1582185518765187133</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:23 GMT</pubDate>
+      <category>deep-seek</category>
+      <description>DeepSeekは、画像とテキストの入力に対応する大規模モデル「DeepSeek-V4.1-Flash-1214」をHugging Face上で公開しました。従来の「DeepSeek-V4.1-Flash」および「DeepSeek-V4.1-Flash-10…</description>
+    </item>
     <item>
       <title>Google、単一会話でタスクを自律実行する「新Geminiエージェント」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582142343841189999</link>
@@ -78,30 +102,6 @@
       <pubDate>Fri, 11 Dec 2026 16:33:55 GMT</pubDate>
       <category>eleven-labs</category>
       <description>ElevenLabsは2026年12月11日、量子コンピュータによる将来的な解読リスクに備え、耐量子暗号（PQC）による通信保護の本格導入を発表しました。ElevenAPI、ElevenCreative、およびElevenAgentsの電話回線などの主要接続…</description>
-    </item>
-    <item>
-      <title>Google DeepMind、送電網の混雑をミリ秒単位で緩和するAIモデル「CANOS-PST」「CANOS-Switch」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1580966510887698473</link>
-      <guid isPermaLink="false">afnjp-1580966510887698473</guid>
-      <pubDate>Fri, 11 Dec 2026 15:16:29 GMT</pubDate>
-      <category>google</category>
-      <description>Google DeepMindのエネルギーグリッドチームは2026年12月11日、電力送電網の混雑をミリ秒単位で解消する2つの新たな機械学習モデル「CANOS-PST」および「CANOS-Switch」を発表しました。既存の送電設備を高速かつ最適に制御するこ…</description>
-    </item>
-    <item>
-      <title>Google、次世代音声認識モデル「Gemini Transcribe 1」と「Live 1」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1580783151058522232</link>
-      <guid isPermaLink="false">afnjp-1580783151058522232</guid>
-      <pubDate>Fri, 11 Dec 2026 03:07:52 GMT</pubDate>
-      <category>gemini</category>
-      <description>Googleは2026年12月10日、新たな命名体系を採用した音声認識モデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表しました。リアルタイムの音声エージェント向けストリーミング処理と、最長8時間の録…</description>
-    </item>
-    <item>
-      <title>Anthropic、「Claude Duet」を一般公開しウェイトリストを廃止</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1580782950881169590</link>
-      <guid isPermaLink="false">afnjp-1580782950881169590</guid>
-      <pubDate>Fri, 11 Dec 2026 03:07:05 GMT</pubDate>
-      <category>claude</category>
-      <description>Anthropicは2026年12月10日、業務向けプロアクティブAIエージェント「Claude Duet」のリサーチプレビューを終了し、ウェイトリストを廃止したと発表しました。150か国以上でPro、Max、Ultra、Teamプランの契約者向けに提供を開…</description>
     </item>
   </channel>
 </rss>
