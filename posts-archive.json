@@ -1,9 +1,59 @@
 {
-  "generated_at": "2026-12-15T15:17:33.474Z",
+  "generated_at": "2026-12-15T16:17:37.397Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 692,
+  "count": 694,
   "posts": [
+    {
+      "id": "1582429200760185084",
+      "title": "NVIDIA、AIエージェント向け意思決定モデル「Nemotron 3.5 Decision」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-15T16:08:41.574Z",
+      "excerpt": "NVIDIAは2026年12月15日、AIエージェントの判断処理に特化した80億パラメーター（8B）のオープンモデル「NVIDIA Nemotron 3.5 Decision」を公開しました。テキストを生成せず選択肢ごとの確率を直接出力することで、エージェン…",
+      "lead": "NVIDIAは2026年12月15日、AIエージェントの判断処理に特化した80億パラメーター（8B）のオープンモデル「NVIDIA Nemotron 3.5 Decision」を公開しました。テキストを生成せず選択肢ごとの確率を直接出力することで、エージェントの遅延とコストを抑えつつ高精度な判定を実現します。",
+      "headings": [
+        "テキスト生成を省く「意思決定モデル」の仕組み",
+        "背景とエンタープライズでの活用事例",
+        "事後学習による最適化と提供形態",
+        "今後の展望"
+      ],
+      "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "source_urls": [
+        "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+      ],
+      "source_label": "developer.nvidia.com",
+      "cover": "assets/posts/1582429200760185084.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582429200760185084",
+      "first_seen": "2026-12-15T16:08:41.574Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582428999668465784",
+      "title": "超軽量TTS「Phonon」小型モデル3種が公開、最小11.5MBでエッジ動作を実現",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-15T16:07:53.630Z",
+      "excerpt": "Gradiumは2026年12月15日、オンデバイス向けの英語テキスト読み上げ（TTS）モデルとして、最小11.5MB（量子化時）まで小型化したオープンウェイトモデル3種を公開しました。2026年10月公開のPhonon 31Mより5倍以上コンパクトになり、…",
+      "lead": "Gradiumは2026年12月15日、オンデバイス向けの英語テキスト読み上げ（TTS）モデルとして、最小11.5MB（量子化時）まで小型化したオープンウェイトモデル3種を公開しました。2026年10月公開のPhonon 31Mより5倍以上コンパクトになり、マイクロコントローラーやウェアラブル、ブラウザ、車載環境などでのオフライン動作を現実的なものにします。",
+      "headings": [
+        "技術的詳細",
+        "背景と文脈",
+        "影響",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/blog/phonon-small",
+      "source_urls": [
+        "https://huggingface.co/blog/phonon-small"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1582428999668465784.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582428999668465784",
+      "first_seen": "2026-12-15T16:07:53.630Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1582408985754206299",
       "title": "Sakana AI、オープンソースのエージェント「Sakana Code」と「Fugu Max v2」を発表",

@@ -5,8 +5,24 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:48:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:08:41 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NVIDIA、AIエージェント向け意思決定モデル「Nemotron 3.5 Decision」を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582429200760185084</link>
+      <guid isPermaLink="false">afnjp-1582429200760185084</guid>
+      <pubDate>Tue, 15 Dec 2026 16:08:41 GMT</pubDate>
+      <category>その他</category>
+      <description>NVIDIAは2026年12月15日、AIエージェントの判断処理に特化した80億パラメーター（8B）のオープンモデル「NVIDIA Nemotron 3.5 Decision」を公開しました。テキストを生成せず選択肢ごとの確率を直接出力することで、エージェン…</description>
+    </item>
+    <item>
+      <title>超軽量TTS「Phonon」小型モデル3種が公開、最小11.5MBでエッジ動作を実現</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582428999668465784</link>
+      <guid isPermaLink="false">afnjp-1582428999668465784</guid>
+      <pubDate>Tue, 15 Dec 2026 16:07:53 GMT</pubDate>
+      <category>その他</category>
+      <description>Gradiumは2026年12月15日、オンデバイス向けの英語テキスト読み上げ（TTS）モデルとして、最小11.5MB（量子化時）まで小型化したオープンウェイトモデル3種を公開しました。2026年10月公開のPhonon 31Mより5倍以上コンパクトになり、…</description>
+    </item>
     <item>
       <title>Sakana AI、オープンソースのエージェント「Sakana Code」と「Fugu Max v2」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1582408985754206299</link>
@@ -86,22 +102,6 @@
       <pubDate>Mon, 14 Dec 2026 21:06:03 GMT</pubDate>
       <category>open-ai</category>
       <description>OpenAIは2026年12月14日、音声やテキストの指示からMac上のアプリをリアルタイムで操作する新インターフェース「Skydive」を発表しました。従来のコンピュータ利用機能と比べて10倍超の高速化を実現し、画面上のオーバーレイ描画や音声・テキストのシ…</description>
-    </item>
-    <item>
-      <title>Google、Gemini Liveを大幅刷新 音声対話しながら複数タスクを並列実行するエージェントへ進化</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582141393894252594</link>
-      <guid isPermaLink="false">afnjp-1582141393894252594</guid>
-      <pubDate>Mon, 14 Dec 2026 21:05:03 GMT</pubDate>
-      <category>gemini</category>
-      <description>Googleは、音声対話機能「Gemini Live」において過去最大規模となるアップデートを発表しました。従来の質問応答型アシスタントから、複数アプリの操作や情報整理を自律的に進めるパーソナルエージェントへと進化し、AndroidおよびiOS向けに70以上…</description>
-    </item>
-    <item>
-      <title>ローカル環境で再生速度超えの楽曲生成を実現する「ACE Music v1 Flash」公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1581081965707268288</link>
-      <guid isPermaLink="false">afnjp-1581081965707268288</guid>
-      <pubDate>Fri, 11 Dec 2026 22:55:15 GMT</pubDate>
-      <category>その他</category>
-      <description>ACE-Musicは、ローカル環境向けに特化した楽曲生成モデル「ACE Music v1 Flash」のリポジトリを公開しました。テキストの説明や任意の歌詞から、最大10分・48kHzステレオの楽曲を30言語またはインストゥルメンタルで生成し、再生速度を上回…</description>
     </item>
   </channel>
 </rss>
