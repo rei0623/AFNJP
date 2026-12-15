@@ -1,9 +1,35 @@
 {
-  "generated_at": "2026-12-15T14:20:37.645Z",
+  "generated_at": "2026-12-15T15:17:33.474Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 691,
+  "count": 692,
   "posts": [
+    {
+      "id": "1582408985754206299",
+      "title": "Sakana AI、オープンソースのエージェント「Sakana Code」と「Fugu Max v2」を発表",
+      "channel": "sakana-ai",
+      "category": "日本国内",
+      "date": "2026-12-15T14:48:21.941Z",
+      "excerpt": "Sakana AIは2026年12月15日、高い拡張性を備えたオープンソースのコーディングエージェント「Sakana Code」と、次世代オーケストレーションモデル「Fugu Max v2」を発表しました。モデルと実行基盤を一体で最適化することで、性能とコス…",
+      "lead": "Sakana AIは2026年12月15日、高い拡張性を備えたオープンソースのコーディングエージェント「Sakana Code」と、次世代オーケストレーションモデル「Fugu Max v2」を発表しました。モデルと実行基盤を一体で最適化することで、性能とコスト効率の両立を図っています。",
+      "headings": [
+        "モデルとハーネスの共進化を狙う設計",
+        "Sakana Codeの主要機能と拡張性",
+        "Fugu Max v2の技術刷新と評価結果",
+        "開発現場への影響と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://sakana.ai/sakana-code-release/",
+      "source_urls": [
+        "https://sakana.ai/sakana-code-release/"
+      ],
+      "source_label": "sakana.ai",
+      "cover": "assets/posts/1582408985754206299.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1582408985754206299",
+      "first_seen": "2026-12-15T14:48:21.941Z",
+      "kind": "tool",
+      "kind_confidence": 0.49
+    },
     {
       "id": "1582364985189994632",
       "title": "ElevenLabs、歌唱にも対応する多言語吹き替えモデル「Eleven Dubbing v2.5」を発表",

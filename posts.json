@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-15T14:20:37.656Z",
+  "generated_at": "2026-12-15T15:17:33.483Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1582408985754206299",
+      "title": "Sakana AI、オープンソースのエージェント「Sakana Code」と「Fugu Max v2」を発表",
+      "channel": "sakana-ai",
+      "category": "日本国内",
+      "date": "2026-12-15T14:48:21.941Z",
+      "excerpt": "Sakana AIは2026年12月15日、高い拡張性を備えたオープンソースのコーディングエージェント「Sakana Code」と、次世代オーケストレーションモデル「Fugu Max v2」を発表しました。モデルと実行基盤を一体で最適化することで、性能とコス…",
+      "lead": "Sakana AIは2026年12月15日、高い拡張性を備えたオープンソースのコーディングエージェント「Sakana Code」と、次世代オーケストレーションモデル「Fugu Max v2」を発表しました。モデルと実行基盤を一体で最適化することで、性能とコスト効率の両立を図っています。",
+      "headings": [
+        "モデルとハーネスの共進化を狙う設計",
+        "Sakana Codeの主要機能と拡張性",
+        "Fugu Max v2の技術刷新と評価結果",
+        "開発現場への影響と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://sakana.ai/sakana-code-release/",
+      "source_urls": [
+        "https://sakana.ai/sakana-code-release/"
+      ],
+      "source_label": "sakana.ai",
+      "cover": "assets/posts/1582408985754206299.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1582408985754206299",
+      "first_seen": "2026-12-15T14:48:21.941Z",
+      "kind": "tool",
+      "kind_confidence": 0.49
+    },
     {
       "id": "1582364985189994632",
       "title": "ElevenLabs、歌唱にも対応する多言語吹き替えモデル「Eleven Dubbing v2.5」を発表",
@@ -275,30 +301,6 @@
       "first_seen": "2026-12-11T22:55:15.707Z",
       "kind": "model",
       "kind_confidence": 0.99
-    },
-    {
-      "id": "1581072662330081331",
-      "title": "OpenAI、新フラッグシップ「GPT-6.3 Astra」を発表：動画・音声の直接認識と大幅なコスト効率化を実現",
-      "channel": "chatgpt",
-      "category": "Open AI",
-      "date": "2026-12-11T22:18:17.609Z",
-      "excerpt": "OpenAIは、最も高度な業務に向けた新フラッグシップモデル「GPT-6.3 Astra」を発表しました。コーディング、ビジュアルデザイン、専門業務の性能を引き上げつつ、APIの提供速度を25%向上させ、競合モデルを大きく下回るタスク当たりコストを実現してい…",
-      "lead": "OpenAIは、最も高度な業務に向けた新フラッグシップモデル「GPT-6.3 Astra」を発表しました。コーディング、ビジュアルデザイン、専門業務の性能を引き上げつつ、APIの提供速度を25%向上させ、競合モデルを大きく下回るタスク当たりコストを実現しています。Astraシリーズとして初めて動きと音を直接認識する能力を備え、長時間の自律推論を行う「持続モード」も導入されました。",
-      "headings": [
-        "技術的詳細：動画・音声の直接認識と「持続モード」",
-        "主要ベンチマークと競合モデルとの比較",
-        "開発者・企業への影響と運用上の注意点"
-      ],
-      "source_url": "https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/",
-      "source_urls": [
-        "https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1581072662330081331.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1581072662330081331",
-      "first_seen": "2026-12-11T22:18:17.609Z",
-      "kind": "model",
-      "kind_confidence": 1
     }
   ]
 }
