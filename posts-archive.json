@@ -1,9 +1,160 @@
 {
-  "generated_at": "2026-12-16T09:17:32.388Z",
+  "generated_at": "2026-12-16T10:17:38.622Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 694,
+  "count": 700,
   "posts": [
+    {
+      "id": "1582701899138990100",
+      "title": "Anthropic、科学研究向け「Claude Science」をClaude本体へ統合",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-16T10:12:17.934Z",
+      "excerpt": "Anthropicは2026年12月15日、科学研究向けの特化型機能「Claude Science」を従来のスタンドアロンアプリからWeb版およびデスクトップ版のClaude本体へ統合すると発表しました。これにより、研究者は別個のソフトウェアをインストールす…",
+      "lead": "Anthropicは2026年12月15日、科学研究向けの特化型機能「Claude Science」を従来のスタンドアロンアプリからWeb版およびデスクトップ版のClaude本体へ統合すると発表しました。これにより、研究者は別個のソフトウェアをインストールすることなく、日常的なプロジェクトやツールと同じ環境で高度な科学解析やチーム共有を行えるようになります。",
+      "headings": [
+        "統合による機能強化と技術的特徴",
+        "実研究での検証事例",
+        "提供対象と移行時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-science-easier-to-use-and-share",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-science-easier-to-use-and-share"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1582701899138990100.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582701899138990100",
+      "first_seen": "2026-12-16T10:12:17.934Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582701515372630037",
+      "title": "AWS、SageMaker AIで生成AIの本番品質を5分ごとに自動監視・改善する手法を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-16T10:10:46.437Z",
+      "excerpt": "AWSは2026年12月15日、Amazon SageMaker AIの「生成AIオンラインモデルモニタリング」と「Amazon SageMaker AI optimizer」を組み合わせ、本番稼働中の生成AIモデルを継続的に監視・比較・改善する手法を公開し…",
+      "lead": "AWSは2026年12月15日、Amazon SageMaker AIの「生成AIオンラインモデルモニタリング」と「Amazon SageMaker AI optimizer」を組み合わせ、本番稼働中の生成AIモデルを継続的に監視・比較・改善する手法を公開しました。外形監視では捉えにくい回答品質の劣化を最短5分間隔で検知し、低コストな小型モデルへの安全な移行を支援します。",
+      "headings": [
+        "オンラインモデルモニタリングの仕組み",
+        "小型モデル移行に向けた実証結果",
+        "導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://aws.amazon.com/jp/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "source_urls": [
+        "https://aws.amazon.com/jp/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
+      ],
+      "source_label": "aws.amazon.com",
+      "cover": "assets/posts/1582701515372630037.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582701515372630037",
+      "first_seen": "2026-12-16T10:10:46.437Z",
+      "kind": "research",
+      "kind_confidence": 0.49
+    },
+    {
+      "id": "1582701420849922089",
+      "title": "Google DeepMind、音楽生成AI「Lyria 4」を発表――生成から共同制作へ",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-16T10:10:23.901Z",
+      "excerpt": "2026年12月15日、Google DeepMindは最新の音楽生成モデル「Lyria 4」を発表しました。楽曲構成の事前設計や自身の録音素材からのアレンジ、特定区間や楽器単位での精密な編集をモデルネイティブに実現しています。Google Flow Mus…",
+      "lead": "2026年12月15日、Google DeepMindは最新の音楽生成モデル「Lyria 4」を発表しました。楽曲構成の事前設計や自身の録音素材からのアレンジ、特定区間や楽器単位での精密な編集をモデルネイティブに実現しています。Google Flow Music、Gemini API、Google AI Studio、Geminiアプリ、YouTubeへ順次展開されます。",
+      "headings": [
+        "楽曲構造の理解と精密な編集機能",
+        "従来AIとの違いと提供チャネル",
+        "著作権配慮と現時点の課題",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582701420849922089.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582701420849922089",
+      "first_seen": "2026-12-16T10:10:23.901Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582701183099863081",
+      "title": "ElevenLabs、新音声生成モデル「Voice Design v4」を発表",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-16T10:09:27.217Z",
+      "excerpt": "ElevenLabsは2026年12月16日、テキストの記述から独自の音声を生成する新モデル「Voice Design v4」を発表しました。同社の音声モデル「Eleven v4」向けに設計されており、Webプラットフォーム「ElevenCreative」の…",
+      "lead": "ElevenLabsは2026年12月16日、テキストの記述から独自の音声を生成する新モデル「Voice Design v4」を発表しました。同社の音声モデル「Eleven v4」向けに設計されており、Webプラットフォーム「ElevenCreative」のVoice Creationタブおよび開発者向け「ElevenAPI」で提供が開始されています。従来モデルと比べ、地域ごとの細かなアクセント再現、声質の一貫性、既存音声のリミックス機能が強化されました。",
+      "headings": [
+        "地域アクセントの精緻化と声質の一貫性",
+        "既存音声のリミックスとノイズ除去機能",
+        "7言語・2,646件のブラインドテストによる評価",
+        "クリエイターや開発者への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/voice-design-v4",
+      "source_urls": [
+        "https://elevenlabs.io/blog/voice-design-v4"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1582701183099863081.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1582701183099863081",
+      "first_seen": "2026-12-16T10:09:27.217Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582701047917584405",
+      "title": "Googleが次世代意思決定モデル「Gemini Decision 2」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-16T10:08:54.987Z",
+      "excerpt": "Google DeepMindは2026年12月15日、最新の意思決定モデル「Gemini Decision 2」をリリースしました。文章を生成せず確率スコアを直接返す専用モデルとして精度と速度を引き上げ、ベンチマーク指標「Artificial Analys…",
+      "lead": "Google DeepMindは2026年12月15日、最新の意思決定モデル「Gemini Decision 2」をリリースしました。文章を生成せず確率スコアを直接返す専用モデルとして精度と速度を引き上げ、ベンチマーク指標「Artificial Analysis Decision Index」で前世代比13ポイント上昇のスコア79を記録し、首位タイを獲得しています。Google AI StudioおよびGoogle Cloud上のGemini for business（パブリックプレビュー）で利用可能です。",
+      "headings": [
+        "技術的詳細とアーキテクチャの特長",
+        "実用領域の拡大と導入事例",
+        "料金体系と開発エコシステムへの影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582701047917584405.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582701047917584405",
+      "first_seen": "2026-12-16T10:08:54.987Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582700758841819186",
+      "title": "Google Labs、最大60秒のマルチショット動画をチャット完結で制作できる新「Google Flow」エージェントを発表",
+      "channel": "google-labs",
+      "category": "Google",
+      "date": "2026-12-16T10:07:46.066Z",
+      "excerpt": "Google Labsは2026年12月15日、AI映像制作ツール「Google Flow」のクリエイティブエージェントを刷新し、早期アクセスとして提供を開始したと発表しました。単一のチャットスレッド上で、最大60秒におよぶマルチショット動画の企画から映像生…",
+      "lead": "Google Labsは2026年12月15日、AI映像制作ツール「Google Flow」のクリエイティブエージェントを刷新し、早期アクセスとして提供を開始したと発表しました。単一のチャットスレッド上で、最大60秒におよぶマルチショット動画の企画から映像生成、音声・音楽の同期、部分修正までを一貫して実行できる点が特徴です。対象は18歳以上のGoogle AI Ultra契約者（デスクトップWeb版）で、2027年初頭により広範な展開を予定しています。",
+      "headings": [
+        "単一スレッドで完結する制作機能と技術的詳細",
+        "従来のAI動画生成との違いと背景",
+        "ユーザー・企業への影響と利用上の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582700758841819186.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1582700758841819186",
+      "first_seen": "2026-12-16T10:07:46.066Z",
+      "kind": "feature",
+      "kind_confidence": 0.53
+    },
     {
       "id": "1582429200760185084",
       "title": "NVIDIA、AIエージェント向け意思決定モデル「Nemotron 3.5 Decision」を公開",

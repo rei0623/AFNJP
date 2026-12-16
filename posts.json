@@ -1,8 +1,159 @@
 {
-  "generated_at": "2026-12-16T09:17:32.403Z",
+  "generated_at": "2026-12-16T10:17:38.628Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1582701899138990100",
+      "title": "Anthropic、科学研究向け「Claude Science」をClaude本体へ統合",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-16T10:12:17.934Z",
+      "excerpt": "Anthropicは2026年12月15日、科学研究向けの特化型機能「Claude Science」を従来のスタンドアロンアプリからWeb版およびデスクトップ版のClaude本体へ統合すると発表しました。これにより、研究者は別個のソフトウェアをインストールす…",
+      "lead": "Anthropicは2026年12月15日、科学研究向けの特化型機能「Claude Science」を従来のスタンドアロンアプリからWeb版およびデスクトップ版のClaude本体へ統合すると発表しました。これにより、研究者は別個のソフトウェアをインストールすることなく、日常的なプロジェクトやツールと同じ環境で高度な科学解析やチーム共有を行えるようになります。",
+      "headings": [
+        "統合による機能強化と技術的特徴",
+        "実研究での検証事例",
+        "提供対象と移行時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-science-easier-to-use-and-share",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-science-easier-to-use-and-share"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1582701899138990100.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582701899138990100",
+      "first_seen": "2026-12-16T10:12:17.934Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582701515372630037",
+      "title": "AWS、SageMaker AIで生成AIの本番品質を5分ごとに自動監視・改善する手法を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-16T10:10:46.437Z",
+      "excerpt": "AWSは2026年12月15日、Amazon SageMaker AIの「生成AIオンラインモデルモニタリング」と「Amazon SageMaker AI optimizer」を組み合わせ、本番稼働中の生成AIモデルを継続的に監視・比較・改善する手法を公開し…",
+      "lead": "AWSは2026年12月15日、Amazon SageMaker AIの「生成AIオンラインモデルモニタリング」と「Amazon SageMaker AI optimizer」を組み合わせ、本番稼働中の生成AIモデルを継続的に監視・比較・改善する手法を公開しました。外形監視では捉えにくい回答品質の劣化を最短5分間隔で検知し、低コストな小型モデルへの安全な移行を支援します。",
+      "headings": [
+        "オンラインモデルモニタリングの仕組み",
+        "小型モデル移行に向けた実証結果",
+        "導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://aws.amazon.com/jp/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "source_urls": [
+        "https://aws.amazon.com/jp/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
+      ],
+      "source_label": "aws.amazon.com",
+      "cover": "assets/posts/1582701515372630037.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582701515372630037",
+      "first_seen": "2026-12-16T10:10:46.437Z",
+      "kind": "research",
+      "kind_confidence": 0.49
+    },
+    {
+      "id": "1582701420849922089",
+      "title": "Google DeepMind、音楽生成AI「Lyria 4」を発表――生成から共同制作へ",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-16T10:10:23.901Z",
+      "excerpt": "2026年12月15日、Google DeepMindは最新の音楽生成モデル「Lyria 4」を発表しました。楽曲構成の事前設計や自身の録音素材からのアレンジ、特定区間や楽器単位での精密な編集をモデルネイティブに実現しています。Google Flow Mus…",
+      "lead": "2026年12月15日、Google DeepMindは最新の音楽生成モデル「Lyria 4」を発表しました。楽曲構成の事前設計や自身の録音素材からのアレンジ、特定区間や楽器単位での精密な編集をモデルネイティブに実現しています。Google Flow Music、Gemini API、Google AI Studio、Geminiアプリ、YouTubeへ順次展開されます。",
+      "headings": [
+        "楽曲構造の理解と精密な編集機能",
+        "従来AIとの違いと提供チャネル",
+        "著作権配慮と現時点の課題",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582701420849922089.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582701420849922089",
+      "first_seen": "2026-12-16T10:10:23.901Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582701183099863081",
+      "title": "ElevenLabs、新音声生成モデル「Voice Design v4」を発表",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-16T10:09:27.217Z",
+      "excerpt": "ElevenLabsは2026年12月16日、テキストの記述から独自の音声を生成する新モデル「Voice Design v4」を発表しました。同社の音声モデル「Eleven v4」向けに設計されており、Webプラットフォーム「ElevenCreative」の…",
+      "lead": "ElevenLabsは2026年12月16日、テキストの記述から独自の音声を生成する新モデル「Voice Design v4」を発表しました。同社の音声モデル「Eleven v4」向けに設計されており、Webプラットフォーム「ElevenCreative」のVoice Creationタブおよび開発者向け「ElevenAPI」で提供が開始されています。従来モデルと比べ、地域ごとの細かなアクセント再現、声質の一貫性、既存音声のリミックス機能が強化されました。",
+      "headings": [
+        "地域アクセントの精緻化と声質の一貫性",
+        "既存音声のリミックスとノイズ除去機能",
+        "7言語・2,646件のブラインドテストによる評価",
+        "クリエイターや開発者への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/voice-design-v4",
+      "source_urls": [
+        "https://elevenlabs.io/blog/voice-design-v4"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1582701183099863081.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1582701183099863081",
+      "first_seen": "2026-12-16T10:09:27.217Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582701047917584405",
+      "title": "Googleが次世代意思決定モデル「Gemini Decision 2」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-16T10:08:54.987Z",
+      "excerpt": "Google DeepMindは2026年12月15日、最新の意思決定モデル「Gemini Decision 2」をリリースしました。文章を生成せず確率スコアを直接返す専用モデルとして精度と速度を引き上げ、ベンチマーク指標「Artificial Analys…",
+      "lead": "Google DeepMindは2026年12月15日、最新の意思決定モデル「Gemini Decision 2」をリリースしました。文章を生成せず確率スコアを直接返す専用モデルとして精度と速度を引き上げ、ベンチマーク指標「Artificial Analysis Decision Index」で前世代比13ポイント上昇のスコア79を記録し、首位タイを獲得しています。Google AI StudioおよびGoogle Cloud上のGemini for business（パブリックプレビュー）で利用可能です。",
+      "headings": [
+        "技術的詳細とアーキテクチャの特長",
+        "実用領域の拡大と導入事例",
+        "料金体系と開発エコシステムへの影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582701047917584405.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582701047917584405",
+      "first_seen": "2026-12-16T10:08:54.987Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582700758841819186",
+      "title": "Google Labs、最大60秒のマルチショット動画をチャット完結で制作できる新「Google Flow」エージェントを発表",
+      "channel": "google-labs",
+      "category": "Google",
+      "date": "2026-12-16T10:07:46.066Z",
+      "excerpt": "Google Labsは2026年12月15日、AI映像制作ツール「Google Flow」のクリエイティブエージェントを刷新し、早期アクセスとして提供を開始したと発表しました。単一のチャットスレッド上で、最大60秒におよぶマルチショット動画の企画から映像生…",
+      "lead": "Google Labsは2026年12月15日、AI映像制作ツール「Google Flow」のクリエイティブエージェントを刷新し、早期アクセスとして提供を開始したと発表しました。単一のチャットスレッド上で、最大60秒におよぶマルチショット動画の企画から映像生成、音声・音楽の同期、部分修正までを一貫して実行できる点が特徴です。対象は18歳以上のGoogle AI Ultra契約者（デスクトップWeb版）で、2027年初頭により広範な展開を予定しています。",
+      "headings": [
+        "単一スレッドで完結する制作機能と技術的詳細",
+        "従来のAI動画生成との違いと背景",
+        "ユーザー・企業への影響と利用上の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582700758841819186.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1582700758841819186",
+      "first_seen": "2026-12-16T10:07:46.066Z",
+      "kind": "feature",
+      "kind_confidence": 0.53
+    },
     {
       "id": "1582429200760185084",
       "title": "NVIDIA、AIエージェント向け意思決定モデル「Nemotron 3.5 Decision」を公開",
@@ -153,154 +304,6 @@
       "first_seen": "2026-12-15T00:00:50.076Z",
       "kind": "model",
       "kind_confidence": 1
-    },
-    {
-      "id": "1582185518765187133",
-      "title": "DeepSeek、新モデル「DeepSeek-V4.1-Flash-1214」をMITライセンスで公開",
-      "channel": "deep-seek",
-      "category": "その他",
-      "date": "2026-12-15T00:00:23.259Z",
-      "excerpt": "DeepSeekは、画像とテキストの入力に対応する大規模モデル「DeepSeek-V4.1-Flash-1214」をHugging Face上で公開しました。従来の「DeepSeek-V4.1-Flash」および「DeepSeek-V4.1-Flash-10…",
-      "lead": "DeepSeekは、画像とテキストの入力に対応する大規模モデル「DeepSeek-V4.1-Flash-1214」をHugging Face上で公開しました。従来の「DeepSeek-V4.1-Flash」および「DeepSeek-V4.1-Flash-1017」の課題を体系的に改善したアップグレード版であり、並列ツール呼び出しによる処理時間の大幅短縮と高いエージェント性能を両立しています。",
-      "headings": [
-        "技術的詳細と主要仕様",
-        "ベンチマーク性能と従来モデルからの進化",
-        "開発者・企業への影響と導入時の注意点"
-      ],
-      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "source_urls": [
-        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1582185518765187133.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1419690651490193470/threads/1582185518765187133",
-      "first_seen": "2026-12-15T00:00:23.259Z",
-      "kind": "model",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1582142343841189999",
-      "title": "Google、単一会話でタスクを自律実行する「新Geminiエージェント」を発表",
-      "channel": "gemini",
-      "category": "Google",
-      "date": "2026-12-14T21:08:49.555Z",
-      "excerpt": "Googleは、1つの継続的な会話スレッド上で日常の用事を先回りして処理する「新しいGeminiエージェント」を発表しました。同時に、新モデル「Gemini 4 Live」を搭載し、音声やカメラ映像からバックグラウンドでタスクを実行できる強化版「Gemini…",
-      "lead": "Googleは、1つの継続的な会話スレッド上で日常の用事を先回りして処理する「新しいGeminiエージェント」を発表しました。同時に、新モデル「Gemini 4 Live」を搭載し、音声やカメラ映像からバックグラウンドでタスクを実行できる強化版「Gemini Live」も無料で提供開始しています。",
-      "headings": [
-        "継続スレッドと専用VMによる安全設計",
-        "アプリ横断の代行機能とGemini Liveの刷新",
-        "提供範囲と現時点の制約",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1582142343841189999.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582142343841189999",
-      "first_seen": "2026-12-14T21:08:49.555Z",
-      "kind": "feature",
-      "kind_confidence": 0.5
-    },
-    {
-      "id": "1582142151469564105",
-      "title": "Microsoft、Windows 11向け超軽量リアルタイム超解像モデル群を発表",
-      "channel": "microsoft",
-      "category": "Microsoft",
-      "date": "2026-12-14T21:08:03.690Z",
-      "excerpt": "2026年12月14日、MicrosoftはWindows 11 PC上でライブ映像やゲームをリアルタイムに高画質化する小型の超解像モデル群を発表しました。ネットワーク回線やコーデック、クラウド環境に依存せず、デバイス上でミリ秒単位のフレーム予算内に推論を完…",
-      "lead": "2026年12月14日、MicrosoftはWindows 11 PC上でライブ映像やゲームをリアルタイムに高画質化する小型の超解像モデル群を発表しました。ネットワーク回線やコーデック、クラウド環境に依存せず、デバイス上でミリ秒単位のフレーム予算内に推論を完結させる点が特徴です。顔領域に特化したCPU向けモデルはINT8形式のONNXファイルで約200KBと極めて軽量であり、NPU搭載のCopilot+ PCから複数世代のCPUまで幅広いハードウェアで動作します。",
-      "headings": [
-        "リアルタイム映像超解像の制約と特化型設計",
-        "学習時拡張・推論時集約を実現する「FoldNet」",
-        "ハードウェア横断の展開と120fps対応の性能"
-      ],
-      "source_url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
-      "source_urls": [
-        "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/"
-      ],
-      "source_label": "commandline.microsoft.com",
-      "cover": "assets/posts/1582142151469564105.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1582142151469564105",
-      "first_seen": "2026-12-14T21:08:03.690Z",
-      "kind": "model",
-      "kind_confidence": 0.94
-    },
-    {
-      "id": "1582141963984052234",
-      "title": "Anthropic、Claudeでスマホ用カスタムウィジェットを作成できる新機能をベータ提供",
-      "channel": "claude",
-      "category": "Anthropic",
-      "date": "2026-12-14T21:07:18.990Z",
-      "excerpt": "Anthropicは2026年12月14日、iPhone、iPad、Androidのホーム画面に配置できるカスタムウィジェットをClaudeへの指示で作成できる新機能をベータ版として発表しました。自然言語で表示内容やデザインを指定でき、外部アプリとの連携やバ…",
-      "lead": "Anthropicは2026年12月14日、iPhone、iPad、Androidのホーム画面に配置できるカスタムウィジェットをClaudeへの指示で作成できる新機能をベータ版として発表しました。自然言語で表示内容やデザインを指定でき、外部アプリとの連携やバックグラウンドでの自動更新にも対応します。Pro、Max、Ultraプランのユーザーが対象で、最新のClaudeアプリへのアップデートにより利用を開始できます。",
-      "headings": [
-        "自然言語による作成と具体的な活用例",
-        "動作の仕組みと技術的な制約",
-        "ユーザーとエコシステムへの影響",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/make-widgets",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/make-widgets"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1582141963984052234.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1582141963984052234",
-      "first_seen": "2026-12-14T21:07:18.990Z",
-      "kind": "feature",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1582141846048604180",
-      "title": "Anthropic、Claude Enterprise向けにモデルルーター「Auto」のベータ版を提供開始",
-      "channel": "anthropic",
-      "category": "Anthropic",
-      "date": "2026-12-14T21:06:50.872Z",
-      "excerpt": "Anthropicは2026年12月14日、チャット機能とCoworkを統合した「統合Claude体験」向けのモデルルーター機能を、Claude Enterpriseのベータ版として提供開始しました。管理者が有効化するとモデル選択の既定値が「Auto」となり…",
-      "lead": "Anthropicは2026年12月14日、チャット機能とCoworkを統合した「統合Claude体験」向けのモデルルーター機能を、Claude Enterpriseのベータ版として提供開始しました。管理者が有効化するとモデル選択の既定値が「Auto」となり、タスクの難易度に応じてClaude Haiku 5.5、Sonnet 5.5、Opus 5.5とエフォートレベルを自動で振り分けます。",
-      "headings": [
-        "タスク別の自動振り分けとキャッシュ維持の仕組み",
-        "導入の背景とコスト管理への影響",
-        "権限設定と現時点の制約事項",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/auto-model-router",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/auto-model-router"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1582141846048604180.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582141846048604180",
-      "first_seen": "2026-12-14T21:06:50.872Z",
-      "kind": "feature",
-      "kind_confidence": 0.98
-    },
-    {
-      "id": "1582141647507169531",
-      "title": "OpenAIが高速画面操作インターフェース「Skydive」を発表",
-      "channel": "open-ai",
-      "category": "Open AI",
-      "date": "2026-12-14T21:06:03.536Z",
-      "excerpt": "OpenAIは2026年12月14日、音声やテキストの指示からMac上のアプリをリアルタイムで操作する新インターフェース「Skydive」を発表しました。従来のコンピュータ利用機能と比べて10倍超の高速化を実現し、画面上のオーバーレイ描画や音声・テキストのシ…",
-      "lead": "OpenAIは2026年12月14日、音声やテキストの指示からMac上のアプリをリアルタイムで操作する新インターフェース「Skydive」を発表しました。従来のコンピュータ利用機能と比べて10倍超の高速化を実現し、画面上のオーバーレイ描画や音声・テキストのシームレスな切り替えにも対応しています。",
-      "headings": [
-        "リアルタイム映像ストリームによる高速化",
-        "GPT-6モデル群とベンチマークでの位置づけ",
-        "安全性設計と利用上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://openai.com/index/meet-skydive/",
-      "source_urls": [
-        "https://openai.com/index/meet-skydive/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1582141647507169531.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1582141647507169531",
-      "first_seen": "2026-12-14T21:06:03.536Z",
-      "kind": "tool",
-      "kind_confidence": 0.85
     }
   ]
 }

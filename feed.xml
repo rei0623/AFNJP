@@ -5,8 +5,56 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:08:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:12:17 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic、科学研究向け「Claude Science」をClaude本体へ統合</title>
+      <link>https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582701899138990100</link>
+      <guid isPermaLink="false">afnjp-1582701899138990100</guid>
+      <pubDate>Wed, 16 Dec 2026 10:12:17 GMT</pubDate>
+      <category>anthropic</category>
+      <description>Anthropicは2026年12月15日、科学研究向けの特化型機能「Claude Science」を従来のスタンドアロンアプリからWeb版およびデスクトップ版のClaude本体へ統合すると発表しました。これにより、研究者は別個のソフトウェアをインストールす…</description>
+    </item>
+    <item>
+      <title>AWS、SageMaker AIで生成AIの本番品質を5分ごとに自動監視・改善する手法を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582701515372630037</link>
+      <guid isPermaLink="false">afnjp-1582701515372630037</guid>
+      <pubDate>Wed, 16 Dec 2026 10:10:46 GMT</pubDate>
+      <category>その他</category>
+      <description>AWSは2026年12月15日、Amazon SageMaker AIの「生成AIオンラインモデルモニタリング」と「Amazon SageMaker AI optimizer」を組み合わせ、本番稼働中の生成AIモデルを継続的に監視・比較・改善する手法を公開し…</description>
+    </item>
+    <item>
+      <title>Google DeepMind、音楽生成AI「Lyria 4」を発表――生成から共同制作へ</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582701420849922089</link>
+      <guid isPermaLink="false">afnjp-1582701420849922089</guid>
+      <pubDate>Wed, 16 Dec 2026 10:10:23 GMT</pubDate>
+      <category>google</category>
+      <description>2026年12月15日、Google DeepMindは最新の音楽生成モデル「Lyria 4」を発表しました。楽曲構成の事前設計や自身の録音素材からのアレンジ、特定区間や楽器単位での精密な編集をモデルネイティブに実現しています。Google Flow Mus…</description>
+    </item>
+    <item>
+      <title>ElevenLabs、新音声生成モデル「Voice Design v4」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1582701183099863081</link>
+      <guid isPermaLink="false">afnjp-1582701183099863081</guid>
+      <pubDate>Wed, 16 Dec 2026 10:09:27 GMT</pubDate>
+      <category>eleven-labs</category>
+      <description>ElevenLabsは2026年12月16日、テキストの記述から独自の音声を生成する新モデル「Voice Design v4」を発表しました。同社の音声モデル「Eleven v4」向けに設計されており、Webプラットフォーム「ElevenCreative」の…</description>
+    </item>
+    <item>
+      <title>Googleが次世代意思決定モデル「Gemini Decision 2」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582701047917584405</link>
+      <guid isPermaLink="false">afnjp-1582701047917584405</guid>
+      <pubDate>Wed, 16 Dec 2026 10:08:54 GMT</pubDate>
+      <category>gemini</category>
+      <description>Google DeepMindは2026年12月15日、最新の意思決定モデル「Gemini Decision 2」をリリースしました。文章を生成せず確率スコアを直接返す専用モデルとして精度と速度を引き上げ、ベンチマーク指標「Artificial Analys…</description>
+    </item>
+    <item>
+      <title>Google Labs、最大60秒のマルチショット動画をチャット完結で制作できる新「Google Flow」エージェントを発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1582700758841819186</link>
+      <guid isPermaLink="false">afnjp-1582700758841819186</guid>
+      <pubDate>Wed, 16 Dec 2026 10:07:46 GMT</pubDate>
+      <category>google-labs</category>
+      <description>Google Labsは2026年12月15日、AI映像制作ツール「Google Flow」のクリエイティブエージェントを刷新し、早期アクセスとして提供を開始したと発表しました。単一のチャットスレッド上で、最大60秒におよぶマルチショット動画の企画から映像生…</description>
+    </item>
     <item>
       <title>NVIDIA、AIエージェント向け意思決定モデル「Nemotron 3.5 Decision」を公開</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582429200760185084</link>
@@ -54,54 +102,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:50 GMT</pubDate>
       <category>その他</category>
       <description>音楽生成AIプラットフォームを展開するSunoは2026年12月14日、最新モデル「v6.1」および「v6.1-wild」をサブスクライバー向けに順次提供開始すると発表しました。業界パートナーであるWMG、BMG、Believeと共同開発を進めるv6世代の基…</description>
-    </item>
-    <item>
-      <title>DeepSeek、新モデル「DeepSeek-V4.1-Flash-1214」をMITライセンスで公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1419690651490193470/threads/1582185518765187133</link>
-      <guid isPermaLink="false">afnjp-1582185518765187133</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:23 GMT</pubDate>
-      <category>deep-seek</category>
-      <description>DeepSeekは、画像とテキストの入力に対応する大規模モデル「DeepSeek-V4.1-Flash-1214」をHugging Face上で公開しました。従来の「DeepSeek-V4.1-Flash」および「DeepSeek-V4.1-Flash-10…</description>
-    </item>
-    <item>
-      <title>Google、単一会話でタスクを自律実行する「新Geminiエージェント」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582142343841189999</link>
-      <guid isPermaLink="false">afnjp-1582142343841189999</guid>
-      <pubDate>Mon, 14 Dec 2026 21:08:49 GMT</pubDate>
-      <category>gemini</category>
-      <description>Googleは、1つの継続的な会話スレッド上で日常の用事を先回りして処理する「新しいGeminiエージェント」を発表しました。同時に、新モデル「Gemini 4 Live」を搭載し、音声やカメラ映像からバックグラウンドでタスクを実行できる強化版「Gemini…</description>
-    </item>
-    <item>
-      <title>Microsoft、Windows 11向け超軽量リアルタイム超解像モデル群を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1582142151469564105</link>
-      <guid isPermaLink="false">afnjp-1582142151469564105</guid>
-      <pubDate>Mon, 14 Dec 2026 21:08:03 GMT</pubDate>
-      <category>microsoft</category>
-      <description>2026年12月14日、MicrosoftはWindows 11 PC上でライブ映像やゲームをリアルタイムに高画質化する小型の超解像モデル群を発表しました。ネットワーク回線やコーデック、クラウド環境に依存せず、デバイス上でミリ秒単位のフレーム予算内に推論を完…</description>
-    </item>
-    <item>
-      <title>Anthropic、Claudeでスマホ用カスタムウィジェットを作成できる新機能をベータ提供</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1582141963984052234</link>
-      <guid isPermaLink="false">afnjp-1582141963984052234</guid>
-      <pubDate>Mon, 14 Dec 2026 21:07:18 GMT</pubDate>
-      <category>claude</category>
-      <description>Anthropicは2026年12月14日、iPhone、iPad、Androidのホーム画面に配置できるカスタムウィジェットをClaudeへの指示で作成できる新機能をベータ版として発表しました。自然言語で表示内容やデザインを指定でき、外部アプリとの連携やバ…</description>
-    </item>
-    <item>
-      <title>Anthropic、Claude Enterprise向けにモデルルーター「Auto」のベータ版を提供開始</title>
-      <link>https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582141846048604180</link>
-      <guid isPermaLink="false">afnjp-1582141846048604180</guid>
-      <pubDate>Mon, 14 Dec 2026 21:06:50 GMT</pubDate>
-      <category>anthropic</category>
-      <description>Anthropicは2026年12月14日、チャット機能とCoworkを統合した「統合Claude体験」向けのモデルルーター機能を、Claude Enterpriseのベータ版として提供開始しました。管理者が有効化するとモデル選択の既定値が「Auto」となり…</description>
-    </item>
-    <item>
-      <title>OpenAIが高速画面操作インターフェース「Skydive」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1582141647507169531</link>
-      <guid isPermaLink="false">afnjp-1582141647507169531</guid>
-      <pubDate>Mon, 14 Dec 2026 21:06:03 GMT</pubDate>
-      <category>open-ai</category>
-      <description>OpenAIは2026年12月14日、音声やテキストの指示からMac上のアプリをリアルタイムで操作する新インターフェース「Skydive」を発表しました。従来のコンピュータ利用機能と比べて10倍超の高速化を実現し、画面上のオーバーレイ描画や音声・テキストのシ…</description>
     </item>
   </channel>
 </rss>
