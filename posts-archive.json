@@ -1,9 +1,183 @@
 {
-  "generated_at": "2026-12-16T21:17:52.937Z",
+  "generated_at": "2026-12-16T22:17:33.551Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 701,
+  "count": 708,
   "posts": [
+    {
+      "id": "1582878067356082288",
+      "title": "Google Vids、AI動画の無料生成枠を期間限定で最大25本へ拡大",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-16T21:52:19.710Z",
+      "excerpt": "Googleは2026年12月16日、AI動画作成アプリ「Google Vids」において、無料で生成できるAI動画の上限を期間限定で大幅に引き上げると発表しました。2027年1月31日までの期間中、個人のGoogleアカウントまたはGoogle Works…",
+      "lead": "Googleは2026年12月16日、AI動画作成アプリ「Google Vids」において、無料で生成できるAI動画の上限を期間限定で大幅に引き上げると発表しました。2027年1月31日までの期間中、個人のGoogleアカウントまたはGoogle Workspaceアカウントを持つすべてのユーザーは、従来の月4本から6倍以上となる最大25本のAI動画を無料で生成できます。",
+      "headings": [
+        "生成枠拡大の概要と技術的な基盤",
+        "想定される活用シーンと利用方法",
+        "ユーザーや業務への影響と注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "source_urls": [
+        "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582878067356082288.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582878067356082288",
+      "first_seen": "2026-12-16T21:52:19.710Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582877934710956172",
+      "title": "Google、学校と保護者向けにAI非表示の検索環境と制御機能を提供へ",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-16T21:51:48.085Z",
+      "excerpt": "Googleは2026年12月16日、教育者、保護者、政策立案者からのフィードバックおよび米連邦取引委員会（FTC）との合意に基づき、児童・生徒向けのAI製品に対する管理・制御機能を拡充すると発表しました。数カ月以内に、世界中の初等・中等教育（K-12）機関…",
+      "lead": "Googleは2026年12月16日、教育者、保護者、政策立案者からのフィードバックおよび米連邦取引委員会（FTC）との合意に基づき、児童・生徒向けのAI製品に対する管理・制御機能を拡充すると発表しました。数カ月以内に、世界中の初等・中等教育（K-12）機関の管理者および保護者が、AI機能を除外したGoogle検索を選択できるようになります。",
+      "headings": [
+        "AI機能を除外した検索環境とグループ別管理",
+        "批判的思考を促す「Guided Learning in Search」の試験導入",
+        "FTCとの合意を背景とした教育現場への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "source_urls": [
+        "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582877934710956172.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582877934710956172",
+      "first_seen": "2026-12-16T21:51:48.085Z",
+      "kind": "feature",
+      "kind_confidence": 0.93
+    },
+    {
+      "id": "1582877748253163661",
+      "title": "Google、12月版「Google Marketing Platform Drop」を公開。Geminiと縦型動画統合で2027年のROI最大化へ",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-16T21:51:03.630Z",
+      "excerpt": "Googleは2026年12月16日、エンタープライズ向け広告・分析基盤の最新アップデートをまとめた「Google Marketing Platform Drop」の12月版を公開しました。本発表では、2026年を通じて展開された機能群のうち、2027年のマ…",
+      "lead": "Googleは2026年12月16日、エンタープライズ向け広告・分析基盤の最新アップデートをまとめた「Google Marketing Platform Drop」の12月版を公開しました。本発表では、2026年を通じて展開された機能群のうち、2027年のマーケティング施策で投資対効果（ROI）を最大化するために中核となる4つの領域を整理しています。Geminiによる自律型の運用支援から、リテールメディア連携、縦型動画の統合買付まで、Display & Video 360（DV360）を軸とした広告運用の高度化が打ち出されました。",
+      "headings": [
+        "Gemini統合とエージェンティックワークフローの実装",
+        "リテールデータ連携と縦型動画の統合買付",
+        "外部プラットフォーム連携の拡大と導入上の視点",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "source_urls": [
+        "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582877748253163661.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582877748253163661",
+      "first_seen": "2026-12-16T21:51:03.630Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1582877586483056682",
+      "title": "Google、全二重対話モデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-16T21:50:25.061Z",
+      "excerpt": "Googleは2026年12月16日、リアルタイムの音声・映像対話を担う最新AIモデル「Gemini Live 1」および「Gemini Live Duplex 1」を発表しました。Gemini 4 Liveの基盤を強化し、Gemini Transcribe…",
+      "lead": "Googleは2026年12月16日、リアルタイムの音声・映像対話を担う最新AIモデル「Gemini Live 1」および「Gemini Live Duplex 1」を発表しました。Gemini 4 Liveの基盤を強化し、Gemini Transcribe 1で導入された新命名体系を採用した2モデルにより、人間同士に近い同時双方向対話と、グローバル規模の音声エージェント運用をそれぞれ推進します。",
+      "headings": [
+        "見る・聞く・話すを同時にこなす全二重アーキテクチャ",
+        "グローバル運用向けのGemini Live 1と評価結果",
+        "開発者・ユーザーへの影響と安全性への配慮",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582877586483056682.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582877586483056682",
+      "first_seen": "2026-12-16T21:50:25.061Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582877448490717316",
+      "title": "Anthropic、Claude for Microsoft 365を大幅強化――Outlook一般提供とエンタープライズ統制を追加",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-16T21:49:52.161Z",
+      "excerpt": "Anthropicは2026年12月16日、Microsoft 365向けアドイン群「Claude for Microsoft 365」のアップデートを発表しました。「Claude for Outlook」がすべての有料プランで一般提供されたほか、Wordの…",
+      "lead": "Anthropicは2026年12月16日、Microsoft 365向けアドイン群「Claude for Microsoft 365」のアップデートを発表しました。「Claude for Outlook」がすべての有料プランで一般提供されたほか、Wordの変更履歴機能やPowerPointのスライド生成機能が刷新され、エンタープライズ向けのセキュリティ統制も強化されています。",
+      "headings": [
+        "Outlookの一般提供とWord・PowerPointの機能刷新",
+        "エンタープライズ向けのセキュリティ統制とマルチクラウド管理",
+        "実務への影響と導入企業の評価",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-for-microsoft-365-enterprise",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-for-microsoft-365-enterprise"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1582877448490717316.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582877448490717316",
+      "first_seen": "2026-12-16T21:49:52.161Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582877343314354268",
+      "title": "Google、Gemini Notebookに「Immersive Audio Overviews」をベータ導入",
+      "channel": "gemini-notebook",
+      "category": "Google",
+      "date": "2026-12-16T21:49:27.085Z",
+      "excerpt": "Googleは2026年12月16日、Gemini Notebookの人気機能である「Audio Overviews」に、新フォーマット「Immersive Audio Overviews」をベータ版として導入すると発表しました。音楽や効果音、複数の話者、言…",
+      "lead": "Googleは2026年12月16日、Gemini Notebookの人気機能である「Audio Overviews」に、新フォーマット「Immersive Audio Overviews」をベータ版として導入すると発表しました。音楽や効果音、複数の話者、言語、アクセントを組み合わせて音声体験をカスタマイズできる点が特徴で、従来の「Deep Dive」および「Brief」フォーマットも引き続き提供されます。今後数週間かけて、条件を満たすWebおよびモバイルユーザー向けに順次展開される予定です。",
+      "headings": [
+        "新機能「Immersive Audio Overviews」の特徴と仕組み",
+        "2億5000万件超の利用実績が示す背景",
+        "ユーザーや教育・企業現場への影響と制約"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1582877343314354268.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1418011435287707648/threads/1582877343314354268",
+      "first_seen": "2026-12-16T21:49:27.085Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1582877026170314933",
+      "title": "Anthropic、Claudeアカウントでプラグインにサインインできる機能をベータ提供開始",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-16T21:48:11.472Z",
+      "excerpt": "Anthropicは2026年12月16日、Claudeアカウントを用いて対応プラグインへの新規登録やサインインを行える新機能（ベータ版）を発表しました。チャット内で提案された外部ツールやアプリをシームレスに導入できるようになり、ユーザーのログイン管理負荷を…",
+      "lead": "Anthropicは2026年12月16日、Claudeアカウントを用いて対応プラグインへの新規登録やサインインを行える新機能（ベータ版）を発表しました。チャット内で提案された外部ツールやアプリをシームレスに導入できるようになり、ユーザーのログイン管理負荷を軽減するとともに、開発者側の新規ユーザー獲得における離脱率改善が期待されます。",
+      "headings": [
+        "技術的詳細と開発者向けの実装ポイント",
+        "背景と導入の狙い",
+        "対応サービスと利用上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/connect-plugins-with-claude-account",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/connect-plugins-with-claude-account"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1582877026170314933.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582877026170314933",
+      "first_seen": "2026-12-16T21:48:11.472Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1582791059149426709",
       "title": "Google、サイバー防御特化モデル「Gemini Titanium」を発表",

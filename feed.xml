@@ -5,8 +5,64 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:06:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:52:19 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Vids、AI動画の無料生成枠を期間限定で最大25本へ拡大</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582878067356082288</link>
+      <guid isPermaLink="false">afnjp-1582878067356082288</guid>
+      <pubDate>Wed, 16 Dec 2026 21:52:19 GMT</pubDate>
+      <category>google</category>
+      <description>Googleは2026年12月16日、AI動画作成アプリ「Google Vids」において、無料で生成できるAI動画の上限を期間限定で大幅に引き上げると発表しました。2027年1月31日までの期間中、個人のGoogleアカウントまたはGoogle Works…</description>
+    </item>
+    <item>
+      <title>Google、学校と保護者向けにAI非表示の検索環境と制御機能を提供へ</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582877934710956172</link>
+      <guid isPermaLink="false">afnjp-1582877934710956172</guid>
+      <pubDate>Wed, 16 Dec 2026 21:51:48 GMT</pubDate>
+      <category>google</category>
+      <description>Googleは2026年12月16日、教育者、保護者、政策立案者からのフィードバックおよび米連邦取引委員会（FTC）との合意に基づき、児童・生徒向けのAI製品に対する管理・制御機能を拡充すると発表しました。数カ月以内に、世界中の初等・中等教育（K-12）機関…</description>
+    </item>
+    <item>
+      <title>Google、12月版「Google Marketing Platform Drop」を公開。Geminiと縦型動画統合で2027年のROI最大化へ</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582877748253163661</link>
+      <guid isPermaLink="false">afnjp-1582877748253163661</guid>
+      <pubDate>Wed, 16 Dec 2026 21:51:03 GMT</pubDate>
+      <category>google</category>
+      <description>Googleは2026年12月16日、エンタープライズ向け広告・分析基盤の最新アップデートをまとめた「Google Marketing Platform Drop」の12月版を公開しました。本発表では、2026年を通じて展開された機能群のうち、2027年のマ…</description>
+    </item>
+    <item>
+      <title>Google、全二重対話モデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582877586483056682</link>
+      <guid isPermaLink="false">afnjp-1582877586483056682</guid>
+      <pubDate>Wed, 16 Dec 2026 21:50:25 GMT</pubDate>
+      <category>gemini</category>
+      <description>Googleは2026年12月16日、リアルタイムの音声・映像対話を担う最新AIモデル「Gemini Live 1」および「Gemini Live Duplex 1」を発表しました。Gemini 4 Liveの基盤を強化し、Gemini Transcribe…</description>
+    </item>
+    <item>
+      <title>Anthropic、Claude for Microsoft 365を大幅強化――Outlook一般提供とエンタープライズ統制を追加</title>
+      <link>https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582877448490717316</link>
+      <guid isPermaLink="false">afnjp-1582877448490717316</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:52 GMT</pubDate>
+      <category>anthropic</category>
+      <description>Anthropicは2026年12月16日、Microsoft 365向けアドイン群「Claude for Microsoft 365」のアップデートを発表しました。「Claude for Outlook」がすべての有料プランで一般提供されたほか、Wordの…</description>
+    </item>
+    <item>
+      <title>Google、Gemini Notebookに「Immersive Audio Overviews」をベータ導入</title>
+      <link>https://discord.com/channels/1415350002255007784/1418011435287707648/threads/1582877343314354268</link>
+      <guid isPermaLink="false">afnjp-1582877343314354268</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:27 GMT</pubDate>
+      <category>gemini-notebook</category>
+      <description>Googleは2026年12月16日、Gemini Notebookの人気機能である「Audio Overviews」に、新フォーマット「Immersive Audio Overviews」をベータ版として導入すると発表しました。音楽や効果音、複数の話者、言…</description>
+    </item>
+    <item>
+      <title>Anthropic、Claudeアカウントでプラグインにサインインできる機能をベータ提供開始</title>
+      <link>https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582877026170314933</link>
+      <guid isPermaLink="false">afnjp-1582877026170314933</guid>
+      <pubDate>Wed, 16 Dec 2026 21:48:11 GMT</pubDate>
+      <category>anthropic</category>
+      <description>Anthropicは2026年12月16日、Claudeアカウントを用いて対応プラグインへの新規登録やサインインを行える新機能（ベータ版）を発表しました。チャット内で提案された外部ツールやアプリをシームレスに導入できるようになり、ユーザーのログイン管理負荷を…</description>
+    </item>
     <item>
       <title>Google、サイバー防御特化モデル「Gemini Titanium」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582791059149426709</link>
@@ -46,62 +102,6 @@
       <pubDate>Wed, 16 Dec 2026 10:09:27 GMT</pubDate>
       <category>eleven-labs</category>
       <description>ElevenLabsは2026年12月16日、テキストの記述から独自の音声を生成する新モデル「Voice Design v4」を発表しました。同社の音声モデル「Eleven v4」向けに設計されており、Webプラットフォーム「ElevenCreative」の…</description>
-    </item>
-    <item>
-      <title>Googleが次世代意思決定モデル「Gemini Decision 2」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582701047917584405</link>
-      <guid isPermaLink="false">afnjp-1582701047917584405</guid>
-      <pubDate>Wed, 16 Dec 2026 10:08:54 GMT</pubDate>
-      <category>gemini</category>
-      <description>Google DeepMindは2026年12月15日、最新の意思決定モデル「Gemini Decision 2」をリリースしました。文章を生成せず確率スコアを直接返す専用モデルとして精度と速度を引き上げ、ベンチマーク指標「Artificial Analys…</description>
-    </item>
-    <item>
-      <title>Google Labs、最大60秒のマルチショット動画をチャット完結で制作できる新「Google Flow」エージェントを発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1420666565506105375/threads/1582700758841819186</link>
-      <guid isPermaLink="false">afnjp-1582700758841819186</guid>
-      <pubDate>Wed, 16 Dec 2026 10:07:46 GMT</pubDate>
-      <category>google-labs</category>
-      <description>Google Labsは2026年12月15日、AI映像制作ツール「Google Flow」のクリエイティブエージェントを刷新し、早期アクセスとして提供を開始したと発表しました。単一のチャットスレッド上で、最大60秒におよぶマルチショット動画の企画から映像生…</description>
-    </item>
-    <item>
-      <title>NVIDIA、AIエージェント向け意思決定モデル「Nemotron 3.5 Decision」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582429200760185084</link>
-      <guid isPermaLink="false">afnjp-1582429200760185084</guid>
-      <pubDate>Tue, 15 Dec 2026 16:08:41 GMT</pubDate>
-      <category>その他</category>
-      <description>NVIDIAは2026年12月15日、AIエージェントの判断処理に特化した80億パラメーター（8B）のオープンモデル「NVIDIA Nemotron 3.5 Decision」を公開しました。テキストを生成せず選択肢ごとの確率を直接出力することで、エージェン…</description>
-    </item>
-    <item>
-      <title>超軽量TTS「Phonon」小型モデル3種が公開、最小11.5MBでエッジ動作を実現</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582428999668465784</link>
-      <guid isPermaLink="false">afnjp-1582428999668465784</guid>
-      <pubDate>Tue, 15 Dec 2026 16:07:53 GMT</pubDate>
-      <category>その他</category>
-      <description>Gradiumは2026年12月15日、オンデバイス向けの英語テキスト読み上げ（TTS）モデルとして、最小11.5MB（量子化時）まで小型化したオープンウェイトモデル3種を公開しました。2026年10月公開のPhonon 31Mより5倍以上コンパクトになり、…</description>
-    </item>
-    <item>
-      <title>Sakana AI、オープンソースのエージェント「Sakana Code」と「Fugu Max v2」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1582408985754206299</link>
-      <guid isPermaLink="false">afnjp-1582408985754206299</guid>
-      <pubDate>Tue, 15 Dec 2026 14:48:21 GMT</pubDate>
-      <category>sakana-ai</category>
-      <description>Sakana AIは2026年12月15日、高い拡張性を備えたオープンソースのコーディングエージェント「Sakana Code」と、次世代オーケストレーションモデル「Fugu Max v2」を発表しました。モデルと実行基盤を一体で最適化することで、性能とコス…</description>
-    </item>
-    <item>
-      <title>ElevenLabs、歌唱にも対応する多言語吹き替えモデル「Eleven Dubbing v2.5」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1582364985189994632</link>
-      <guid isPermaLink="false">afnjp-1582364985189994632</guid>
-      <pubDate>Tue, 15 Dec 2026 11:53:31 GMT</pubDate>
-      <category>eleven-labs</category>
-      <description>音声AIを手掛けるElevenLabsは2026年12月15日、元の話者の感情や演技を保ったまま90以上の言語へ吹き替えを行える最新モデル「Eleven Dubbing v2.5」を発表しました。同社によれば、確認されている範囲で歌唱の吹き替えにも対応した世…</description>
-    </item>
-    <item>
-      <title>マルチエージェントとLark連携を備えた法人向けAI「Dola for Business」が登場</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582185897267564665</link>
-      <guid isPermaLink="false">afnjp-1582185897267564665</guid>
-      <pubDate>Tue, 15 Dec 2026 00:01:53 GMT</pubDate>
-      <category>その他</category>
-      <description>SPRING (SG) PTE. LTD.が提供するAIプラットフォーム「Dola」の法人向けサービス「Dola for Business」が公開されました。チームのナレッジや業務ツールを横断し、複数のAIエージェント連携、ブラウザやアプリの操作、主要モデル…</description>
     </item>
   </channel>
 </rss>
