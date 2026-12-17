@@ -1,9 +1,32 @@
 {
-  "generated_at": "2026-12-17T10:17:34.240Z",
+  "generated_at": "2026-12-17T11:17:33.152Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 708,
+  "count": 709,
   "posts": [
+    {
+      "id": "1583070233692733530",
+      "title": "Meta、音声同期・最長30秒対応の「Muse Video 2」と「Muse Image 2」を発表",
+      "channel": "meta",
+      "category": "Meta",
+      "date": "2026-12-17T10:35:55.735Z",
+      "excerpt": "Metaは2026年12月16日、新たな動画生成・編集モデル「Muse Video 2」および画像生成・編集モデル「Muse Image 2」を発表しました。両モデルはAIエージェント「Muse」のクリエイティブ機能の中核を担うほか、Meta AIやInst…",
+      "lead": "Metaは2026年12月16日、新たな動画生成・編集モデル「Muse Video 2」および画像生成・編集モデル「Muse Image 2」を発表しました。両モデルはAIエージェント「Muse」のクリエイティブ機能の中核を担うほか、Meta AIやInstagram、WhatsAppなどの自社アプリ群、広告制作ツール、さらには開発者向けAPIまで幅広く展開されます。",
+      "headings": [
+        "次世代モデルの技術的詳細と編集ワークフロー",
+        "既存アプリ・広告ツール・開発者APIへの全面展開",
+        "クリエイターと企業への影響および安全性対策"
+      ],
+      "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+      ],
+      "source_label": "about.fb.com",
+      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1583070233692733530",
+      "first_seen": "2026-12-17T10:35:55.735Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1582878067356082288",
       "title": "Google Vids、AI動画の無料生成枠を期間限定で最大25本へ拡大",
