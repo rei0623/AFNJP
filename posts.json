@@ -1,302 +1,303 @@
 {
-  "generated_at": "2026-12-17T20:17:37.013Z",
+  "generated_at": "2026-12-17T21:17:37.977Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
     {
-      "id": "1583070233692733530",
-      "title": "Meta、音声同期・最長30秒対応の「Muse Video 2」と「Muse Image 2」を発表",
-      "channel": "meta",
-      "category": "Meta",
-      "date": "2026-12-17T10:35:55.735Z",
-      "excerpt": "Metaは2026年12月16日、新たな動画生成・編集モデル「Muse Video 2」および画像生成・編集モデル「Muse Image 2」を発表しました。両モデルはAIエージェント「Muse」のクリエイティブ機能の中核を担うほか、Meta AIやInst…",
-      "lead": "Metaは2026年12月16日、新たな動画生成・編集モデル「Muse Video 2」および画像生成・編集モデル「Muse Image 2」を発表しました。両モデルはAIエージェント「Muse」のクリエイティブ機能の中核を担うほか、Meta AIやInstagram、WhatsAppなどの自社アプリ群、広告制作ツール、さらには開発者向けAPIまで幅広く展開されます。",
+      "id": "1583220743083135028",
+      "title": "デジタル庁、「AI駆動開発実践ガイドブック（DS-930）」を公表",
+      "channel": "日本国内",
+      "category": "日本国内",
+      "date": "2026-12-17T20:33:59.970Z",
+      "excerpt": "デジタル庁は2026年12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック（DS-930）」を、デジタル社会推進標準ガイドライン群の一つとして公表しました。開発作業の多くをAIに担わせつつ、判断と責任は人間が負う原則…",
+      "lead": "デジタル庁は2026年12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック（DS-930）」を、デジタル社会推進標準ガイドライン群の一つとして公表しました。開発作業の多くをAIに担わせつつ、判断と責任は人間が負う原則のもと、行政機関と受託事業者がAIを安全かつ効果的に活用するためのルールと実践例をまとめています。",
       "headings": [
-        "次世代モデルの技術的詳細と編集ワークフロー",
-        "既存アプリ・広告ツール・開発者APIへの全面展開",
-        "クリエイターと企業への影響および安全性対策"
-      ],
-      "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-      "source_urls": [
-        "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
-      ],
-      "source_label": "about.fb.com",
-      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1583070233692733530",
-      "first_seen": "2026-12-17T10:35:55.735Z",
-      "kind": "model",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1582878067356082288",
-      "title": "Google Vids、AI動画の無料生成枠を期間限定で最大25本へ拡大",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-12-16T21:52:19.710Z",
-      "excerpt": "Googleは2026年12月16日、AI動画作成アプリ「Google Vids」において、無料で生成できるAI動画の上限を期間限定で大幅に引き上げると発表しました。2027年1月31日までの期間中、個人のGoogleアカウントまたはGoogle Works…",
-      "lead": "Googleは2026年12月16日、AI動画作成アプリ「Google Vids」において、無料で生成できるAI動画の上限を期間限定で大幅に引き上げると発表しました。2027年1月31日までの期間中、個人のGoogleアカウントまたはGoogle Workspaceアカウントを持つすべてのユーザーは、従来の月4本から6倍以上となる最大25本のAI動画を無料で生成できます。",
-      "headings": [
-        "生成枠拡大の概要と技術的な基盤",
-        "想定される活用シーンと利用方法",
-        "ユーザーや業務への影響と注意点",
+        "公表の背景とガイドブックの構成",
+        "品質・セキュリティを高める実践手法",
+        "現場や民間エンジニアへの影響と留意点",
         "今後の展望"
       ],
-      "source_url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "source_url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
       "source_urls": [
-        "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+        "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79"
       ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1582878067356082288.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582878067356082288",
-      "first_seen": "2026-12-16T21:52:19.710Z",
-      "kind": "feature",
-      "kind_confidence": 1
+      "source_label": "digital.go.jp",
+      "cover": "assets/posts/1583220743083135028.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1583220743083135028",
+      "first_seen": "2026-12-17T20:33:59.970Z",
+      "kind": "policy",
+      "kind_confidence": 0.91
     },
     {
-      "id": "1582877934710956172",
-      "title": "Google、学校と保護者向けにAI非表示の検索環境と制御機能を提供へ",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-12-16T21:51:48.085Z",
-      "excerpt": "Googleは2026年12月16日、教育者、保護者、政策立案者からのフィードバックおよび米連邦取引委員会（FTC）との合意に基づき、児童・生徒向けのAI製品に対する管理・制御機能を拡充すると発表しました。数カ月以内に、世界中の初等・中等教育（K-12）機関…",
-      "lead": "Googleは2026年12月16日、教育者、保護者、政策立案者からのフィードバックおよび米連邦取引委員会（FTC）との合意に基づき、児童・生徒向けのAI製品に対する管理・制御機能を拡充すると発表しました。数カ月以内に、世界中の初等・中等教育（K-12）機関の管理者および保護者が、AI機能を除外したGoogle検索を選択できるようになります。",
-      "headings": [
-        "AI機能を除外した検索環境とグループ別管理",
-        "批判的思考を促す「Guided Learning in Search」の試験導入",
-        "FTCとの合意を背景とした教育現場への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
-      "source_urls": [
-        "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1582877934710956172.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582877934710956172",
-      "first_seen": "2026-12-16T21:51:48.085Z",
-      "kind": "feature",
-      "kind_confidence": 0.93
-    },
-    {
-      "id": "1582877748253163661",
-      "title": "Google、12月版「Google Marketing Platform Drop」を公開。Geminiと縦型動画統合で2027年のROI最大化へ",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-12-16T21:51:03.630Z",
-      "excerpt": "Googleは2026年12月16日、エンタープライズ向け広告・分析基盤の最新アップデートをまとめた「Google Marketing Platform Drop」の12月版を公開しました。本発表では、2026年を通じて展開された機能群のうち、2027年のマ…",
-      "lead": "Googleは2026年12月16日、エンタープライズ向け広告・分析基盤の最新アップデートをまとめた「Google Marketing Platform Drop」の12月版を公開しました。本発表では、2026年を通じて展開された機能群のうち、2027年のマーケティング施策で投資対効果（ROI）を最大化するために中核となる4つの領域を整理しています。Geminiによる自律型の運用支援から、リテールメディア連携、縦型動画の統合買付まで、Display & Video 360（DV360）を軸とした広告運用の高度化が打ち出されました。",
-      "headings": [
-        "Gemini統合とエージェンティックワークフローの実装",
-        "リテールデータ連携と縦型動画の統合買付",
-        "外部プラットフォーム連携の拡大と導入上の視点",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
-      "source_urls": [
-        "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1582877748253163661.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582877748253163661",
-      "first_seen": "2026-12-16T21:51:03.630Z",
-      "kind": "feature",
-      "kind_confidence": 0.99
-    },
-    {
-      "id": "1582877586483056682",
-      "title": "Google、全二重対話モデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表",
-      "channel": "gemini",
-      "category": "Google",
-      "date": "2026-12-16T21:50:25.061Z",
-      "excerpt": "Googleは2026年12月16日、リアルタイムの音声・映像対話を担う最新AIモデル「Gemini Live 1」および「Gemini Live Duplex 1」を発表しました。Gemini 4 Liveの基盤を強化し、Gemini Transcribe…",
-      "lead": "Googleは2026年12月16日、リアルタイムの音声・映像対話を担う最新AIモデル「Gemini Live 1」および「Gemini Live Duplex 1」を発表しました。Gemini 4 Liveの基盤を強化し、Gemini Transcribe 1で導入された新命名体系を採用した2モデルにより、人間同士に近い同時双方向対話と、グローバル規模の音声エージェント運用をそれぞれ推進します。",
-      "headings": [
-        "見る・聞く・話すを同時にこなす全二重アーキテクチャ",
-        "グローバル運用向けのGemini Live 1と評価結果",
-        "開発者・ユーザーへの影響と安全性への配慮",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1582877586483056682.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582877586483056682",
-      "first_seen": "2026-12-16T21:50:25.061Z",
-      "kind": "model",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1582877448490717316",
-      "title": "Anthropic、Claude for Microsoft 365を大幅強化――Outlook一般提供とエンタープライズ統制を追加",
-      "channel": "anthropic",
-      "category": "Anthropic",
-      "date": "2026-12-16T21:49:52.161Z",
-      "excerpt": "Anthropicは2026年12月16日、Microsoft 365向けアドイン群「Claude for Microsoft 365」のアップデートを発表しました。「Claude for Outlook」がすべての有料プランで一般提供されたほか、Wordの…",
-      "lead": "Anthropicは2026年12月16日、Microsoft 365向けアドイン群「Claude for Microsoft 365」のアップデートを発表しました。「Claude for Outlook」がすべての有料プランで一般提供されたほか、Wordの変更履歴機能やPowerPointのスライド生成機能が刷新され、エンタープライズ向けのセキュリティ統制も強化されています。",
-      "headings": [
-        "Outlookの一般提供とWord・PowerPointの機能刷新",
-        "エンタープライズ向けのセキュリティ統制とマルチクラウド管理",
-        "実務への影響と導入企業の評価",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/claude-for-microsoft-365-enterprise",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/claude-for-microsoft-365-enterprise"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1582877448490717316.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582877448490717316",
-      "first_seen": "2026-12-16T21:49:52.161Z",
-      "kind": "feature",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1582877343314354268",
-      "title": "Google、Gemini Notebookに「Immersive Audio Overviews」をベータ導入",
-      "channel": "gemini-notebook",
-      "category": "Google",
-      "date": "2026-12-16T21:49:27.085Z",
-      "excerpt": "Googleは2026年12月16日、Gemini Notebookの人気機能である「Audio Overviews」に、新フォーマット「Immersive Audio Overviews」をベータ版として導入すると発表しました。音楽や効果音、複数の話者、言…",
-      "lead": "Googleは2026年12月16日、Gemini Notebookの人気機能である「Audio Overviews」に、新フォーマット「Immersive Audio Overviews」をベータ版として導入すると発表しました。音楽や効果音、複数の話者、言語、アクセントを組み合わせて音声体験をカスタマイズできる点が特徴で、従来の「Deep Dive」および「Brief」フォーマットも引き続き提供されます。今後数週間かけて、条件を満たすWebおよびモバイルユーザー向けに順次展開される予定です。",
-      "headings": [
-        "新機能「Immersive Audio Overviews」の特徴と仕組み",
-        "2億5000万件超の利用実績が示す背景",
-        "ユーザーや教育・企業現場への影響と制約"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1582877343314354268.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1418011435287707648/threads/1582877343314354268",
-      "first_seen": "2026-12-16T21:49:27.085Z",
-      "kind": "feature",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1582877026170314933",
-      "title": "Anthropic、Claudeアカウントでプラグインにサインインできる機能をベータ提供開始",
-      "channel": "anthropic",
-      "category": "Anthropic",
-      "date": "2026-12-16T21:48:11.472Z",
-      "excerpt": "Anthropicは2026年12月16日、Claudeアカウントを用いて対応プラグインへの新規登録やサインインを行える新機能（ベータ版）を発表しました。チャット内で提案された外部ツールやアプリをシームレスに導入できるようになり、ユーザーのログイン管理負荷を…",
-      "lead": "Anthropicは2026年12月16日、Claudeアカウントを用いて対応プラグインへの新規登録やサインインを行える新機能（ベータ版）を発表しました。チャット内で提案された外部ツールやアプリをシームレスに導入できるようになり、ユーザーのログイン管理負荷を軽減するとともに、開発者側の新規ユーザー獲得における離脱率改善が期待されます。",
-      "headings": [
-        "技術的詳細と開発者向けの実装ポイント",
-        "背景と導入の狙い",
-        "対応サービスと利用上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/connect-plugins-with-claude-account",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/connect-plugins-with-claude-account"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1582877026170314933.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582877026170314933",
-      "first_seen": "2026-12-16T21:48:11.472Z",
-      "kind": "feature",
-      "kind_confidence": 0.99
-    },
-    {
-      "id": "1582791059149426709",
-      "title": "Google、サイバー防御特化モデル「Gemini Titanium」を発表",
-      "channel": "gemini",
-      "category": "Google",
-      "date": "2026-12-16T16:06:35.337Z",
-      "excerpt": "Googleは2026年12月16日、サイバー防御に特化したフロンティアAIモデル「Gemini Titanium」を発表しました。AIを活用したサイバー攻撃の急増に対抗するため、汎用モデルでは安全に提供できない高度なセキュリティ検証能力を備えています。先行…",
-      "lead": "Googleは2026年12月16日、サイバー防御に特化したフロンティアAIモデル「Gemini Titanium」を発表しました。AIを活用したサイバー攻撃の急増に対抗するため、汎用モデルでは安全に提供できない高度なセキュリティ検証能力を備えています。先行テストでは、5組のセキュリティ研究者がわずか48時間でインターネット上の重要システムから100件以上のゼロデイ脆弱性（修正プログラムが未公開の未知の欠陥）を発見するなど、実用面で高い成果が報告されています。",
-      "headings": [
-        "技術的詳細と実証テストの成果",
-        "背景と新ティア「Fairwind Beacon」による厳格な管理",
-        "業界への影響と運用上の留意点",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1582791059149426709.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1582791059149426709",
-      "first_seen": "2026-12-16T16:06:35.337Z",
-      "kind": "model",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1582701899138990100",
-      "title": "Anthropic、科学研究向け「Claude Science」をClaude本体へ統合",
-      "channel": "anthropic",
-      "category": "Anthropic",
-      "date": "2026-12-16T10:12:17.934Z",
-      "excerpt": "Anthropicは2026年12月15日、科学研究向けの特化型機能「Claude Science」を従来のスタンドアロンアプリからWeb版およびデスクトップ版のClaude本体へ統合すると発表しました。これにより、研究者は別個のソフトウェアをインストールす…",
-      "lead": "Anthropicは2026年12月15日、科学研究向けの特化型機能「Claude Science」を従来のスタンドアロンアプリからWeb版およびデスクトップ版のClaude本体へ統合すると発表しました。これにより、研究者は別個のソフトウェアをインストールすることなく、日常的なプロジェクトやツールと同じ環境で高度な科学解析やチーム共有を行えるようになります。",
-      "headings": [
-        "統合による機能強化と技術的特徴",
-        "実研究での検証事例",
-        "提供対象と移行時の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/claude-science-easier-to-use-and-share",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/claude-science-easier-to-use-and-share"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1582701899138990100.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1582701899138990100",
-      "first_seen": "2026-12-16T10:12:17.934Z",
-      "kind": "feature",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1582701515372630037",
-      "title": "AWS、SageMaker AIで生成AIの本番品質を5分ごとに自動監視・改善する手法を公開",
+      "id": "1583220649617260705",
+      "title": "MOA Interfaces、ポストiPhone時代の新たな入力インターフェース開発へ50万ドルを調達",
       "channel": "その他",
       "category": "その他",
-      "date": "2026-12-16T10:10:46.437Z",
-      "excerpt": "AWSは2026年12月15日、Amazon SageMaker AIの「生成AIオンラインモデルモニタリング」と「Amazon SageMaker AI optimizer」を組み合わせ、本番稼働中の生成AIモデルを継続的に監視・比較・改善する手法を公開し…",
-      "lead": "AWSは2026年12月15日、Amazon SageMaker AIの「生成AIオンラインモデルモニタリング」と「Amazon SageMaker AI optimizer」を組み合わせ、本番稼働中の生成AIモデルを継続的に監視・比較・改善する手法を公開しました。外形監視では捉えにくい回答品質の劣化を最短5分間隔で検知し、低コストな小型モデルへの安全な移行を支援します。",
+      "date": "2026-12-17T20:33:37.686Z",
+      "excerpt": "米国サンフランシスコを拠点とするスタートアップのMOA Interfacesは、「iPhoneの次に来るデバイス」の実現に向けて50万ドルの資金を調達し、ステルスモードで開発を進めていることを公式サイト上で明らかにしました。音声入力の利便性とタイピングの秘匿…",
+      "lead": "米国サンフランシスコを拠点とするスタートアップのMOA Interfacesは、「iPhoneの次に来るデバイス」の実現に向けて50万ドルの資金を調達し、ステルスモードで開発を進めていることを公式サイト上で明らかにしました。音声入力の利便性とタイピングの秘匿性という既存のトレードオフを解消する次世代のヒューマン・マシン・インターフェース（HMI）の構築を目指しており、現在はウェイトリストの登録とエンジニアの採用を受け付けています。",
       "headings": [
-        "オンラインモデルモニタリングの仕組み",
-        "小型モデル移行に向けた実証結果",
-        "導入時の注意点",
+        "音声入力とタイピングのジレンマを突く問題提起",
+        "公開情報から読み解く技術的アプローチと開発体制",
+        "業界への影響と実用化に向けた課題",
         "今後の展望"
       ],
-      "source_url": "https://aws.amazon.com/jp/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "source_url": "https://moainterfaces.com/",
       "source_urls": [
-        "https://aws.amazon.com/jp/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
+        "https://moainterfaces.com/"
       ],
-      "source_label": "aws.amazon.com",
-      "cover": "assets/posts/1582701515372630037.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1582701515372630037",
-      "first_seen": "2026-12-16T10:10:46.437Z",
-      "kind": "research",
-      "kind_confidence": 0.49
+      "source_label": "moainterfaces.com",
+      "cover": "assets/posts/1583220649617260705.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583220649617260705",
+      "first_seen": "2026-12-17T20:33:37.686Z",
+      "kind": "business",
+      "kind_confidence": 1
     },
     {
-      "id": "1582701420849922089",
-      "title": "Google DeepMind、音楽生成AI「Lyria 4」を発表――生成から共同制作へ",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-12-16T10:10:23.901Z",
-      "excerpt": "2026年12月15日、Google DeepMindは最新の音楽生成モデル「Lyria 4」を発表しました。楽曲構成の事前設計や自身の録音素材からのアレンジ、特定区間や楽器単位での精密な編集をモデルネイティブに実現しています。Google Flow Mus…",
-      "lead": "2026年12月15日、Google DeepMindは最新の音楽生成モデル「Lyria 4」を発表しました。楽曲構成の事前設計や自身の録音素材からのアレンジ、特定区間や楽器単位での精密な編集をモデルネイティブに実現しています。Google Flow Music、Gemini API、Google AI Studio、Geminiアプリ、YouTubeへ順次展開されます。",
+      "id": "1583218716605157437",
+      "title": "Mistral AI、NVIDIA共同開発の「Mistral 5 Nano／Flash」を発表",
+      "channel": "mistral-ai",
+      "category": "その他",
+      "date": "2026-12-17T20:25:56.820Z",
+      "excerpt": "Mistral AIは2026年12月17日、次世代モデル群「Mistral 5」のプレビュー版として「Mistral 5 Nano」および「Mistral 5 Flash」（通称「NemoChonks」）を公開しました。NVIDIAとの協業で開発されたオー…",
+      "lead": "Mistral AIは2026年12月17日、次世代モデル群「Mistral 5」のプレビュー版として「Mistral 5 Nano」および「Mistral 5 Flash」（通称「NemoChonks」）を公開しました。NVIDIAとの協業で開発されたオープンウェイトモデルであり、小型化と高効率を両立させつつ、汎用知能とサイバー防御で高い性能を発揮します。",
       "headings": [
-        "楽曲構造の理解と精密な編集機能",
-        "従来AIとの違いと提供チャネル",
-        "著作権配慮と現時点の課題",
+        "MoE構成とNVIDIAとの協業",
+        "高い効率性とサイバー防御性能",
+        "価格・ライセンスと導入への影響",
         "今後の展望"
       ],
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "source_url": "https://mistral.ai/news/mistral-5/",
       "source_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+        "https://mistral.ai/news/mistral-5/"
+      ],
+      "source_label": "mistral.ai",
+      "cover": "assets/posts/1583218716605157437.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1460897850354438283/threads/1583218716605157437",
+      "first_seen": "2026-12-17T20:25:56.820Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1583218296256340118",
+      "title": "Ai2、Molmo 3のポインティング・セグメンテーション機能をvLLMへ移植する技術詳細を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-17T20:24:16.601Z",
+      "excerpt": "アレン人工知能研究所（Ai2）は2026年12月17日、同社の視覚言語モデル（VLM）「Molmo 3」が備えるアテンションベースのポインティングおよびセグメンテーション機能を、高速推論フレームワーク「vLLM」へプラグインとして移植した技術解説記事を公開し…",
+      "lead": "アレン人工知能研究所（Ai2）は2026年12月17日、同社の視覚言語モデル（VLM）「Molmo 3」が備えるアテンションベースのポインティングおよびセグメンテーション機能を、高速推論フレームワーク「vLLM」へプラグインとして移植した技術解説記事を公開しました。既存の推論基盤が想定していない独自アーキテクチャを、本体をフォークせずに組み込むための具体的な実装手法と、開発を通じて浮き彫りになった「インフラロックイン」の課題が報告されています。",
+      "headings": [
+        "テキストに頼らないMolmo 3のグラウンディング構造",
+        "vLLM-Omniとサイドチャネルを活用した移植手法",
+        "現時点での制約と開発から見えた課題"
+      ],
+      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source_urls": [
+        "https://huggingface.co/blog/allenai/molmo3-vllm"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1583218296256340118.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583218296256340118",
+      "first_seen": "2026-12-17T20:24:16.601Z",
+      "kind": "research",
+      "kind_confidence": 0.74
+    },
+    {
+      "id": "1583217957998166147",
+      "title": "Google、デスクトップ向けLiteRTに新アクセラレータを追加しGemma 4を高速化",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-17T20:22:55.954Z",
+      "excerpt": "Googleは2026年12月17日、オンデバイス推論ランタイム「LiteRT」のデスクトップ向け拡張を発表しました。NVIDIA、Apple、Intelの専用バックエンドに対応し、コードの書き換えなしでオープンモデル「Gemma 4」を最大1.6倍高速かつ…",
+      "lead": "Googleは2026年12月17日、オンデバイス推論ランタイム「LiteRT」のデスクトップ向け拡張を発表しました。NVIDIA、Apple、Intelの専用バックエンドに対応し、コードの書き換えなしでオープンモデル「Gemma 4」を最大1.6倍高速かつ省電力に実行できます。",
+      "headings": [
+        "3つの新バックエンドとベンチマーク結果",
+        "移植性と長文脈処理を支える技術的仕組み",
+        "開発者への影響と導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "source_urls": [
+        "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+      ],
+      "source_label": "developers.googleblog.com",
+      "cover": "assets/posts/1583217957998166147.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217957998166147",
+      "first_seen": "2026-12-17T20:22:55.954Z",
+      "kind": "tool",
+      "kind_confidence": 0.54
+    },
+    {
+      "id": "1583217754779943114",
+      "title": "IBM、フロンティアモデルを補完する「Granite Switch 4.1.2」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-17T20:22:07.503Z",
+      "excerpt": "IBMのGraniteチームは2026年12月17日、モジュラー型AIモデル群の最新アップデート「Granite Switch 4.1.2」を公開しました。本リリースでは、意思決定を担う「Decisionアダプタ」の性能を大幅に引き上げたほか、クローズドな大…",
+      "lead": "IBMのGraniteチームは2026年12月17日、モジュラー型AIモデル群の最新アップデート「Granite Switch 4.1.2」を公開しました。本リリースでは、意思決定を担う「Decisionアダプタ」の性能を大幅に引き上げたほか、クローズドな大規模モデルから外部ツールとして呼び出せるMCP（Model Context Protocol）サーバー機能を備えています。大規模モデル単体に全処理を委ねるのではなく、小型の特化型モデルと役割分担することで、推論速度と精度の両立を図る設計が特徴です。",
+      "headings": [
+        "Decisionアダプタの刷新とvLLM連携",
+        "社内エージェント「AskIBM」での高速化実証",
+        "MCPサーバー化によるフロンティアモデルとの協調"
+      ],
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source_urls": [
+        "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1583217754779943114.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583217754779943114",
+      "first_seen": "2026-12-17T20:22:07.503Z",
+      "kind": "model",
+      "kind_confidence": 0.94
+    },
+    {
+      "id": "1583217562769170453",
+      "title": "Anthropic、Claude搭載製品向けに「EFS ZDR」をパブリックベータ公開",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-17T20:21:21.724Z",
+      "excerpt": "Anthropicは2026年12月17日、Claude Platform上で製品を構築する企業向けに、ゼロデータ保持（ZDR）と高度な安全性監視を両立する「Enterprise Frontier Safeguards（EFS）」の顧客向け提供をパブリックベ…",
+      "lead": "Anthropicは2026年12月17日、Claude Platform上で製品を構築する企業向けに、ゼロデータ保持（ZDR）と高度な安全性監視を両立する「Enterprise Frontier Safeguards（EFS）」の顧客向け提供をパブリックベータとして開始したと発表しました。これまで企業の社内利用に限定されていたEFS ZDRを、B2B SaaSやエージェント製品を通じてエンドユーザー企業へ展開できるようになります。",
+      "headings": [
+        "従来のZDRの課題とEFSの技術的仕組み",
+        "柔軟な運用アーキテクチャと管理機能",
+        "金融・法務領域への影響と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1583217562769170453.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1583217562769170453",
+      "first_seen": "2026-12-17T20:21:21.724Z",
+      "kind": "feature",
+      "kind_confidence": 0.95
+    },
+    {
+      "id": "1583217458083537026",
+      "title": "Anthropic、アプリ横断の音声入力「Quick Write」とリアルタイム音声翻訳をベータ公開",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-17T20:20:56.765Z",
+      "excerpt": "Anthropicは2026年12月17日、AIアシスタント「Claude」の音声機能を大幅に拡充すると発表しました。デスクトップ上のほぼすべてのアプリで音声入力や文章編集を行える「Quick Write」、スマートフォン1台で対話を訳す「Live Tran…",
+      "lead": "Anthropicは2026年12月17日、AIアシスタント「Claude」の音声機能を大幅に拡充すると発表しました。デスクトップ上のほぼすべてのアプリで音声入力や文章編集を行える「Quick Write」、スマートフォン1台で対話を訳す「Live Translation」、音声モードでの実務タスク実行、さらに大幅な多言語対応が追加されます。",
+      "headings": [
+        "OS横断で入力・編集できる「Quick Write」の仕組み",
+        "対応言語の大幅拡大と「Live Translation」",
+        "対話しながら実務を進める音声モードの拡張",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/talk-instead-of-type",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/talk-instead-of-type"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1583217458083537026.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1583217458083537026",
+      "first_seen": "2026-12-17T20:20:56.765Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1583217316462731334",
+      "title": "Cohereが文書解析モデル「Parse 5.1」を公開、80言語対応と処理高速化を実現",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-17T20:20:23.000Z",
+      "excerpt": "Cohereは2026年12月16日、エンタープライズ向け文書解析モデルの最新版「Parse 5.1」を発表しました。契約書や財務書類、スキャン文書、スマートフォン撮影画像などを検索やRAG（検索拡張生成）、AIエージェント向けにクリーンなMarkdownへ…",
+      "lead": "Cohereは2026年12月16日、エンタープライズ向け文書解析モデルの最新版「Parse 5.1」を発表しました。契約書や財務書類、スキャン文書、スマートフォン撮影画像などを検索やRAG（検索拡張生成）、AIエージェント向けにクリーンなMarkdownへ変換するモデルであり、対応言語の大幅拡充や劣化文書への耐性強化、スループット向上とコスト低減を同時に達成しています。",
+      "headings": [
+        "技術的詳細と評価結果",
+        "多言語対応の拡大とコスト・速度の最適化",
+        "影響と導入上の注目点",
+        "今後の展望"
+      ],
+      "source_url": "https://cohere.com/blog/parse-5-1",
+      "source_urls": [
+        "https://cohere.com/blog/parse-5-1"
+      ],
+      "source_label": "cohere.com",
+      "cover": "assets/posts/1583217316462731334.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583217316462731334",
+      "first_seen": "2026-12-17T20:20:23.000Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1583217219653865643",
+      "title": "Google、AI搭載のiOS版「Google Finance」アプリを世界展開",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-17T20:19:59.919Z",
+      "excerpt": "Googleは2026年12月17日、リアルタイムの市場データ確認やAIを活用した金融リサーチに対応したiOS版「Google Finance」アプリをグローバルで提供開始したと発表しました。2026年6月に先行リリースされたAndroid版に続く展開であり…",
+      "lead": "Googleは2026年12月17日、リアルタイムの市場データ確認やAIを活用した金融リサーチに対応したiOS版「Google Finance」アプリをグローバルで提供開始したと発表しました。2026年6月に先行リリースされたAndroid版に続く展開であり、iPhoneユーザーも専用アプリからポートフォリオ管理や市場動向の把握、Web版とのデータ同期を行えるようになります。",
+      "headings": [
+        "主な機能と技術的特徴",
+        "背景とモバイル展開の文脈",
+        "ユーザーおよび市場への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source_urls": [
+        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
       ],
       "source_label": "blog.google",
-      "cover": "assets/posts/1582701420849922089.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1582701420849922089",
-      "first_seen": "2026-12-16T10:10:23.901Z",
+      "cover": "assets/posts/1583217219653865643.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217219653865643",
+      "first_seen": "2026-12-17T20:19:59.919Z",
+      "kind": "feature",
+      "kind_confidence": 0.77
+    },
+    {
+      "id": "1583217072824131705",
+      "title": "Google、医療特化の軽量マルチモーダル埋め込みモデル「EmbeddingGemma for Biomedicine」を公開",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-17T20:19:24.912Z",
+      "excerpt": "Google DeepMindは2026年12月16日、医療AI開発者および研究者向けのオープンなマルチモーダル埋め込みモデル「EmbeddingGemma for Biomedicine」を公開しました。医療画像、臨床テキスト、単一細胞（シングルセル）遺伝…",
+      "lead": "Google DeepMindは2026年12月16日、医療AI開発者および研究者向けのオープンなマルチモーダル埋め込みモデル「EmbeddingGemma for Biomedicine」を公開しました。医療画像、臨床テキスト、単一細胞（シングルセル）遺伝子発現データを単一の空間に統合し、病院内サーバーやスマートフォン上で完全オフラインの検索やRAG（検索拡張生成）を実現します。",
+      "headings": [
+        "医療データを統合するモジュール設計と軽量性",
+        "汎用モデルの限界とベンチマーク性能",
+        "オンプレミスRAGと医療現場への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1583217072824131705.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217072824131705",
+      "first_seen": "2026-12-17T20:19:24.912Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1583216841130647684",
+      "title": "ElevenLabs、初のリップシンクモデル「Eleven Lipsync」を発表",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-17T20:18:29.672Z",
+      "excerpt": "音声AI分野を手掛けるElevenLabsは2026年12月17日、同社初となるリップシンクモデル「Eleven Lipsync」を発表しました。従来の音声吹き替えにおける「音声と口元の動きの不一致」という視覚的な課題を解消するもので、同社の「Eleven …",
+      "lead": "音声AI分野を手掛けるElevenLabsは2026年12月17日、同社初となるリップシンクモデル「Eleven Lipsync」を発表しました。従来の音声吹き替えにおける「音声と口元の動きの不一致」という視覚的な課題を解消するもので、同社の「Eleven Dubbing v2.5」と組み合わせることで、音声と映像の双方を単一のAPI基盤上でローカライズできるようになります。本モデルは発表と同時に、ElevenAPI、ElevenCreative、およびElevenLabsがホストするMCP（Model Context Protocol：AIモデルと外部ツールを連携させる標準規格）を通じて提…",
+      "headings": [
+        "発話者のみを判別する映像・音声入力モデル",
+        "従来の吹き替えが抱えていた視覚的ギャップの解消",
+        "活用領域の拡大と運用上の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/eleven-lipsync",
+      "source_urls": [
+        "https://elevenlabs.io/blog/eleven-lipsync"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1583216841130647684.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1583216841130647684",
+      "first_seen": "2026-12-17T20:18:29.672Z",
       "kind": "model",
       "kind_confidence": 1
     }

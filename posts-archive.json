@@ -1,9 +1,307 @@
 {
-  "generated_at": "2026-12-17T20:17:37.006Z",
+  "generated_at": "2026-12-17T21:17:37.969Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 709,
+  "count": 721,
   "posts": [
+    {
+      "id": "1583220743083135028",
+      "title": "デジタル庁、「AI駆動開発実践ガイドブック（DS-930）」を公表",
+      "channel": "日本国内",
+      "category": "日本国内",
+      "date": "2026-12-17T20:33:59.970Z",
+      "excerpt": "デジタル庁は2026年12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック（DS-930）」を、デジタル社会推進標準ガイドライン群の一つとして公表しました。開発作業の多くをAIに担わせつつ、判断と責任は人間が負う原則…",
+      "lead": "デジタル庁は2026年12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック（DS-930）」を、デジタル社会推進標準ガイドライン群の一つとして公表しました。開発作業の多くをAIに担わせつつ、判断と責任は人間が負う原則のもと、行政機関と受託事業者がAIを安全かつ効果的に活用するためのルールと実践例をまとめています。",
+      "headings": [
+        "公表の背景とガイドブックの構成",
+        "品質・セキュリティを高める実践手法",
+        "現場や民間エンジニアへの影響と留意点",
+        "今後の展望"
+      ],
+      "source_url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "source_urls": [
+        "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79"
+      ],
+      "source_label": "digital.go.jp",
+      "cover": "assets/posts/1583220743083135028.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1583220743083135028",
+      "first_seen": "2026-12-17T20:33:59.970Z",
+      "kind": "policy",
+      "kind_confidence": 0.91
+    },
+    {
+      "id": "1583220649617260705",
+      "title": "MOA Interfaces、ポストiPhone時代の新たな入力インターフェース開発へ50万ドルを調達",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-17T20:33:37.686Z",
+      "excerpt": "米国サンフランシスコを拠点とするスタートアップのMOA Interfacesは、「iPhoneの次に来るデバイス」の実現に向けて50万ドルの資金を調達し、ステルスモードで開発を進めていることを公式サイト上で明らかにしました。音声入力の利便性とタイピングの秘匿…",
+      "lead": "米国サンフランシスコを拠点とするスタートアップのMOA Interfacesは、「iPhoneの次に来るデバイス」の実現に向けて50万ドルの資金を調達し、ステルスモードで開発を進めていることを公式サイト上で明らかにしました。音声入力の利便性とタイピングの秘匿性という既存のトレードオフを解消する次世代のヒューマン・マシン・インターフェース（HMI）の構築を目指しており、現在はウェイトリストの登録とエンジニアの採用を受け付けています。",
+      "headings": [
+        "音声入力とタイピングのジレンマを突く問題提起",
+        "公開情報から読み解く技術的アプローチと開発体制",
+        "業界への影響と実用化に向けた課題",
+        "今後の展望"
+      ],
+      "source_url": "https://moainterfaces.com/",
+      "source_urls": [
+        "https://moainterfaces.com/"
+      ],
+      "source_label": "moainterfaces.com",
+      "cover": "assets/posts/1583220649617260705.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583220649617260705",
+      "first_seen": "2026-12-17T20:33:37.686Z",
+      "kind": "business",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1583218716605157437",
+      "title": "Mistral AI、NVIDIA共同開発の「Mistral 5 Nano／Flash」を発表",
+      "channel": "mistral-ai",
+      "category": "その他",
+      "date": "2026-12-17T20:25:56.820Z",
+      "excerpt": "Mistral AIは2026年12月17日、次世代モデル群「Mistral 5」のプレビュー版として「Mistral 5 Nano」および「Mistral 5 Flash」（通称「NemoChonks」）を公開しました。NVIDIAとの協業で開発されたオー…",
+      "lead": "Mistral AIは2026年12月17日、次世代モデル群「Mistral 5」のプレビュー版として「Mistral 5 Nano」および「Mistral 5 Flash」（通称「NemoChonks」）を公開しました。NVIDIAとの協業で開発されたオープンウェイトモデルであり、小型化と高効率を両立させつつ、汎用知能とサイバー防御で高い性能を発揮します。",
+      "headings": [
+        "MoE構成とNVIDIAとの協業",
+        "高い効率性とサイバー防御性能",
+        "価格・ライセンスと導入への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://mistral.ai/news/mistral-5/",
+      "source_urls": [
+        "https://mistral.ai/news/mistral-5/"
+      ],
+      "source_label": "mistral.ai",
+      "cover": "assets/posts/1583218716605157437.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1460897850354438283/threads/1583218716605157437",
+      "first_seen": "2026-12-17T20:25:56.820Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1583218296256340118",
+      "title": "Ai2、Molmo 3のポインティング・セグメンテーション機能をvLLMへ移植する技術詳細を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-17T20:24:16.601Z",
+      "excerpt": "アレン人工知能研究所（Ai2）は2026年12月17日、同社の視覚言語モデル（VLM）「Molmo 3」が備えるアテンションベースのポインティングおよびセグメンテーション機能を、高速推論フレームワーク「vLLM」へプラグインとして移植した技術解説記事を公開し…",
+      "lead": "アレン人工知能研究所（Ai2）は2026年12月17日、同社の視覚言語モデル（VLM）「Molmo 3」が備えるアテンションベースのポインティングおよびセグメンテーション機能を、高速推論フレームワーク「vLLM」へプラグインとして移植した技術解説記事を公開しました。既存の推論基盤が想定していない独自アーキテクチャを、本体をフォークせずに組み込むための具体的な実装手法と、開発を通じて浮き彫りになった「インフラロックイン」の課題が報告されています。",
+      "headings": [
+        "テキストに頼らないMolmo 3のグラウンディング構造",
+        "vLLM-Omniとサイドチャネルを活用した移植手法",
+        "現時点での制約と開発から見えた課題"
+      ],
+      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source_urls": [
+        "https://huggingface.co/blog/allenai/molmo3-vllm"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1583218296256340118.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583218296256340118",
+      "first_seen": "2026-12-17T20:24:16.601Z",
+      "kind": "research",
+      "kind_confidence": 0.74
+    },
+    {
+      "id": "1583217957998166147",
+      "title": "Google、デスクトップ向けLiteRTに新アクセラレータを追加しGemma 4を高速化",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-17T20:22:55.954Z",
+      "excerpt": "Googleは2026年12月17日、オンデバイス推論ランタイム「LiteRT」のデスクトップ向け拡張を発表しました。NVIDIA、Apple、Intelの専用バックエンドに対応し、コードの書き換えなしでオープンモデル「Gemma 4」を最大1.6倍高速かつ…",
+      "lead": "Googleは2026年12月17日、オンデバイス推論ランタイム「LiteRT」のデスクトップ向け拡張を発表しました。NVIDIA、Apple、Intelの専用バックエンドに対応し、コードの書き換えなしでオープンモデル「Gemma 4」を最大1.6倍高速かつ省電力に実行できます。",
+      "headings": [
+        "3つの新バックエンドとベンチマーク結果",
+        "移植性と長文脈処理を支える技術的仕組み",
+        "開発者への影響と導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "source_urls": [
+        "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+      ],
+      "source_label": "developers.googleblog.com",
+      "cover": "assets/posts/1583217957998166147.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217957998166147",
+      "first_seen": "2026-12-17T20:22:55.954Z",
+      "kind": "tool",
+      "kind_confidence": 0.54
+    },
+    {
+      "id": "1583217754779943114",
+      "title": "IBM、フロンティアモデルを補完する「Granite Switch 4.1.2」を公開",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-17T20:22:07.503Z",
+      "excerpt": "IBMのGraniteチームは2026年12月17日、モジュラー型AIモデル群の最新アップデート「Granite Switch 4.1.2」を公開しました。本リリースでは、意思決定を担う「Decisionアダプタ」の性能を大幅に引き上げたほか、クローズドな大…",
+      "lead": "IBMのGraniteチームは2026年12月17日、モジュラー型AIモデル群の最新アップデート「Granite Switch 4.1.2」を公開しました。本リリースでは、意思決定を担う「Decisionアダプタ」の性能を大幅に引き上げたほか、クローズドな大規模モデルから外部ツールとして呼び出せるMCP（Model Context Protocol）サーバー機能を備えています。大規模モデル単体に全処理を委ねるのではなく、小型の特化型モデルと役割分担することで、推論速度と精度の両立を図る設計が特徴です。",
+      "headings": [
+        "Decisionアダプタの刷新とvLLM連携",
+        "社内エージェント「AskIBM」での高速化実証",
+        "MCPサーバー化によるフロンティアモデルとの協調"
+      ],
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source_urls": [
+        "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1583217754779943114.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583217754779943114",
+      "first_seen": "2026-12-17T20:22:07.503Z",
+      "kind": "model",
+      "kind_confidence": 0.94
+    },
+    {
+      "id": "1583217562769170453",
+      "title": "Anthropic、Claude搭載製品向けに「EFS ZDR」をパブリックベータ公開",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-17T20:21:21.724Z",
+      "excerpt": "Anthropicは2026年12月17日、Claude Platform上で製品を構築する企業向けに、ゼロデータ保持（ZDR）と高度な安全性監視を両立する「Enterprise Frontier Safeguards（EFS）」の顧客向け提供をパブリックベ…",
+      "lead": "Anthropicは2026年12月17日、Claude Platform上で製品を構築する企業向けに、ゼロデータ保持（ZDR）と高度な安全性監視を両立する「Enterprise Frontier Safeguards（EFS）」の顧客向け提供をパブリックベータとして開始したと発表しました。これまで企業の社内利用に限定されていたEFS ZDRを、B2B SaaSやエージェント製品を通じてエンドユーザー企業へ展開できるようになります。",
+      "headings": [
+        "従来のZDRの課題とEFSの技術的仕組み",
+        "柔軟な運用アーキテクチャと管理機能",
+        "金融・法務領域への影響と導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1583217562769170453.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1583217562769170453",
+      "first_seen": "2026-12-17T20:21:21.724Z",
+      "kind": "feature",
+      "kind_confidence": 0.95
+    },
+    {
+      "id": "1583217458083537026",
+      "title": "Anthropic、アプリ横断の音声入力「Quick Write」とリアルタイム音声翻訳をベータ公開",
+      "channel": "anthropic",
+      "category": "Anthropic",
+      "date": "2026-12-17T20:20:56.765Z",
+      "excerpt": "Anthropicは2026年12月17日、AIアシスタント「Claude」の音声機能を大幅に拡充すると発表しました。デスクトップ上のほぼすべてのアプリで音声入力や文章編集を行える「Quick Write」、スマートフォン1台で対話を訳す「Live Tran…",
+      "lead": "Anthropicは2026年12月17日、AIアシスタント「Claude」の音声機能を大幅に拡充すると発表しました。デスクトップ上のほぼすべてのアプリで音声入力や文章編集を行える「Quick Write」、スマートフォン1台で対話を訳す「Live Translation」、音声モードでの実務タスク実行、さらに大幅な多言語対応が追加されます。",
+      "headings": [
+        "OS横断で入力・編集できる「Quick Write」の仕組み",
+        "対応言語の大幅拡大と「Live Translation」",
+        "対話しながら実務を進める音声モードの拡張",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/talk-instead-of-type",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/talk-instead-of-type"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1583217458083537026.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1583217458083537026",
+      "first_seen": "2026-12-17T20:20:56.765Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1583217316462731334",
+      "title": "Cohereが文書解析モデル「Parse 5.1」を公開、80言語対応と処理高速化を実現",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-17T20:20:23.000Z",
+      "excerpt": "Cohereは2026年12月16日、エンタープライズ向け文書解析モデルの最新版「Parse 5.1」を発表しました。契約書や財務書類、スキャン文書、スマートフォン撮影画像などを検索やRAG（検索拡張生成）、AIエージェント向けにクリーンなMarkdownへ…",
+      "lead": "Cohereは2026年12月16日、エンタープライズ向け文書解析モデルの最新版「Parse 5.1」を発表しました。契約書や財務書類、スキャン文書、スマートフォン撮影画像などを検索やRAG（検索拡張生成）、AIエージェント向けにクリーンなMarkdownへ変換するモデルであり、対応言語の大幅拡充や劣化文書への耐性強化、スループット向上とコスト低減を同時に達成しています。",
+      "headings": [
+        "技術的詳細と評価結果",
+        "多言語対応の拡大とコスト・速度の最適化",
+        "影響と導入上の注目点",
+        "今後の展望"
+      ],
+      "source_url": "https://cohere.com/blog/parse-5-1",
+      "source_urls": [
+        "https://cohere.com/blog/parse-5-1"
+      ],
+      "source_label": "cohere.com",
+      "cover": "assets/posts/1583217316462731334.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583217316462731334",
+      "first_seen": "2026-12-17T20:20:23.000Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1583217219653865643",
+      "title": "Google、AI搭載のiOS版「Google Finance」アプリを世界展開",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-17T20:19:59.919Z",
+      "excerpt": "Googleは2026年12月17日、リアルタイムの市場データ確認やAIを活用した金融リサーチに対応したiOS版「Google Finance」アプリをグローバルで提供開始したと発表しました。2026年6月に先行リリースされたAndroid版に続く展開であり…",
+      "lead": "Googleは2026年12月17日、リアルタイムの市場データ確認やAIを活用した金融リサーチに対応したiOS版「Google Finance」アプリをグローバルで提供開始したと発表しました。2026年6月に先行リリースされたAndroid版に続く展開であり、iPhoneユーザーも専用アプリからポートフォリオ管理や市場動向の把握、Web版とのデータ同期を行えるようになります。",
+      "headings": [
+        "主な機能と技術的特徴",
+        "背景とモバイル展開の文脈",
+        "ユーザーおよび市場への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source_urls": [
+        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1583217219653865643.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217219653865643",
+      "first_seen": "2026-12-17T20:19:59.919Z",
+      "kind": "feature",
+      "kind_confidence": 0.77
+    },
+    {
+      "id": "1583217072824131705",
+      "title": "Google、医療特化の軽量マルチモーダル埋め込みモデル「EmbeddingGemma for Biomedicine」を公開",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-17T20:19:24.912Z",
+      "excerpt": "Google DeepMindは2026年12月16日、医療AI開発者および研究者向けのオープンなマルチモーダル埋め込みモデル「EmbeddingGemma for Biomedicine」を公開しました。医療画像、臨床テキスト、単一細胞（シングルセル）遺伝…",
+      "lead": "Google DeepMindは2026年12月16日、医療AI開発者および研究者向けのオープンなマルチモーダル埋め込みモデル「EmbeddingGemma for Biomedicine」を公開しました。医療画像、臨床テキスト、単一細胞（シングルセル）遺伝子発現データを単一の空間に統合し、病院内サーバーやスマートフォン上で完全オフラインの検索やRAG（検索拡張生成）を実現します。",
+      "headings": [
+        "医療データを統合するモジュール設計と軽量性",
+        "汎用モデルの限界とベンチマーク性能",
+        "オンプレミスRAGと医療現場への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1583217072824131705.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217072824131705",
+      "first_seen": "2026-12-17T20:19:24.912Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1583216841130647684",
+      "title": "ElevenLabs、初のリップシンクモデル「Eleven Lipsync」を発表",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-17T20:18:29.672Z",
+      "excerpt": "音声AI分野を手掛けるElevenLabsは2026年12月17日、同社初となるリップシンクモデル「Eleven Lipsync」を発表しました。従来の音声吹き替えにおける「音声と口元の動きの不一致」という視覚的な課題を解消するもので、同社の「Eleven …",
+      "lead": "音声AI分野を手掛けるElevenLabsは2026年12月17日、同社初となるリップシンクモデル「Eleven Lipsync」を発表しました。従来の音声吹き替えにおける「音声と口元の動きの不一致」という視覚的な課題を解消するもので、同社の「Eleven Dubbing v2.5」と組み合わせることで、音声と映像の双方を単一のAPI基盤上でローカライズできるようになります。本モデルは発表と同時に、ElevenAPI、ElevenCreative、およびElevenLabsがホストするMCP（Model Context Protocol：AIモデルと外部ツールを連携させる標準規格）を通じて提…",
+      "headings": [
+        "発話者のみを判別する映像・音声入力モデル",
+        "従来の吹き替えが抱えていた視覚的ギャップの解消",
+        "活用領域の拡大と運用上の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://elevenlabs.io/blog/eleven-lipsync",
+      "source_urls": [
+        "https://elevenlabs.io/blog/eleven-lipsync"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1583216841130647684.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1583216841130647684",
+      "first_seen": "2026-12-17T20:18:29.672Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1583070233692733530",
       "title": "Meta、音声同期・最長30秒対応の「Muse Video 2」と「Muse Image 2」を発表",
