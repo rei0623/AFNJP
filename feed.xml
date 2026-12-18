@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:38:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:46:51 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI、ChatGPTの「Intelligent UI」技術詳細を公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1583541068522070208</link>
+      <guid isPermaLink="false">afnjp-1583541068522070208</guid>
+      <pubDate>Fri, 18 Dec 2026 17:46:51 GMT</pubDate>
+      <category>open-ai</category>
+      <description>OpenAIは2026年12月18日、ChatGPTの回答に動的なユーザーインターフェースを組み込む機能「Intelligent UI」の技術アーキテクチャを解説するエンジニアリング記事を公開しました。テキスト中心だった従来の応答方式を刷新し、新しいレスポン…</description>
+    </item>
     <item>
       <title>Google、高負荷ワークフロー向け高速モデル「Gemini Helium」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1583523851273502933</link>
@@ -94,14 +102,6 @@
       <pubDate>Thu, 17 Dec 2026 20:20:56 GMT</pubDate>
       <category>anthropic</category>
       <description>Anthropicは2026年12月17日、AIアシスタント「Claude」の音声機能を大幅に拡充すると発表しました。デスクトップ上のほぼすべてのアプリで音声入力や文章編集を行える「Quick Write」、スマートフォン1台で対話を訳す「Live Tran…</description>
-    </item>
-    <item>
-      <title>Cohereが文書解析モデル「Parse 5.1」を公開、80言語対応と処理高速化を実現</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583217316462731334</link>
-      <guid isPermaLink="false">afnjp-1583217316462731334</guid>
-      <pubDate>Thu, 17 Dec 2026 20:20:23 GMT</pubDate>
-      <category>その他</category>
-      <description>Cohereは2026年12月16日、エンタープライズ向け文書解析モデルの最新版「Parse 5.1」を発表しました。契約書や財務書類、スキャン文書、スマートフォン撮影画像などを検索やRAG（検索拡張生成）、AIエージェント向けにクリーンなMarkdownへ…</description>
     </item>
   </channel>
 </rss>

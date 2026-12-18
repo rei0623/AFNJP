@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-18T17:17:37.231Z",
+  "generated_at": "2026-12-18T18:17:38.683Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 724,
+  "count": 725,
   "posts": [
+    {
+      "id": "1583541068522070208",
+      "title": "OpenAI、ChatGPTの「Intelligent UI」技術詳細を公開",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-18T17:46:51.506Z",
+      "excerpt": "OpenAIは2026年12月18日、ChatGPTの回答に動的なユーザーインターフェースを組み込む機能「Intelligent UI」の技術アーキテクチャを解説するエンジニアリング記事を公開しました。テキスト中心だった従来の応答方式を刷新し、新しいレスポン…",
+      "lead": "OpenAIは2026年12月18日、ChatGPTの回答に動的なユーザーインターフェースを組み込む機能「Intelligent UI」の技術アーキテクチャを解説するエンジニアリング記事を公開しました。テキスト中心だった従来の応答方式を刷新し、新しいレスポンス形式とサーバーサイドコンパイラ、クライアントランタイム、ネイティブレンダラーを導入した、ChatGPT公開以来最大級のシステム刷新となっています。",
+      "headings": [
+        "従来のMarkdown・HTML・事前構築カードの限界",
+        "MDXライクな新レスポンス形式と設計思想",
+        "コンパイラ・ランタイム・ネイティブ描画による実行基盤"
+      ],
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "source_urls": [
+        "https://openai.com/index/how-we-built-intelligent-ui/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1583541068522070208.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1583541068522070208",
+      "first_seen": "2026-12-18T17:46:51.506Z",
+      "kind": "feature",
+      "kind_confidence": 0.57
+    },
     {
       "id": "1583523851273502933",
       "title": "Google、高負荷ワークフロー向け高速モデル「Gemini Helium」を発表",
