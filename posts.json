@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-18T05:17:37.451Z",
+  "generated_at": "2026-12-18T06:17:37.730Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1583353079334445106",
+      "title": "ElevenLabs、制作フローをツール化する新機能「Apps」をElevenCreativeに導入",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-18T05:19:51.391Z",
+      "excerpt": "ElevenLabsは2026年12月17日、同社のクリエイティブプラットフォーム「ElevenCreative」において、新機能「Apps」の提供開始を発表しました。Appsは、動画や画像、音声を組み合わせたクリエイティブな制作ワークフローを、チーム内の誰…",
+      "lead": "ElevenLabsは2026年12月17日、同社のクリエイティブプラットフォーム「ElevenCreative」において、新機能「Apps」の提供開始を発表しました。Appsは、動画や画像、音声を組み合わせたクリエイティブな制作ワークフローを、チーム内の誰でも簡単に実行できる専用のカスタムツールへと変換する機能です。数百種類の既製アプリに加えて、AIエージェント「Producer」を通じて自然言語で独自のツールを構築できる点が大きな特徴となっています。",
+      "headings": [
+        "定型作業をツール化する「Apps」の仕組みとライブラリ",
+        "エージェント「Producer」による自然言語でのカスタム構築",
+        "クリエイティブ制作現場への影響と運用上の視点"
+      ],
+      "source_url": "https://elevenlabs.io/blog/elevencreative-apps",
+      "source_urls": [
+        "https://elevenlabs.io/blog/elevencreative-apps"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1583353079334445106.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1583353079334445106",
+      "first_seen": "2026-12-18T05:19:51.391Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1583220743083135028",
       "title": "デジタル庁、「AI駆動開発実践ガイドブック（DS-930）」を公表",
@@ -273,31 +297,6 @@
       "cover": "assets/posts/1583217072824131705.webp",
       "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217072824131705",
       "first_seen": "2026-12-17T20:19:24.912Z",
-      "kind": "model",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1583216841130647684",
-      "title": "ElevenLabs、初のリップシンクモデル「Eleven Lipsync」を発表",
-      "channel": "eleven-labs",
-      "category": "その他",
-      "date": "2026-12-17T20:18:29.672Z",
-      "excerpt": "音声AI分野を手掛けるElevenLabsは2026年12月17日、同社初となるリップシンクモデル「Eleven Lipsync」を発表しました。従来の音声吹き替えにおける「音声と口元の動きの不一致」という視覚的な課題を解消するもので、同社の「Eleven …",
-      "lead": "音声AI分野を手掛けるElevenLabsは2026年12月17日、同社初となるリップシンクモデル「Eleven Lipsync」を発表しました。従来の音声吹き替えにおける「音声と口元の動きの不一致」という視覚的な課題を解消するもので、同社の「Eleven Dubbing v2.5」と組み合わせることで、音声と映像の双方を単一のAPI基盤上でローカライズできるようになります。本モデルは発表と同時に、ElevenAPI、ElevenCreative、およびElevenLabsがホストするMCP（Model Context Protocol：AIモデルと外部ツールを連携させる標準規格）を通じて提…",
-      "headings": [
-        "発話者のみを判別する映像・音声入力モデル",
-        "従来の吹き替えが抱えていた視覚的ギャップの解消",
-        "活用領域の拡大と運用上の制約",
-        "今後の展望"
-      ],
-      "source_url": "https://elevenlabs.io/blog/eleven-lipsync",
-      "source_urls": [
-        "https://elevenlabs.io/blog/eleven-lipsync"
-      ],
-      "source_label": "elevenlabs.io",
-      "cover": "assets/posts/1583216841130647684.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1583216841130647684",
-      "first_seen": "2026-12-17T20:18:29.672Z",
       "kind": "model",
       "kind_confidence": 1
     }

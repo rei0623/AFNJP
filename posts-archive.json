@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-18T05:17:37.438Z",
+  "generated_at": "2026-12-18T06:17:37.722Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 721,
+  "count": 722,
   "posts": [
+    {
+      "id": "1583353079334445106",
+      "title": "ElevenLabs、制作フローをツール化する新機能「Apps」をElevenCreativeに導入",
+      "channel": "eleven-labs",
+      "category": "その他",
+      "date": "2026-12-18T05:19:51.391Z",
+      "excerpt": "ElevenLabsは2026年12月17日、同社のクリエイティブプラットフォーム「ElevenCreative」において、新機能「Apps」の提供開始を発表しました。Appsは、動画や画像、音声を組み合わせたクリエイティブな制作ワークフローを、チーム内の誰…",
+      "lead": "ElevenLabsは2026年12月17日、同社のクリエイティブプラットフォーム「ElevenCreative」において、新機能「Apps」の提供開始を発表しました。Appsは、動画や画像、音声を組み合わせたクリエイティブな制作ワークフローを、チーム内の誰でも簡単に実行できる専用のカスタムツールへと変換する機能です。数百種類の既製アプリに加えて、AIエージェント「Producer」を通じて自然言語で独自のツールを構築できる点が大きな特徴となっています。",
+      "headings": [
+        "定型作業をツール化する「Apps」の仕組みとライブラリ",
+        "エージェント「Producer」による自然言語でのカスタム構築",
+        "クリエイティブ制作現場への影響と運用上の視点"
+      ],
+      "source_url": "https://elevenlabs.io/blog/elevencreative-apps",
+      "source_urls": [
+        "https://elevenlabs.io/blog/elevencreative-apps"
+      ],
+      "source_label": "elevenlabs.io",
+      "cover": "assets/posts/1583353079334445106.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1583353079334445106",
+      "first_seen": "2026-12-18T05:19:51.391Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1583220743083135028",
       "title": "デジタル庁、「AI駆動開発実践ガイドブック（DS-930）」を公表",
