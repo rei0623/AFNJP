@@ -5,8 +5,24 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:19:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:38:26 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google、高負荷ワークフロー向け高速モデル「Gemini Helium」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1583523851273502933</link>
+      <guid isPermaLink="false">afnjp-1583523851273502933</guid>
+      <pubDate>Fri, 18 Dec 2026 16:38:26 GMT</pubDate>
+      <category>gemini</category>
+      <description>2026年12月18日、Googleは速度と効率性を重視した新AIモデル「Gemini Helium」を発表しました。大量のデータ処理、並列サブエージェントの実行、複雑な日常業務での利用を想定しており、従来の「Gemini Hydrogen」を上回る知能と低…</description>
+    </item>
+    <item>
+      <title>OpenAI、全二重ビデオ対応の音声モデル「GPT-Live-1.2」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1583523604430196736</link>
+      <guid isPermaLink="false">afnjp-1583523604430196736</guid>
+      <pubDate>Fri, 18 Dec 2026 16:37:27 GMT</pubDate>
+      <category>chatgpt</category>
+      <description>OpenAIは2026年12月18日、全二重ビデオにネイティブ対応した新しい音声モデル「GPT-Live-1.2」を発表しました。カメラ映像やスマートフォンの画面共有を通じ、「聞く・話す・見る」をリアルタイムで同時処理できる点が特徴です。ChatGPTの有料…</description>
+    </item>
     <item>
       <title>ElevenLabs、制作フローをツール化する新機能「Apps」をElevenCreativeに導入</title>
       <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1583353079334445106</link>
@@ -86,22 +102,6 @@
       <pubDate>Thu, 17 Dec 2026 20:20:23 GMT</pubDate>
       <category>その他</category>
       <description>Cohereは2026年12月16日、エンタープライズ向け文書解析モデルの最新版「Parse 5.1」を発表しました。契約書や財務書類、スキャン文書、スマートフォン撮影画像などを検索やRAG（検索拡張生成）、AIエージェント向けにクリーンなMarkdownへ…</description>
-    </item>
-    <item>
-      <title>Google、AI搭載のiOS版「Google Finance」アプリを世界展開</title>
-      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217219653865643</link>
-      <guid isPermaLink="false">afnjp-1583217219653865643</guid>
-      <pubDate>Thu, 17 Dec 2026 20:19:59 GMT</pubDate>
-      <category>google</category>
-      <description>Googleは2026年12月17日、リアルタイムの市場データ確認やAIを活用した金融リサーチに対応したiOS版「Google Finance」アプリをグローバルで提供開始したと発表しました。2026年6月に先行リリースされたAndroid版に続く展開であり…</description>
-    </item>
-    <item>
-      <title>Google、医療特化の軽量マルチモーダル埋め込みモデル「EmbeddingGemma for Biomedicine」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217072824131705</link>
-      <guid isPermaLink="false">afnjp-1583217072824131705</guid>
-      <pubDate>Thu, 17 Dec 2026 20:19:24 GMT</pubDate>
-      <category>google</category>
-      <description>Google DeepMindは2026年12月16日、医療AI開発者および研究者向けのオープンなマルチモーダル埋め込みモデル「EmbeddingGemma for Biomedicine」を公開しました。医療画像、臨床テキスト、単一細胞（シングルセル）遺伝…</description>
     </item>
   </channel>
 </rss>

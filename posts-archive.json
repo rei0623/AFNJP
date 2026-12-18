@@ -1,9 +1,57 @@
 {
-  "generated_at": "2026-12-18T16:17:41.578Z",
+  "generated_at": "2026-12-18T17:17:37.231Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 722,
+  "count": 724,
   "posts": [
+    {
+      "id": "1583523851273502933",
+      "title": "Google、高負荷ワークフロー向け高速モデル「Gemini Helium」を発表",
+      "channel": "gemini",
+      "category": "Google",
+      "date": "2026-12-18T16:38:26.594Z",
+      "excerpt": "2026年12月18日、Googleは速度と効率性を重視した新AIモデル「Gemini Helium」を発表しました。大量のデータ処理、並列サブエージェントの実行、複雑な日常業務での利用を想定しており、従来の「Gemini Hydrogen」を上回る知能と低…",
+      "lead": "2026年12月18日、Googleは速度と効率性を重視した新AIモデル「Gemini Helium」を発表しました。大量のデータ処理、並列サブエージェントの実行、複雑な日常業務での利用を想定しており、従来の「Gemini Hydrogen」を上回る知能と低遅延・低コストを両立しています。100万トークンのコンテキストウィンドウを備え、Gemini APIやGoogle AI Studio、Geminiアプリなどで同日より提供が開始されています。",
+      "headings": [
+        "技術的詳細：推論効率と規律あるエージェント実行",
+        "背景と文脈：大規模モデルとの役割分担と実用性",
+        "開発現場と企業への影響・料金体系"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1583523851273502933.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1583523851273502933",
+      "first_seen": "2026-12-18T16:38:26.594Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1583523604430196736",
+      "title": "OpenAI、全二重ビデオ対応の音声モデル「GPT-Live-1.2」を発表",
+      "channel": "chatgpt",
+      "category": "Open AI",
+      "date": "2026-12-18T16:37:27.742Z",
+      "excerpt": "OpenAIは2026年12月18日、全二重ビデオにネイティブ対応した新しい音声モデル「GPT-Live-1.2」を発表しました。カメラ映像やスマートフォンの画面共有を通じ、「聞く・話す・見る」をリアルタイムで同時処理できる点が特徴です。ChatGPTの有料…",
+      "lead": "OpenAIは2026年12月18日、全二重ビデオにネイティブ対応した新しい音声モデル「GPT-Live-1.2」を発表しました。カメラ映像やスマートフォンの画面共有を通じ、「聞く・話す・見る」をリアルタイムで同時処理できる点が特徴です。ChatGPTの有料プランやCodex、dotのデフォルト音声モデルとして展開されるほか、OpenAI APIでも提供されます。",
+      "headings": [
+        "全二重ビデオの仕組みと技術的進化",
+        "提供範囲と実用面への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
+      "source_urls": [
+        "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1583523604430196736.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1583523604430196736",
+      "first_seen": "2026-12-18T16:37:27.742Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1583353079334445106",
       "title": "ElevenLabs、制作フローをツール化する新機能「Apps」をElevenCreativeに導入",
