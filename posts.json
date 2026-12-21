@@ -1,8 +1,107 @@
 {
-  "generated_at": "2026-12-21T21:17:42.730Z",
+  "generated_at": "2026-12-21T22:17:39.881Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1584688931415396464",
+      "title": "Anthropic、対話で3Dモデルを設計・検証できる「Claude 3D Builds」をベータ公開",
+      "channel": "claude",
+      "category": "Anthropic",
+      "date": "2026-12-21T21:48:03.346Z",
+      "excerpt": "Anthropicは2026年12月21日、Claudeとの対話を通じて物理的なオブジェクトを設計できる新たなアーティファクト機能「Claude 3D Builds」をベータ版として公開しました。CAD（コンピュータ支援設計）の専門知識がなくても、作りたいも…",
+      "lead": "Anthropicは2026年12月21日、Claudeとの対話を通じて物理的なオブジェクトを設計できる新たなアーティファクト機能「Claude 3D Builds」をベータ版として公開しました。CAD（コンピュータ支援設計）の専門知識がなくても、作りたいものを言葉やスケッチで伝えるだけで、3Dモデルの生成から物理シミュレーションによる検証、3DプリントやDIY向けのデータ出力までを一貫して行えます。対象はClaude Pro、Max、Ultraプランです。",
+      "headings": [
+        "設計・検証・製作を一気通貫で実現",
+        "技術的背景と実運用上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://claude.com/ja/resources/articles/claude-3d-builds",
+      "source_urls": [
+        "https://claude.com/ja/resources/articles/claude-3d-builds"
+      ],
+      "source_label": "claude.com",
+      "cover": "assets/posts/1584688931415396464.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1584688931415396464",
+      "first_seen": "2026-12-21T21:48:03.346Z",
+      "kind": "feature",
+      "kind_confidence": 0.97
+    },
+    {
+      "id": "1584688788679037018",
+      "title": "Meta、AIエージェント同士が連携する「Muse Network」と共有スペースを発表",
+      "channel": "meta",
+      "category": "Meta",
+      "date": "2026-12-21T21:47:29.315Z",
+      "excerpt": "Metaは2026年12月21日、パーソナルAIエージェント「Muse」の新機能として、信頼する相手のMuseと自律的に連携する「Muse Network」と、共同編集可能な「共有スペース」を発表しました。個人の業務や生活支援にとどまっていたAIエージェント…",
+      "lead": "Metaは2026年12月21日、パーソナルAIエージェント「Muse」の新機能として、信頼する相手のMuseと自律的に連携する「Muse Network」と、共同編集可能な「共有スペース」を発表しました。個人の業務や生活支援にとどまっていたAIエージェントの役割を、他者との予定調整や共同作業へと拡張する取り組みです。",
+      "headings": [
+        "エージェント間連携の仕組みと共有スペース",
+        "プライバシー設計と制御メカニズム",
+        "背景と実用面での影響",
+        "今後の展望"
+      ],
+      "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      ],
+      "source_label": "about.fb.com",
+      "cover": "assets/posts/1584688788679037018.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1584688788679037018",
+      "first_seen": "2026-12-21T21:47:29.315Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1584688516955246652",
+      "title": "OpenAI、自律型セキュリティモデル「GPT-6.2 Cyber」を発表",
+      "channel": "chatgpt",
+      "category": "Open AI",
+      "date": "2026-12-21T21:46:24.531Z",
+      "excerpt": "OpenAIは2026年12月21日、脆弱性の発見からパッチ作成、修正内容の堅牢性検証までを自律的に行う最新モデル「GPT-6.2 Cyber」を発表しました。あわせて、防御者向けプログラム「Daybreak」を通じ、セキュリティ業務での拒否率を抑えた複数モ…",
+      "lead": "OpenAIは2026年12月21日、脆弱性の発見からパッチ作成、修正内容の堅牢性検証までを自律的に行う最新モデル「GPT-6.2 Cyber」を発表しました。あわせて、防御者向けプログラム「Daybreak」を通じ、セキュリティ業務での拒否率を抑えた複数モデルの提供を拡大します。",
+      "headings": [
+        "技術的詳細とベンチマーク性能",
+        "ソースコード不要のバイナリ解析",
+        "提供体制と安全対策",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1584688516955246652.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1584688516955246652",
+      "first_seen": "2026-12-21T21:46:24.531Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
+    {
+      "id": "1584687885377085480",
+      "title": "Google Analytics「Ask Advisor」がGoogle Trendsを統合、市場動向と自社データの横断分析に対応",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-21T21:43:53.951Z",
+      "excerpt": "Googleは2026年12月21日、Google Analyticsの対話型AI機能「Ask Advisor」にGoogle Trendsの検索関心度（Search interest）指標を直接統合したと発表しました。これにより、ウェブサイトのトラフィック…",
+      "lead": "Googleは2026年12月21日、Google Analyticsの対話型AI機能「Ask Advisor」にGoogle Trendsの検索関心度（Search interest）指標を直接統合したと発表しました。これにより、ウェブサイトのトラフィック変動が自社固有の要因によるものか、市場全体の需要変化によるものかを、単一のチャット画面上で迅速に切り分けられるようになります。",
+      "headings": [
+        "技術的詳細：対話インターフェース上での外部指標統合",
+        "背景と文脈：トラフィック変動の原因切り分け",
+        "実務への影響と現時点での制約",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+      "source_urls": [
+        "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1584687885377085480.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1584687885377085480",
+      "first_seen": "2026-12-21T21:43:53.951Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
     {
       "id": "1584594965714173992",
       "title": "OpenAI、企業・研究機関向け新プログラム「Voyager」と新モデル「GPT-Ada」を発表",
@@ -197,104 +296,6 @@
       "first_seen": "2026-12-17T20:25:56.820Z",
       "kind": "model",
       "kind_confidence": 1
-    },
-    {
-      "id": "1583218296256340118",
-      "title": "Ai2、Molmo 3のポインティング・セグメンテーション機能をvLLMへ移植する技術詳細を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-17T20:24:16.601Z",
-      "excerpt": "アレン人工知能研究所（Ai2）は2026年12月17日、同社の視覚言語モデル（VLM）「Molmo 3」が備えるアテンションベースのポインティングおよびセグメンテーション機能を、高速推論フレームワーク「vLLM」へプラグインとして移植した技術解説記事を公開し…",
-      "lead": "アレン人工知能研究所（Ai2）は2026年12月17日、同社の視覚言語モデル（VLM）「Molmo 3」が備えるアテンションベースのポインティングおよびセグメンテーション機能を、高速推論フレームワーク「vLLM」へプラグインとして移植した技術解説記事を公開しました。既存の推論基盤が想定していない独自アーキテクチャを、本体をフォークせずに組み込むための具体的な実装手法と、開発を通じて浮き彫りになった「インフラロックイン」の課題が報告されています。",
-      "headings": [
-        "テキストに頼らないMolmo 3のグラウンディング構造",
-        "vLLM-Omniとサイドチャネルを活用した移植手法",
-        "現時点での制約と開発から見えた課題"
-      ],
-      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source_urls": [
-        "https://huggingface.co/blog/allenai/molmo3-vllm"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1583218296256340118.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583218296256340118",
-      "first_seen": "2026-12-17T20:24:16.601Z",
-      "kind": "research",
-      "kind_confidence": 0.74
-    },
-    {
-      "id": "1583217957998166147",
-      "title": "Google、デスクトップ向けLiteRTに新アクセラレータを追加しGemma 4を高速化",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-12-17T20:22:55.954Z",
-      "excerpt": "Googleは2026年12月17日、オンデバイス推論ランタイム「LiteRT」のデスクトップ向け拡張を発表しました。NVIDIA、Apple、Intelの専用バックエンドに対応し、コードの書き換えなしでオープンモデル「Gemma 4」を最大1.6倍高速かつ…",
-      "lead": "Googleは2026年12月17日、オンデバイス推論ランタイム「LiteRT」のデスクトップ向け拡張を発表しました。NVIDIA、Apple、Intelの専用バックエンドに対応し、コードの書き換えなしでオープンモデル「Gemma 4」を最大1.6倍高速かつ省電力に実行できます。",
-      "headings": [
-        "3つの新バックエンドとベンチマーク結果",
-        "移植性と長文脈処理を支える技術的仕組み",
-        "開発者への影響と導入時の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "source_urls": [
-        "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
-      ],
-      "source_label": "developers.googleblog.com",
-      "cover": "assets/posts/1583217957998166147.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217957998166147",
-      "first_seen": "2026-12-17T20:22:55.954Z",
-      "kind": "tool",
-      "kind_confidence": 0.54
-    },
-    {
-      "id": "1583217754779943114",
-      "title": "IBM、フロンティアモデルを補完する「Granite Switch 4.1.2」を公開",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-17T20:22:07.503Z",
-      "excerpt": "IBMのGraniteチームは2026年12月17日、モジュラー型AIモデル群の最新アップデート「Granite Switch 4.1.2」を公開しました。本リリースでは、意思決定を担う「Decisionアダプタ」の性能を大幅に引き上げたほか、クローズドな大…",
-      "lead": "IBMのGraniteチームは2026年12月17日、モジュラー型AIモデル群の最新アップデート「Granite Switch 4.1.2」を公開しました。本リリースでは、意思決定を担う「Decisionアダプタ」の性能を大幅に引き上げたほか、クローズドな大規模モデルから外部ツールとして呼び出せるMCP（Model Context Protocol）サーバー機能を備えています。大規模モデル単体に全処理を委ねるのではなく、小型の特化型モデルと役割分担することで、推論速度と精度の両立を図る設計が特徴です。",
-      "headings": [
-        "Decisionアダプタの刷新とvLLM連携",
-        "社内エージェント「AskIBM」での高速化実証",
-        "MCPサーバー化によるフロンティアモデルとの協調"
-      ],
-      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source_urls": [
-        "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1583217754779943114.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583217754779943114",
-      "first_seen": "2026-12-17T20:22:07.503Z",
-      "kind": "model",
-      "kind_confidence": 0.94
-    },
-    {
-      "id": "1583217562769170453",
-      "title": "Anthropic、Claude搭載製品向けに「EFS ZDR」をパブリックベータ公開",
-      "channel": "anthropic",
-      "category": "Anthropic",
-      "date": "2026-12-17T20:21:21.724Z",
-      "excerpt": "Anthropicは2026年12月17日、Claude Platform上で製品を構築する企業向けに、ゼロデータ保持（ZDR）と高度な安全性監視を両立する「Enterprise Frontier Safeguards（EFS）」の顧客向け提供をパブリックベ…",
-      "lead": "Anthropicは2026年12月17日、Claude Platform上で製品を構築する企業向けに、ゼロデータ保持（ZDR）と高度な安全性監視を両立する「Enterprise Frontier Safeguards（EFS）」の顧客向け提供をパブリックベータとして開始したと発表しました。これまで企業の社内利用に限定されていたEFS ZDRを、B2B SaaSやエージェント製品を通じてエンドユーザー企業へ展開できるようになります。",
-      "headings": [
-        "従来のZDRの課題とEFSの技術的仕組み",
-        "柔軟な運用アーキテクチャと管理機能",
-        "金融・法務領域への影響と導入上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1583217562769170453.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1583217562769170453",
-      "first_seen": "2026-12-17T20:21:21.724Z",
-      "kind": "feature",
-      "kind_confidence": 0.95
     }
   ]
 }

@@ -5,8 +5,40 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:34:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:48:03 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic、対話で3Dモデルを設計・検証できる「Claude 3D Builds」をベータ公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1584688931415396464</link>
+      <guid isPermaLink="false">afnjp-1584688931415396464</guid>
+      <pubDate>Mon, 21 Dec 2026 21:48:03 GMT</pubDate>
+      <category>claude</category>
+      <description>Anthropicは2026年12月21日、Claudeとの対話を通じて物理的なオブジェクトを設計できる新たなアーティファクト機能「Claude 3D Builds」をベータ版として公開しました。CAD（コンピュータ支援設計）の専門知識がなくても、作りたいも…</description>
+    </item>
+    <item>
+      <title>Meta、AIエージェント同士が連携する「Muse Network」と共有スペースを発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1584688788679037018</link>
+      <guid isPermaLink="false">afnjp-1584688788679037018</guid>
+      <pubDate>Mon, 21 Dec 2026 21:47:29 GMT</pubDate>
+      <category>meta</category>
+      <description>Metaは2026年12月21日、パーソナルAIエージェント「Muse」の新機能として、信頼する相手のMuseと自律的に連携する「Muse Network」と、共同編集可能な「共有スペース」を発表しました。個人の業務や生活支援にとどまっていたAIエージェント…</description>
+    </item>
+    <item>
+      <title>OpenAI、自律型セキュリティモデル「GPT-6.2 Cyber」を発表</title>
+      <link>https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1584688516955246652</link>
+      <guid isPermaLink="false">afnjp-1584688516955246652</guid>
+      <pubDate>Mon, 21 Dec 2026 21:46:24 GMT</pubDate>
+      <category>chatgpt</category>
+      <description>OpenAIは2026年12月21日、脆弱性の発見からパッチ作成、修正内容の堅牢性検証までを自律的に行う最新モデル「GPT-6.2 Cyber」を発表しました。あわせて、防御者向けプログラム「Daybreak」を通じ、セキュリティ業務での拒否率を抑えた複数モ…</description>
+    </item>
+    <item>
+      <title>Google Analytics「Ask Advisor」がGoogle Trendsを統合、市場動向と自社データの横断分析に対応</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1584687885377085480</link>
+      <guid isPermaLink="false">afnjp-1584687885377085480</guid>
+      <pubDate>Mon, 21 Dec 2026 21:43:53 GMT</pubDate>
+      <category>google</category>
+      <description>Googleは2026年12月21日、Google Analyticsの対話型AI機能「Ask Advisor」にGoogle Trendsの検索関心度（Search interest）指標を直接統合したと発表しました。これにより、ウェブサイトのトラフィック…</description>
+    </item>
     <item>
       <title>OpenAI、企業・研究機関向け新プログラム「Voyager」と新モデル「GPT-Ada」を発表</title>
       <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1584594965714173992</link>
@@ -70,38 +102,6 @@
       <pubDate>Thu, 17 Dec 2026 20:25:56 GMT</pubDate>
       <category>mistral-ai</category>
       <description>Mistral AIは2026年12月17日、次世代モデル群「Mistral 5」のプレビュー版として「Mistral 5 Nano」および「Mistral 5 Flash」（通称「NemoChonks」）を公開しました。NVIDIAとの協業で開発されたオー…</description>
-    </item>
-    <item>
-      <title>Ai2、Molmo 3のポインティング・セグメンテーション機能をvLLMへ移植する技術詳細を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583218296256340118</link>
-      <guid isPermaLink="false">afnjp-1583218296256340118</guid>
-      <pubDate>Thu, 17 Dec 2026 20:24:16 GMT</pubDate>
-      <category>その他</category>
-      <description>アレン人工知能研究所（Ai2）は2026年12月17日、同社の視覚言語モデル（VLM）「Molmo 3」が備えるアテンションベースのポインティングおよびセグメンテーション機能を、高速推論フレームワーク「vLLM」へプラグインとして移植した技術解説記事を公開し…</description>
-    </item>
-    <item>
-      <title>Google、デスクトップ向けLiteRTに新アクセラレータを追加しGemma 4を高速化</title>
-      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1583217957998166147</link>
-      <guid isPermaLink="false">afnjp-1583217957998166147</guid>
-      <pubDate>Thu, 17 Dec 2026 20:22:55 GMT</pubDate>
-      <category>google</category>
-      <description>Googleは2026年12月17日、オンデバイス推論ランタイム「LiteRT」のデスクトップ向け拡張を発表しました。NVIDIA、Apple、Intelの専用バックエンドに対応し、コードの書き換えなしでオープンモデル「Gemma 4」を最大1.6倍高速かつ…</description>
-    </item>
-    <item>
-      <title>IBM、フロンティアモデルを補完する「Granite Switch 4.1.2」を公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1583217754779943114</link>
-      <guid isPermaLink="false">afnjp-1583217754779943114</guid>
-      <pubDate>Thu, 17 Dec 2026 20:22:07 GMT</pubDate>
-      <category>その他</category>
-      <description>IBMのGraniteチームは2026年12月17日、モジュラー型AIモデル群の最新アップデート「Granite Switch 4.1.2」を公開しました。本リリースでは、意思決定を担う「Decisionアダプタ」の性能を大幅に引き上げたほか、クローズドな大…</description>
-    </item>
-    <item>
-      <title>Anthropic、Claude搭載製品向けに「EFS ZDR」をパブリックベータ公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1417082857444085780/threads/1583217562769170453</link>
-      <guid isPermaLink="false">afnjp-1583217562769170453</guid>
-      <pubDate>Thu, 17 Dec 2026 20:21:21 GMT</pubDate>
-      <category>anthropic</category>
-      <description>Anthropicは2026年12月17日、Claude Platform上で製品を構築する企業向けに、ゼロデータ保持（ZDR）と高度な安全性監視を両立する「Enterprise Frontier Safeguards（EFS）」の顧客向け提供をパブリックベ…</description>
     </item>
   </channel>
 </rss>
