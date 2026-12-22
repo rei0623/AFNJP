@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:51:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:04:05 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>テンセントが3D世界生成モデル「Hy World 3」を公開、8K再構成とエージェント編集に対応</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1584934557965361253</link>
+      <guid isPermaLink="false">afnjp-1584934557965361253</guid>
+      <pubDate>Tue, 22 Dec 2026 14:04:05 GMT</pubDate>
+      <category>その他</category>
+      <description>テンセントのHunyuan 3Dチームは、テキストや画像から探索可能な3D空間を生成する最新モデル「Hy World 3」を公開しました。8K解像度のパノラマ生成と3D再構成、さらにAIエージェントによるシーン編集を統合した点が特徴です。ゲーム開発などの実務…</description>
+    </item>
     <item>
       <title>Anthropic、Claude Opus 5.6とSonnet 5.6を発表：価格据え置きで空間認識とコーディング性能を大幅刷新</title>
       <link>https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1584765385511674039</link>
@@ -94,14 +102,6 @@
       <pubDate>Fri, 18 Dec 2026 05:19:51 GMT</pubDate>
       <category>eleven-labs</category>
       <description>ElevenLabsは2026年12月17日、同社のクリエイティブプラットフォーム「ElevenCreative」において、新機能「Apps」の提供開始を発表しました。Appsは、動画や画像、音声を組み合わせたクリエイティブな制作ワークフローを、チーム内の誰…</description>
-    </item>
-    <item>
-      <title>デジタル庁、「AI駆動開発実践ガイドブック（DS-930）」を公表</title>
-      <link>https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1583220743083135028</link>
-      <guid isPermaLink="false">afnjp-1583220743083135028</guid>
-      <pubDate>Thu, 17 Dec 2026 20:33:59 GMT</pubDate>
-      <category>日本国内</category>
-      <description>デジタル庁は2026年12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック（DS-930）」を、デジタル社会推進標準ガイドライン群の一つとして公表しました。開発作業の多くをAIに担わせつつ、判断と責任は人間が負う原則…</description>
     </item>
   </channel>
 </rss>
