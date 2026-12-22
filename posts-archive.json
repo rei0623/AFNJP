@@ -1,9 +1,59 @@
 {
-  "generated_at": "2026-12-22T02:17:37.298Z",
+  "generated_at": "2026-12-22T03:17:37.549Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 730,
+  "count": 732,
   "posts": [
+    {
+      "id": "1584765385511674039",
+      "title": "Anthropic、Claude Opus 5.6とSonnet 5.6を発表：価格据え置きで空間認識とコーディング性能を大幅刷新",
+      "channel": "claude",
+      "category": "Anthropic",
+      "date": "2026-12-22T02:51:51.423Z",
+      "excerpt": "2026年12月21日、Anthropicは新モデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表しました。コーディング、分析、デザインの各能力を前世代から大幅に向上させつつ、トークン単価を据え置いています。無料プランの…",
+      "lead": "2026年12月21日、Anthropicは新モデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表しました。コーディング、分析、デザインの各能力を前世代から大幅に向上させつつ、トークン単価を据え置いています。無料プランの標準モデルもSonnet 5.6へ刷新されました。",
+      "headings": [
+        "空間認識の飛躍と実務タスクの進化",
+        "主要ベンチマークとコスト効率",
+        "提供拡大と厳格なセーフガード",
+        "今後の展望"
+      ],
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source_urls": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ],
+      "source_label": "anthropic.com",
+      "cover": "assets/posts/1584765385511674039.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1584765385511674039",
+      "first_seen": "2026-12-22T02:51:51.423Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1584765285875974224",
+      "title": "Moonshot AI、初の高速モデル「Kimi K3.2 Flash」を発表",
+      "channel": "kimi",
+      "category": "その他",
+      "date": "2026-12-22T02:51:27.668Z",
+      "excerpt": "Moonshot AIは、日常業務での速度とコスト効率を重視した初のFlashモデル「Kimi K3.2 Flash」を発表しました。100万トークンのコンテキストウィンドウと画像・動画のネイティブ入力に対応し、すでにKimi各製品で提供が始まっています。A…",
+      "lead": "Moonshot AIは、日常業務での速度とコスト効率を重視した初のFlashモデル「Kimi K3.2 Flash」を発表しました。100万トークンのコンテキストウィンドウと画像・動画のネイティブ入力に対応し、すでにKimi各製品で提供が始まっています。API提供とモデルウェイトの公開は今後数週間以内に予定されています。",
+      "headings": [
+        "技術的詳細とチップ最適化",
+        "背景とモデル群における位置づけ",
+        "実用ユースケースと導入上の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source_urls": [
+        "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      ],
+      "source_label": "kimi.ai",
+      "cover": "assets/posts/1584765285875974224.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1417459869341978704/threads/1584765285875974224",
+      "first_seen": "2026-12-22T02:51:27.668Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1584688931415396464",
       "title": "Anthropic、対話で3Dモデルを設計・検証できる「Claude 3D Builds」をベータ公開",
