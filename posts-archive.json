@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-22T21:17:36.840Z",
+  "generated_at": "2026-12-22T22:17:37.230Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 733,
+  "count": 734,
   "posts": [
+    {
+      "id": "1585057055897555185",
+      "title": "OpenAI、GPT-6.3 Astra搭載の金融向けChatGPTを刷新",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-22T22:10:51.062Z",
+      "excerpt": "OpenAIは2026年12月22日、金融機関向け「ChatGPT for Financial Services」の大型アップデートを発表しました。今月初めに公開された「GPT-6.3 Astra」を基盤に、金融特有の推論能力と新検索インデックスを統合し、企…",
+      "lead": "OpenAIは2026年12月22日、金融機関向け「ChatGPT for Financial Services」の大型アップデートを発表しました。今月初めに公開された「GPT-6.3 Astra」を基盤に、金融特有の推論能力と新検索インデックスを統合し、企業スクリーニングやOffice連携、外部データ接続機能を拡充しています。",
+      "headings": [
+        "金融推論の強化と新検索インデックス",
+        "業務ツールとデータ連携の拡充",
+        "ガバナンス設計と業界への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "source_urls": [
+        "https://openai.com/index/chatgpt-financial-services-updates/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1585057055897555185.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1585057055897555185",
+      "first_seen": "2026-12-22T22:10:51.062Z",
+      "kind": "feature",
+      "kind_confidence": 0.97
+    },
     {
       "id": "1584934557965361253",
       "title": "テンセントが3D世界生成モデル「Hy World 3」を公開、8K再構成とエージェント編集に対応",

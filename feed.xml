@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:04:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:10:51 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI、GPT-6.3 Astra搭載の金融向けChatGPTを刷新</title>
+      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1585057055897555185</link>
+      <guid isPermaLink="false">afnjp-1585057055897555185</guid>
+      <pubDate>Tue, 22 Dec 2026 22:10:51 GMT</pubDate>
+      <category>open-ai</category>
+      <description>OpenAIは2026年12月22日、金融機関向け「ChatGPT for Financial Services」の大型アップデートを発表しました。今月初めに公開された「GPT-6.3 Astra」を基盤に、金融特有の推論能力と新検索インデックスを統合し、企…</description>
+    </item>
     <item>
       <title>テンセントが3D世界生成モデル「Hy World 3」を公開、8K再構成とエージェント編集に対応</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1584934557965361253</link>
@@ -94,14 +102,6 @@
       <pubDate>Fri, 18 Dec 2026 16:37:27 GMT</pubDate>
       <category>chatgpt</category>
       <description>OpenAIは2026年12月18日、全二重ビデオにネイティブ対応した新しい音声モデル「GPT-Live-1.2」を発表しました。カメラ映像やスマートフォンの画面共有を通じ、「聞く・話す・見る」をリアルタイムで同時処理できる点が特徴です。ChatGPTの有料…</description>
-    </item>
-    <item>
-      <title>ElevenLabs、制作フローをツール化する新機能「Apps」をElevenCreativeに導入</title>
-      <link>https://discord.com/channels/1415350002255007784/1441006356399259719/threads/1583353079334445106</link>
-      <guid isPermaLink="false">afnjp-1583353079334445106</guid>
-      <pubDate>Fri, 18 Dec 2026 05:19:51 GMT</pubDate>
-      <category>eleven-labs</category>
-      <description>ElevenLabsは2026年12月17日、同社のクリエイティブプラットフォーム「ElevenCreative」において、新機能「Apps」の提供開始を発表しました。Appsは、動画や画像、音声を組み合わせたクリエイティブな制作ワークフローを、チーム内の誰…</description>
     </item>
   </channel>
 </rss>
