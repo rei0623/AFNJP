@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-23T21:17:37.037Z",
+  "generated_at": "2026-12-23T22:17:42.507Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1585410606104707294",
+      "title": "OpenAI、コード生成と3Dツール連携で完全編集可能なアニメを制作する「GPT-Ada」をプレビュー公開",
+      "channel": "open-ai",
+      "category": "Open AI",
+      "date": "2026-12-23T21:35:44.000Z",
+      "excerpt": "OpenAIは、最先端のAIモデルを用いて完全編集可能な3Dアニメーションを制作・洗練させる研究プレビュー「Animating worlds」を公開しました。先行アクセスプログラム「OpenAI Voyager」の初期モデルの一つである「GPT-Ada」を活…",
+      "lead": "OpenAIは、最先端のAIモデルを用いて完全編集可能な3Dアニメーションを制作・洗練させる研究プレビュー「Animating worlds」を公開しました。先行アクセスプログラム「OpenAI Voyager」の初期モデルの一つである「GPT-Ada」を活用し、コード記述と専門的な3Dツール操作を通じて、シーンの照明からキャラクターの細かな表情のタイミングまでを自在に制御できる新たな制作手法を示しています。",
+      "headings": [
+        "コードから映像を構築するGPT-Adaの技術的詳細",
+        "対話による反復編集と音響・ゲーム開発への拡張",
+        "制作ワークフローへの影響と現在の位置づけ",
+        "今後の展望"
+      ],
+      "source_url": "https://openai.com/index/animating-worlds/",
+      "source_urls": [
+        "https://openai.com/index/animating-worlds/"
+      ],
+      "source_label": "openai.com",
+      "cover": "assets/posts/1585410606104707294.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1585410606104707294",
+      "first_seen": "2026-12-23T21:35:44.000Z",
+      "kind": "research",
+      "kind_confidence": 0.7
+    },
     {
       "id": "1585057055897555185",
       "title": "OpenAI、GPT-6.3 Astra搭載の金融向けChatGPTを刷新",
@@ -272,30 +297,6 @@
       "first_seen": "2026-12-18T16:38:26.594Z",
       "kind": "model",
       "kind_confidence": 1
-    },
-    {
-      "id": "1583523604430196736",
-      "title": "OpenAI、全二重ビデオ対応の音声モデル「GPT-Live-1.2」を発表",
-      "channel": "chatgpt",
-      "category": "Open AI",
-      "date": "2026-12-18T16:37:27.742Z",
-      "excerpt": "OpenAIは2026年12月18日、全二重ビデオにネイティブ対応した新しい音声モデル「GPT-Live-1.2」を発表しました。カメラ映像やスマートフォンの画面共有を通じ、「聞く・話す・見る」をリアルタイムで同時処理できる点が特徴です。ChatGPTの有料…",
-      "lead": "OpenAIは2026年12月18日、全二重ビデオにネイティブ対応した新しい音声モデル「GPT-Live-1.2」を発表しました。カメラ映像やスマートフォンの画面共有を通じ、「聞く・話す・見る」をリアルタイムで同時処理できる点が特徴です。ChatGPTの有料プランやCodex、dotのデフォルト音声モデルとして展開されるほか、OpenAI APIでも提供されます。",
-      "headings": [
-        "全二重ビデオの仕組みと技術的進化",
-        "提供範囲と実用面への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
-      "source_urls": [
-        "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1583523604430196736.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1583523604430196736",
-      "first_seen": "2026-12-18T16:37:27.742Z",
-      "kind": "model",
-      "kind_confidence": 0.99
     }
   ]
 }
