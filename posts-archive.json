@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-24T15:17:36.558Z",
+  "generated_at": "2026-12-24T16:17:38.102Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 735,
+  "count": 736,
   "posts": [
+    {
+      "id": "1585692801645944993",
+      "title": "テンセント、220B級マルチモーダルMoE「Hy4.1 flash」をオープン公開",
+      "channel": "hunyuan",
+      "category": "その他",
+      "date": "2026-12-24T16:17:04.660Z",
+      "excerpt": "テンセントは、同社史上最もコスト効率に優れたマルチモーダル大規模言語モデル「Hy4.1 flash」およびINT4量子化版「Hy4.1 flash-INT4」をオープンウェイトモデルとして公開しました。総パラメータ数は220B（2,200億）に達しながら、ト…",
+      "lead": "テンセントは、同社史上最もコスト効率に優れたマルチモーダル大規模言語モデル「Hy4.1 flash」およびINT4量子化版「Hy4.1 flash-INT4」をオープンウェイトモデルとして公開しました。総パラメータ数は220B（2,200億）に達しながら、トークンあたりの活性化パラメータ数を約12Bに抑え、最大100万トークンの長文コンテキストと画像入力にネイティブ対応しています。",
+      "headings": [
+        "推論効率と長文処理を支える独自アーキテクチャ",
+        "実務タスクとコンピュータ操作の大幅な強化",
+        "開発者・企業への影響と導入上の注意点"
+      ],
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "source_urls": [
+        "https://huggingface.co/tencent/Hy4.1-flash"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1585692801645944993.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1460898443923820618/threads/1585692801645944993",
+      "first_seen": "2026-12-24T16:17:04.660Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1585410606104707294",
       "title": "OpenAI、コード生成と3Dツール連携で完全編集可能なアニメを制作する「GPT-Ada」をプレビュー公開",

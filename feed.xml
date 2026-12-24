@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:35:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:17:04 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>テンセント、220B級マルチモーダルMoE「Hy4.1 flash」をオープン公開</title>
+      <link>https://discord.com/channels/1415350002255007784/1460898443923820618/threads/1585692801645944993</link>
+      <guid isPermaLink="false">afnjp-1585692801645944993</guid>
+      <pubDate>Thu, 24 Dec 2026 16:17:04 GMT</pubDate>
+      <category>hunyuan</category>
+      <description>テンセントは、同社史上最もコスト効率に優れたマルチモーダル大規模言語モデル「Hy4.1 flash」およびINT4量子化版「Hy4.1 flash-INT4」をオープンウェイトモデルとして公開しました。総パラメータ数は220B（2,200億）に達しながら、ト…</description>
+    </item>
     <item>
       <title>OpenAI、コード生成と3Dツール連携で完全編集可能なアニメを制作する「GPT-Ada」をプレビュー公開</title>
       <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1585410606104707294</link>
@@ -94,14 +102,6 @@
       <pubDate>Fri, 18 Dec 2026 17:46:51 GMT</pubDate>
       <category>open-ai</category>
       <description>OpenAIは2026年12月18日、ChatGPTの回答に動的なユーザーインターフェースを組み込む機能「Intelligent UI」の技術アーキテクチャを解説するエンジニアリング記事を公開しました。テキスト中心だった従来の応答方式を刷新し、新しいレスポン…</description>
-    </item>
-    <item>
-      <title>Google、高負荷ワークフロー向け高速モデル「Gemini Helium」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1583523851273502933</link>
-      <guid isPermaLink="false">afnjp-1583523851273502933</guid>
-      <pubDate>Fri, 18 Dec 2026 16:38:26 GMT</pubDate>
-      <category>gemini</category>
-      <description>2026年12月18日、Googleは速度と効率性を重視した新AIモデル「Gemini Helium」を発表しました。大量のデータ処理、並列サブエージェントの実行、複雑な日常業務での利用を想定しており、従来の「Gemini Hydrogen」を上回る知能と低…</description>
     </item>
   </channel>
 </rss>

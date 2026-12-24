@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-24T15:17:36.567Z",
+  "generated_at": "2026-12-24T16:17:38.108Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1585692801645944993",
+      "title": "テンセント、220B級マルチモーダルMoE「Hy4.1 flash」をオープン公開",
+      "channel": "hunyuan",
+      "category": "その他",
+      "date": "2026-12-24T16:17:04.660Z",
+      "excerpt": "テンセントは、同社史上最もコスト効率に優れたマルチモーダル大規模言語モデル「Hy4.1 flash」およびINT4量子化版「Hy4.1 flash-INT4」をオープンウェイトモデルとして公開しました。総パラメータ数は220B（2,200億）に達しながら、ト…",
+      "lead": "テンセントは、同社史上最もコスト効率に優れたマルチモーダル大規模言語モデル「Hy4.1 flash」およびINT4量子化版「Hy4.1 flash-INT4」をオープンウェイトモデルとして公開しました。総パラメータ数は220B（2,200億）に達しながら、トークンあたりの活性化パラメータ数を約12Bに抑え、最大100万トークンの長文コンテキストと画像入力にネイティブ対応しています。",
+      "headings": [
+        "推論効率と長文処理を支える独自アーキテクチャ",
+        "実務タスクとコンピュータ操作の大幅な強化",
+        "開発者・企業への影響と導入上の注意点"
+      ],
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "source_urls": [
+        "https://huggingface.co/tencent/Hy4.1-flash"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1585692801645944993.webp",
+      "url": "https://discord.com/channels/1415350002255007784/1460898443923820618/threads/1585692801645944993",
+      "first_seen": "2026-12-24T16:17:04.660Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1585410606104707294",
       "title": "OpenAI、コード生成と3Dツール連携で完全編集可能なアニメを制作する「GPT-Ada」をプレビュー公開",
@@ -273,30 +297,6 @@
       "first_seen": "2026-12-18T17:46:51.506Z",
       "kind": "feature",
       "kind_confidence": 0.57
-    },
-    {
-      "id": "1583523851273502933",
-      "title": "Google、高負荷ワークフロー向け高速モデル「Gemini Helium」を発表",
-      "channel": "gemini",
-      "category": "Google",
-      "date": "2026-12-18T16:38:26.594Z",
-      "excerpt": "2026年12月18日、Googleは速度と効率性を重視した新AIモデル「Gemini Helium」を発表しました。大量のデータ処理、並列サブエージェントの実行、複雑な日常業務での利用を想定しており、従来の「Gemini Hydrogen」を上回る知能と低…",
-      "lead": "2026年12月18日、Googleは速度と効率性を重視した新AIモデル「Gemini Helium」を発表しました。大量のデータ処理、並列サブエージェントの実行、複雑な日常業務での利用を想定しており、従来の「Gemini Hydrogen」を上回る知能と低遅延・低コストを両立しています。100万トークンのコンテキストウィンドウを備え、Gemini APIやGoogle AI Studio、Geminiアプリなどで同日より提供が開始されています。",
-      "headings": [
-        "技術的詳細：推論効率と規律あるエージェント実行",
-        "背景と文脈：大規模モデルとの役割分担と実用性",
-        "開発現場と企業への影響・料金体系"
-      ],
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-      ],
-      "source_label": "blog.google",
-      "cover": "assets/posts/1583523851273502933.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353327524253868/threads/1583523851273502933",
-      "first_seen": "2026-12-18T16:38:26.594Z",
-      "kind": "model",
-      "kind_confidence": 1
     }
   ]
 }
