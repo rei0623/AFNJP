@@ -1,0 +1,113 @@
+name: Articles
+
+# #一次情報ウォッチ の新着に ✅ が付いたら記事を書いて #記事下書き に出し、
+# 下書きに ✅（または番号）が付いたら、その部屋のフォーラムへ投稿する。
+# ✅ を付けるのは人なので、承認しなければ何も出ない。
+#
+# 5分ごとの Web watch が終わるたびに動く。Cloudflare Worker の cron を増やさずに済み、
+# デプロイし直さなくても時刻どおりに動く。
+#
+# 前提:
+#   - Secrets に CLAUDE_CODE_OAUTH_TOKEN（claude setup-token で作る）。無ければ記事は書かない
+#   - Discord に「記事下書き」という名前のプライベートチャンネル。無ければ何もしない
+#   足りないものは、手動実行の mode=check で分かる。
+#
+# 工程を3つに分けているのは、秘密を混ぜないため。
+#   外部のページを読む write には Discord のトークンを渡さず、
+#   Discord に書く intake / draft には Claude のトークンを渡さない。
+
+on:
+  workflow_run:
+    workflows: ['Web watch']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '通常は normal。check=設定が足りているかを見る、dry-run=何をするはずかを見る（どちらも Discord には書かない）'
+        type: choice
+        options: [normal, check, dry-run]
+        default: normal
+
+permissions:
+  contents: read
+
+# 重なると同じ記事を2回出しうるので、必ず1つずつ動かす
+concurrency:
+  group: articles
+  cancel-in-progress: false
+
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      count: ${{ steps.flow.outputs.count }}
+      items: ${{ steps.flow.outputs.items }}
+      rooms: ${{ steps.flow.outputs.rooms }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Publish approved drafts and take new requests
+        id: flow
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          # 鍵そのものは渡さず、登録ずみかどうかだけを伝える
+          HAS_WRITER: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+          ARTICLE_APPROVERS: ${{ vars.ARTICLE_APPROVERS }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          case "$MODE" in
+            check)   node scripts/article-flow.mjs --check ;;
+            dry-run) node scripts/article-flow.mjs --intake --dry-run ;;
+            *)       node scripts/article-flow.mjs --intake ;;
+          esac
+
+  write:
+    needs: intake
+    if: needs.intake.outputs.count > 0
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      results: ${{ steps.write.outputs.results }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      # 版は固定する。上げるときは、手元で1本書かせてから
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
+      - name: Write articles
+        id: write
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ARTICLE_MODEL: ${{ vars.ARTICLE_MODEL }}
+          ITEMS: ${{ needs.intake.outputs.items }}
+          ROOMS: ${{ needs.intake.outputs.rooms }}
+        run: node scripts/write-article.mjs
+
+  draft:
+    needs: [intake, write]
+    # write が落ちても動かす。受け付けた新着が、何も言わずに消えないようにするため
+    if: ${{ !cancelled() && needs.intake.outputs.count > 0 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Post drafts to Discord
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          ITEMS: ${{ needs.intake.outputs.items }}
+          RESULTS: ${{ needs.write.outputs.results }}
+        run: node scripts/article-flow.mjs --draft
