@@ -18,6 +18,8 @@ GitHub Pages（main ブランチ直下から配信）
 
 別系統: 5分ごと  web-watch.yml → web-watch.mjs
         各社の公式ブログの新着を Discord #一次情報ウォッチ へ流す
+          └ 終わるたび  articles.yml → article-flow.mjs / write-article.mjs
+            ✅ が付いた新着を記事にして #記事下書き へ。承認されたら部屋へ投稿する
 ```
 
 **時刻どおりに起こしているのは Cloudflare Worker の cron。** GitHub の schedule は混雑すると
@@ -55,7 +57,7 @@ posts/*.html  archive.html  feed.xml  sitemap.xml  search.json
 
 | 置き場所 | 中身 |
 |---|---|
-| GitHub Secrets | `DISCORD_BOT_TOKEN` / `PUSH_SEND_TOKEN` / `TYPESAFE_API_KEY` |
+| GitHub Secrets | `DISCORD_BOT_TOKEN` / `PUSH_SEND_TOKEN` / `TYPESAFE_API_KEY` / `CLAUDE_CODE_OAUTH_TOKEN` |
 | Cloudflare Worker Secrets | `VAPID_PUBLIC_KEY` / `VAPID_PRIVATE_KEY` / `VAPID_SUBJECT` / `SEND_TOKEN` / `GH_DISPATCH_TOKEN` |
 
 `push-config.json` に入れてよいのは **Worker の URL だけ**。鍵は入れない
@@ -64,6 +66,9 @@ posts/*.html  archive.html  feed.xml  sitemap.xml  search.json
 過去に VAPID の公開鍵と秘密鍵を取り違えて登録し、`/key` が秘密鍵を公開した事故がある。
 以後 `/key` は 65バイト・`0x04` 始まりを検証してからでないと値を返さない。
 **公開鍵は87文字で `B` 始まり、秘密鍵は43文字**。
+
+`articles.yml` の3つの工程は、**秘密を混ぜないために分けてある**。外部のページを読む `write` に
+`DISCORD_BOT_TOKEN` を渡さないこと。まとめて1つの job にしないこと。
 
 ### 3. main に直接コミットしない
 
@@ -81,7 +86,8 @@ URL など)は対象外にしている。「一次情報を確認して書く」
 ## 触る前に走らせるもの
 
 ```bash
-npm test                                  # OAuth / VAPID 署名と文字列の切り詰めの検証（14件）
+npm test                                  # 署名・切り詰め・記事の流れの検証（偽の Discord を使う。通信しない）
+node scripts/article-flow.mjs --judge-rooms 200   # 部屋の順位付けを過去の記事で測る（通信しない）
 node scripts/generate-seo.mjs             # 生成物を作り直す。検証を通らなければ何も書かない
 node scripts/web-watch.mjs --dry-run      # 33ソースが実際に取得できるか
 node scripts/web-watch.mjs --volume       # 各ソースが1日何件出しているか
@@ -195,6 +201,15 @@ CSS はキャッシュ優先なので、上げ忘れると**すでにサイト�
 PR #33 で記事一覧に種類バッジを足したとき、これを忘れてバッジの字が折り返した。
 **CSS の変更とセットで必ず上げること。**
 
+**✅ は誰でも付けられる**
+#一次情報ウォッチ は参加者にも見えるので、✅ の有無だけを見ると、誰でも記事を書かせられる。
+`article-flow.mjs` は、印を付けた人がサーバーの所有者か `ARTICLE_APPROVERS` の人かを必ず確かめる。
+Bot が自分で付けた印（選びやすいように先に付けてある）も、承認に数えない。
+
+**記事の投稿に `flags: 4` を付けない**
+参考文献のリンクのプレビューが、そのままサイトのカバー画像になる（`sync-discord.mjs` の `coverUrlOf`）。
+X の下書きと同じつもりで埋め込みを抑制すると、カバーの無い記事になる。
+
 ## 状態の置き場所
 
 **5分ごとに動くものはリポジトリにコミットしない。** 履歴が使い物にならなくなる。
@@ -202,6 +217,7 @@ PR #33 で記事一覧に種類バッジを足したとき、これを忘れて�
 | 何 | どこ |
 |---|---|
 | web-watch の既読URL・🔴のまま残っている投稿 | Cloudflare KV (`/watch/state`) |
+| 記事の受け付け・下書き・投稿ずみ | Discord のメッセージに付けた Bot の印と、#記事下書き の操作盤 |
 | プッシュ購読者 | Cloudflare KV |
 | 通知ずみ記事ID・X下書きの記録 | リポジトリ (毎時なので許容) |
 
