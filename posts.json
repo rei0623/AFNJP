@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-25T06:17:36.242Z",
+  "generated_at": "2026-12-25T07:17:40.353Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1585912074121510943",
+      "title": "NII、「LLM-jp-4.2 8B」を公開 総合スコアは前世代から約12ポイント向上",
+      "channel": "日本国内",
+      "category": "日本国内",
+      "date": "2026-12-25T06:48:23.292Z",
+      "excerpt": "国立情報学研究所（NII）の大規模言語モデル研究開発センター（LLMC）は2026年12月25日、推論型の大規模言語モデル「llm-jp-4.2-8b-thinking」を公開しました。5分野の総合スコアは67.14で、前世代の8Bモデルの55.45から大き…",
+      "lead": "国立情報学研究所（NII）の大規模言語モデル研究開発センター（LLMC）は2026年12月25日、推論型の大規模言語モデル「llm-jp-4.2-8b-thinking」を公開しました。5分野の総合スコアは67.14で、前世代の8Bモデルの55.45から大きく伸び、前世代の33Bモデルも約2.0ポイント上回ったと報告されています。",
+      "headings": [
+        "モデル本体に加え、学習データも公開",
+        "性能向上を支えた事後学習",
+        "Qwen3.5-9Bとほぼ同水準、分野別には課題も",
+        "「自分はOpenAI製」という誤認を抑制",
+        "開発者・企業への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
+      "source_urls": [
+        "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/"
+      ],
+      "source_label": "llmc.nii.ac.jp",
+      "url": "https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1585912074121510943",
+      "first_seen": "2026-12-25T06:48:23.292Z",
+      "kind": "model",
+      "kind_confidence": 0.98
+    },
     {
       "id": "1585694966644998296",
       "title": "Sakana AI、漢字の誤読を減らす日本語音声合成「longtail-tts」を公開 未出現語の正答率は42%から92%に",
@@ -275,30 +301,6 @@
       "first_seen": "2026-12-21T21:43:53.951Z",
       "kind": "feature",
       "kind_confidence": 1
-    },
-    {
-      "id": "1584594965714173992",
-      "title": "OpenAI、企業・研究機関向け新プログラム「Voyager」と新モデル「GPT-Ada」を発表",
-      "channel": "open-ai",
-      "category": "Open AI",
-      "date": "2026-12-21T15:34:40.177Z",
-      "excerpt": "OpenAIは、企業や研究機関をAIの最前線へとつなぐ新プログラム「OpenAI Voyager」を発表しました。パートナーが最重要プロジェクトで革新的な成果を達成できるよう、最先端のAI機能へのアクセスと共同開発を提供する取り組みです。最初に提供されるモデ…",
-      "lead": "OpenAIは、企業や研究機関をAIの最前線へとつなぐ新プログラム「OpenAI Voyager」を発表しました。パートナーが最重要プロジェクトで革新的な成果を達成できるよう、最先端のAI機能へのアクセスと共同開発を提供する取り組みです。最初に提供されるモデル「GPT-Ada」は、半導体設計やGPUカーネル最適化、3D制作などの高度な専門領域において、従来の限界を大きく超える性能を示しています。",
-      "headings": [
-        "OpenAI Voyagerと「GPT-Ada」の概要",
-        "技術的詳細：半導体設計・カーネル最適化・3D制作での飛躍",
-        "企業・業界への影響と課題"
-      ],
-      "source_url": "https://openai.com/ja-JP/index/voyager/",
-      "source_urls": [
-        "https://openai.com/ja-JP/index/voyager/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1584594965714173992.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1584594965714173992",
-      "first_seen": "2026-12-21T15:34:40.177Z",
-      "kind": "model",
-      "kind_confidence": 0.87
     }
   ]
 }

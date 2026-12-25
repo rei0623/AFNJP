@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:25:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:48:23 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NII、「LLM-jp-4.2 8B」を公開 総合スコアは前世代から約12ポイント向上</title>
+      <link>https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1585912074121510943</link>
+      <guid isPermaLink="false">afnjp-1585912074121510943</guid>
+      <pubDate>Fri, 25 Dec 2026 06:48:23 GMT</pubDate>
+      <category>日本国内</category>
+      <description>国立情報学研究所（NII）の大規模言語モデル研究開発センター（LLMC）は2026年12月25日、推論型の大規模言語モデル「llm-jp-4.2-8b-thinking」を公開しました。5分野の総合スコアは67.14で、前世代の8Bモデルの55.45から大き…</description>
+    </item>
     <item>
       <title>Sakana AI、漢字の誤読を減らす日本語音声合成「longtail-tts」を公開 未出現語の正答率は42%から92%に</title>
       <link>https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1585694966644998296</link>
@@ -94,14 +102,6 @@
       <pubDate>Mon, 21 Dec 2026 21:43:53 GMT</pubDate>
       <category>google</category>
       <description>Googleは2026年12月21日、Google Analyticsの対話型AI機能「Ask Advisor」にGoogle Trendsの検索関心度（Search interest）指標を直接統合したと発表しました。これにより、ウェブサイトのトラフィック…</description>
-    </item>
-    <item>
-      <title>OpenAI、企業・研究機関向け新プログラム「Voyager」と新モデル「GPT-Ada」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1584594965714173992</link>
-      <guid isPermaLink="false">afnjp-1584594965714173992</guid>
-      <pubDate>Mon, 21 Dec 2026 15:34:40 GMT</pubDate>
-      <category>open-ai</category>
-      <description>OpenAIは、企業や研究機関をAIの最前線へとつなぐ新プログラム「OpenAI Voyager」を発表しました。パートナーが最重要プロジェクトで革新的な成果を達成できるよう、最先端のAI機能へのアクセスと共同開発を提供する取り組みです。最初に提供されるモデ…</description>
     </item>
   </channel>
 </rss>
