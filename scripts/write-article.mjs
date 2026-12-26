@@ -26,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
 
 import { ARTICLE_LIMIT, contentOf, dropOutlook, hostOf, problemsOf, tidy } from './lib/article.mjs';
-import { rankRooms, roomHistory, similarPosts } from './lib/rooms.mjs';
+import { rankRooms, roomHistory, similarPosts, withRoomsNow } from './lib/rooms.mjs';
 import { readRun } from './lib/claude-run.mjs';
 import { seal } from './lib/seal.mjs';
 
@@ -46,7 +46,7 @@ seal('', env.SEAL_KEY);
 const items = JSON.parse(env.ITEMS || '[]');
 const rooms = JSON.parse(env.ROOMS || '[]');
 const names = rooms.map(r => r.name);
-const posts = JSON.parse(await readFile(resolve(ROOT, 'posts-archive.json'), 'utf8')).posts || [];
+const posts = withRoomsNow(JSON.parse(await readFile(resolve(ROOT, 'posts-archive.json'), 'utf8')).posts || [], names);
 
 const SCHEMA = {
     type: 'object',

@@ -17,6 +17,32 @@ import { hostOf } from './article.mjs';
 /** 似ている記事を何件見るか */
 const NEIGHBORS = 12;
 
+/**
+ * 部屋をしまったり改名したりしたあとの行き先。
+ * 過去の記事は元の部屋の名前のまま残るので、そのままでは「この話題はどこへ入れるか」を覚えていられない。
+ * 元の部屋が一覧にあるあいだは効かない（＝Discord 側を変えるまで、選び方は今までと同じ）。
+ */
+export const MOVED = {
+    alibaba: 'qwen', 'qwen-code': 'qwen',
+    stitch: 'google-labs', jules: 'antigravity', geminicli: 'antigravity', firebase: 'google-ai-studio',
+    cursor: 'grok-build', 'grok-code': 'grok-build',
+    kiro: 'その他', manus: 'その他', 'open-claw': 'その他',
+};
+
+/** その名前の部屋に入れる記事が、いま入る部屋 */
+function roomNow(name, names) {
+    return !names.has(name) && Object.hasOwn(MOVED, name) && names.has(MOVED[name]) ? MOVED[name] : name;
+}
+
+/** 過去の記事を、いまの部屋に入っていたものとして読み替える */
+export function withRoomsNow(posts, roomNames) {
+    const names = new Set(roomNames);
+    return posts.map(p => {
+        const channel = roomNow(p.channel, names);
+        return channel === p.channel ? p : { ...p, channel };
+    });
+}
+
 /** 比較用に語へ割る。英数字は語単位、かな漢字は2文字ずつ */
 export function tokens(s = '') {
     const t = String(s).toLowerCase();
@@ -35,7 +61,7 @@ const squash = s => String(s).toLowerCase().replace(/[\s\-_]/g, '');
  */
 export function rankRooms({ url, title }, posts, roomNames) {
     const names = new Set(roomNames);
-    const known = posts.filter(p => names.has(p.channel));
+    const known = withRoomsNow(posts, names).filter(p => names.has(p.channel));
     const score = new Map(roomNames.map(n => [n, 0]));
     const add = (n, v) => score.set(n, (score.get(n) || 0) + v);
 
@@ -63,6 +89,11 @@ export function rankRooms({ url, title }, posts, roomNames) {
     // 3. 部屋の名前が題名にある。長い名前ほど具体的なので強い（gemini より gemini-notebook）
     const flat = squash(title);
     for (const n of roomNames) if (squash(n).length >= 3 && flat.includes(squash(n))) add(n, 0.25 + squash(n).length * 0.03);
+    //    しまった部屋・改名前の部屋の名前なら、行き先の部屋に足す（「その他」は受け皿なので足さない）
+    for (const old of Object.keys(MOVED)) {
+        const to = roomNow(old, names);
+        if (to !== old && to !== 'その他' && flat.includes(squash(old))) add(to, 0.25 + squash(old).length * 0.03);
+    }
 
     return [...score].filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1])
         .map(([name, s]) => ({ name, score: Number(s.toFixed(3)) }));

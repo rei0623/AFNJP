@@ -39,10 +39,10 @@ const COVER_DIR = resolve(ROOT, 'assets', 'posts');
 const TOKEN = process.env.DISCORD_BOT_TOKEN;
 const GUILD_ID = process.env.DISCORD_GUILD_ID || '1415350002255007784';
 
-/** サイトに出さないカテゴリ（運営専用など） */
-const PRIVATE_CATEGORIES = [/運営/];
+/** サイトに出さないカテゴリ（運営専用と、使わなくなった部屋をしまう「保管庫」） */
+const PRIVATE_CATEGORIES = [/運営/, /保管庫/];
 /** 記事フィードに載せるのは、この一覧に入っていないカテゴリのフォーラム */
-const NON_ARTICLE_CATEGORIES = [/運営/, /Welcome/i, /コミュニティ/, /デイリーレポート/];
+const NON_ARTICLE_CATEGORIES = [/運営/, /保管庫/, /Welcome/i, /コミュニティ/, /デイリーレポート/];
 
 /** posts.json（トップの「最近の記事」）に載せる件数 */
 const MAX_POSTS = 12;
