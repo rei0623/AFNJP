@@ -96,7 +96,7 @@ URL など)は対象外にしている。「一次情報を確認して書く」
 npm test                                  # 署名・切り詰め・記事の流れの検証（偽の Discord を使う。通信しない）
 node scripts/article-flow.mjs --judge-rooms 200   # 部屋の順位付けを過去の記事で測る（通信しない）
 node scripts/generate-seo.mjs             # 生成物を作り直す。検証を通らなければ何も書かない
-node scripts/web-watch.mjs --dry-run      # 33ソースが実際に取得できるか
+node scripts/web-watch.mjs --dry-run      # 全ソースが実際に取得できるか
 node scripts/web-watch.mjs --volume       # 各ソースが1日何件出しているか
 ```
 
@@ -254,8 +254,9 @@ X API は2026年2月に無料枠を廃止し、**URL付き投稿が $0.200/件**
 
 ## 埋まっていない穴
 
-- **中国勢と日本国内が弱い。** z.ai / DeepSeek / Sakana AI / Moonshot は RSS も
-  sitemap のブログ区画も見つかっていない。HTML を直接読むアダプタが要る
+- **日本国内が弱い。** Sakana AI などを監視していない。
+  中国勢は、DeepSeek と MiniMax は公式サイトの sitemap、DeepSeek・Moonshot・Z.ai・Tencent・MiniMax・Qwen は
+  Hugging Face の公式アカウントで拾う。重みを公開しない発表(API だけのモデルなど)は、Moonshot・Z.ai・Tencent では拾えない
 - **Meta AI 本体** (`ai.meta.com`) にフィードが無い。`about.fb.com/news` で代替しているが
   AI 以外の記事も混ざる
 - ~~**記事化ずみの判定が甘い。**~~ 対処ずみ。2段構えにした。
