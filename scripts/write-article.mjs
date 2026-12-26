@@ -29,6 +29,7 @@ import { ARTICLE_LIMIT, contentOf, dropOutlook, hostOf, problemsOf, tidy } from 
 import { rankRooms, roomHistory, similarPosts, withRoomsNow } from './lib/rooms.mjs';
 import { readRun } from './lib/claude-run.mjs';
 import { seal } from './lib/seal.mjs';
+import { CONFIDENCE, isLeakUrl, withConfidence } from './lib/leak.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const env = process.env;
@@ -60,6 +61,14 @@ const SCHEMA = {
     additionalProperties: false,
 };
 
+/** リークの記事だけ、確度も答えさせる */
+const LEAK_SCHEMA = {
+    ...SCHEMA,
+    properties: { ...SCHEMA.properties, confidence: { type: 'string', enum: Object.keys(CONFIDENCE) } },
+    required: [...SCHEMA.required, 'confidence'],
+};
+const LEAK_RULES = await readFile(resolve(ROOT, 'prompts/leak.md'), 'utf8');
+
 function promptFor(item, redo) {
     const past = roomHistory(item.url, posts).slice(0, 5).map(h => `${h.name} ${h.n}本`).join('、') || 'なし';
     const ranked = rankRooms(item, posts, names).slice(0, 5).map(r => r.name).join('、') || 'なし';
@@ -73,6 +82,7 @@ function promptFor(item, redo) {
         `このサイトの発表が過去に入った部屋: ${past}`,
         `過去の記事から見た順位: ${ranked}`,
         '似た過去の記事と部屋:', near,
+        ...(isLeakUrl(item.url) ? ['', LEAK_RULES.trim()] : []),
         ...(redo ? ['', '## 書き直し', '前に書いた記事には次の問題がありました。直して、もう一度全体を書いてください。',
             ...redo.problems.map(p => `- ${p}`), '', '前の記事:', JSON.stringify({ title: redo.title, body: redo.body })] : []),
     ].join('\n');
@@ -85,7 +95,7 @@ async function run(prompt, url) {
     const args = [
         '-p', '--output-format', 'stream-json', '--verbose',
         '--system-prompt-file', resolve(ROOT, 'prompts/article.md'),
-        '--json-schema', JSON.stringify(SCHEMA),
+        '--json-schema', JSON.stringify(isLeakUrl(url) ? LEAK_SCHEMA : SCHEMA),
         '--tools', 'WebFetch,WebSearch',
         '--allowedTools', `WebFetch(domain:${bare})`, `WebFetch(domain:www.${bare})`, `WebFetch(domain:${host})`, 'WebSearch',
         '--permission-mode', 'dontAsk',
@@ -122,6 +132,7 @@ async function write(item) {
         if (r.reason) return { watchId: item.watchId, ok: false, reason: r.reason };
 
         let article = tidy(r.answer);
+        if (isLeakUrl(item.url)) article.body = withConfidence(article.body, r.answer.confidence);
         // 2000字を超えたら、まず「今後の展望」だけを消してみる。それで収まらなければ少し短く書き直す
         const tooLong = contentOf(article.body, item.url).length > ARTICLE_LIMIT;
         const dropped = dropOutlook(article, item.url);

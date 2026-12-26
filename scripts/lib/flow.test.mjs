@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 import { createDiscord } from './discord.mjs';
 import { sealingKey, unseal } from './seal.mjs';
+import { withConfidence } from './leak.mjs';
 import { openGuild, draftRoomProblem, collect, postDrafts, publish, inspect } from './flow.mjs';
 
 /*
@@ -15,13 +16,13 @@ import { openGuild, draftRoomProblem, collect, postDrafts, publish, inspect } fr
  * ネットワークには一切出ない（知らない宛先は例外になる）。
  */
 const GUILD = '1', BOT = '900', OWNER = '800', STRANGER = '700';
-const WATCH = '20', DRAFT = '21', GEMINI = '30', GOOGLE = '31', OTHER = '32';
+const WATCH = '20', DRAFT = '21', GEMINI = '30', GOOGLE = '31', OTHER = '32', LEAK = '33', LEAK_WATCH = '22';
 const NOW = Date.parse('2026-12-25T12:00:00Z');
 const ALL = String((1n << 6n) | (1n << 10n) | (1n << 11n) | (1n << 14n) | (1n << 16n));
 
-function fakeDiscord({ privateDraft = true, botPerms = ALL, failThread = null } = {}) {
+function fakeDiscord({ privateDraft = true, botPerms = ALL, failThread = null, leak = false } = {}) {
     let next = 5000;
-    const s = { messages: new Map([[WATCH, []], [DRAFT, []]]), threads: [], writes: [], failThread, clock: NOW };
+    const s = { messages: new Map([[WATCH, []], [DRAFT, []], [LEAK_WATCH, []]]), threads: [], writes: [], failThread, clock: NOW };
     const channels = [
         { id: '10', type: 4, name: '===== Google =====' }, { id: '11', type: 4, name: '運営専用' }, { id: '12', type: 4, name: 'その他' },
         { id: WATCH, type: 0, name: '一次情報ウォッチ', parent_id: '11' },
@@ -29,6 +30,8 @@ function fakeDiscord({ privateDraft = true, botPerms = ALL, failThread = null } 
             { id: GUILD, allow: '0', deny: String(1n << 10n) }, { id: BOT, allow: String(1n << 10n), deny: '0' }] : [] },
         { id: GEMINI, type: 15, name: '✨｜gemini', parent_id: '10' }, { id: GOOGLE, type: 15, name: 'google', parent_id: '10' },
         { id: OTHER, type: 15, name: 'その他', parent_id: '12' },
+        ...(leak ? [{ id: LEAK, type: 15, name: 'リーク情報', parent_id: '12' },
+            { id: LEAK_WATCH, type: 0, name: 'リークウォッチ', parent_id: '11', permission_overwrites: [{ id: GUILD, allow: '0', deny: String(1n << 10n) }] }] : []),
     ];
     const find = (c, m) => s.messages.get(c).find(x => x.id === m);
     s.add = (channel, m) => {
@@ -327,10 +330,33 @@ test('dry-run は Discord に何も書かない', async () => {
     assert.equal(d.planned.length, 1);
 });
 
+test('リークの候補は専用の部屋から受け付け、確度の行が付いたものだけをリーク情報の部屋へ出す', async () => {
+    const url = 'https://www.testingcatalog.com/openai-prepares-x/';
+    const s = fakeDiscord({ leak: true });
+    const w = s.add(LEAK_WATCH, { embeds: [{ url, title: 'OpenAI prepares X', description: '🗣' }] });
+    const other = s.add(LEAK_WATCH, { embeds: [{ url: 'https://evil.example/', title: 'x', description: '🗣' }] });
+    for (const m of [w, other]) s.press(LEAK_WATCH, m.id, '✅', OWNER);
+    const { d, g } = await open(s);
+    const items = await collect(d, g, limits);
+    assert.deepEqual(items.map(i => i.url), [url]);
+    assert.deepEqual(await collect(d, g, limits), []);
+
+    await postDrafts(d, g, { items, results: [written(w.id)], posts, ...quiet });
+    assert.match(s.messages.get(DRAFT)[0].embeds[0].description, /確度の行がありません/);
+    await postDrafts(d, g, { items, results: [{ ...written(w.id), body: withConfidence(written(w.id).body, 'mid') }], posts, ...quiet });
+    const [panel, body] = s.messages.get(DRAFT);
+    assert.match(panel.embeds[0].description, new RegExp(`^✅ <#${LEAK}>`, 'm'));
+    assert.ok(body.content.startsWith('**確度 中**'));
+    assert.equal(s.threads.length, 0, '✅ までは公開しない');
+    s.press(DRAFT, panel.id, '✅', OWNER);
+    await publish(d, g, quiet);
+    assert.equal(s.threads[0].parent_id, LEAK);
+});
+
 /* ── 記事を書く側を、偽物の claude で通す ── */
 
 /** drafts を順に返す偽の claude で write-article.mjs を動かし、呼ばれ方と結果を返す */
-async function writeWith(drafts) {
+async function writeWith(drafts, { url = URL_, answer = {} } = {}) {
     const dir = await mkdtemp(join(tmpdir(), 'fake-claude-'));
     const bin = join(dir, 'claude'), seen = join(dir, 'seen.jsonl'), outFile = join(dir, 'out');
     await writeFile(outFile, '');
@@ -340,9 +366,9 @@ const fs = require('fs'); const prompt = fs.readFileSync(0, 'utf8');
 const n = fs.readFileSync(${JSON.stringify(seen)}, 'utf8').split('\\n').length - 1;
 fs.appendFileSync(${JSON.stringify(seen)}, JSON.stringify({ args: process.argv.slice(2), env: Object.keys(process.env), prompt }) + '\\n');
 const p = o => console.log(JSON.stringify(o));
-if (!n) p({ type: 'assistant', message: { content: [{ type: 'tool_use', id: 'a', name: 'WebFetch', input: { url: ${JSON.stringify(URL_)} } }] } });
+if (!n) p({ type: 'assistant', message: { content: [{ type: 'tool_use', id: 'a', name: 'WebFetch', input: { url: ${JSON.stringify(url)} } }] } });
 if (!n) p({ type: 'user', message: { content: [{ type: 'tool_result', tool_use_id: 'a', content: 'ok' }] } });
-p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 'ok', title: 'Google「Gemini 6」を発表', body: ${JSON.stringify(drafts)}[n], rooms: ['gemini', 'google'] } });
+p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 'ok', title: 'Google「Gemini 6」を発表', body: ${JSON.stringify(drafts)}[n], rooms: ['gemini', 'google'], ...${JSON.stringify(answer)} } });
 `);
     await chmod(bin, 0o755);
     let log = '';
@@ -351,7 +377,7 @@ p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 
             env: {
                 PATH: process.env.PATH, HOME: dir, CLAUDE_BIN: bin, GITHUB_OUTPUT: outFile,
                 SEAL_KEY: sealingKey('dummy-bot', '1'), CLAUDE_CODE_OAUTH_TOKEN: 'dummy', DISCORD_BOT_TOKEN: 'must-not-leak', GITHUB_TOKEN: 'must-not-leak',
-                ITEMS: JSON.stringify([{ watchId: '1', url: URL_, title: 'Gemini 6' }]),
+                ITEMS: JSON.stringify([{ watchId: '1', url, title: 'Gemini 6' }]),
                 ROOMS: JSON.stringify([{ name: 'gemini', category: 'Google' }, { name: 'google', category: 'Google' }]),
             },
         });
@@ -390,4 +416,16 @@ test('write-article: 2000字を超えたら、展望を消すか、少し短く�
 
     const c = await writeWith([make(1900, 200), make(1900, 200)]);
     assert.deepEqual([c.result.ok, c.result.reason], [false, 'shape'], '途中で切って出すことはしない');
+});
+
+test('write-article: リークだけに専用の決まりを渡し、確度の行を付ける', async () => {
+    const good = written('1').body;
+    const schemaOf = r => JSON.parse(r.args[r.args.indexOf('--json-schema') + 1]);
+    const a = await writeWith([good], { url: 'https://www.testingcatalog.com/x/', answer: { confidence: 'mid' } });
+    assert.match(a.runs[0].prompt, /正式発表の前の情報/);
+    assert.ok(schemaOf(a.runs[0]).required.includes('confidence'));
+    assert.equal(a.result.body, withConfidence(good, 'mid'));
+    const b = await writeWith([good]);
+    assert.ok(!/正式発表の前の情報/.test(b.runs[0].prompt) && !schemaOf(b.runs[0]).properties.confidence);
+    assert.equal(b.result.body, good);
 });

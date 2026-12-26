@@ -64,3 +64,12 @@ jobs:
             classify) JEV_MAX_CALLS=120 node scripts/web-watch.mjs --classify 20 ;;
             *)       node scripts/web-watch.mjs ;;
           esac
+
+      # 正式発表前の情報（リーク）の候補を、運営だけが見える #リークウォッチ に出す。
+      # その部屋が無いあいだは何もしない。公式の監視が失敗しても動かし、こちらの失敗で全体を赤くしない。
+      - name: Watch leaks
+        if: ${{ !cancelled() && (inputs.mode == 'normal' || inputs.mode == '' || inputs.mode == null) }}
+        continue-on-error: true
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+        run: node scripts/leak-watch.mjs
