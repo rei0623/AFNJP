@@ -35,6 +35,7 @@ scripts/
   write-article.mjs   URL を読んで記事を書く(Claude Code を画面なしで動かす)
   arena-watch.mjs     Arena のランキングの更新を arena-ai の部屋に載せる
   lib/oauth1.mjs      X 投稿に使う OAuth 1.0a 署名(node:crypto のみ)
+  lib/hf.mjs          Hugging Face の新しいモデルを新着の形にする
   lib/jev.mjs         Jev(判断だけを返すモデル)への薄いラッパ。鍵が無ければ何もしない
   lib/text.mjs        文を途中で切らずに切り詰める処理
   lib/flow.mjs        記事の受け付け・下書き・投稿の本体(流れと歯止めの説明もここ)
@@ -119,6 +120,7 @@ GitHub Pages (main ブランチ) ── HTML に記事が入った状態で配�
 GitHub Actions(5分ごと) ─ scripts/web-watch.mjs
    ├ rss     … フィードがある会社。タイトルと日付がそのまま取れる
    ├ sitemap … フィードが無い会社。新しく現れた URL を検出しタイトルを取りに行く
+   ├ hf      … Hugging Face の公式アカウントが公開した新しいモデル(中国勢など)
    ├ 既読URLは Cloudflare KV に保存(リポジトリにはコミットしない)
    └ 新着 → AI 関連度による除外判定(一部の監視先のみ) → Discord へ投稿
 ```
@@ -171,6 +173,8 @@ AI 関連度が低くても重要度が1.9/4以上なら除外しません。`mi
 node scripts/web-watch.mjs --dry-run   # 各ソースが実際に取れるかを確認する
 node scripts/web-watch.mjs --volume    # 各ソースが1日何件出しているかを見る
 ```
+
+`hf` は、同じモデルの軽量版(FP8・GGUF など)を拾わず、同じ回に見つかったサイズちがいは「ほか2件」のように1件にまとめます(`scripts/lib/hf.mjs`)。
 
 監視先を足したら、必ず `--dry-run` を通してから入れてください。サイト側の作りが変わると黙って0件になります。
 
