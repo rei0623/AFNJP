@@ -6,7 +6,7 @@ import {
     articleRooms, chosenRoom, clean, contentOf, decideRooms, draftPanel, dropOutlook, isDraftRoom, problemsOf,
     readPanel, roomInReply, tidy, NON_ARTICLE_CATEGORIES, PRIVATE_CATEGORIES,
 } from './article.mjs';
-import { rankRooms } from './rooms.mjs';
+import { MOVED, rankRooms, withRoomsNow } from './rooms.mjs';
 import { readRun } from './claude-run.mjs';
 
 const URL_ = 'https://example.com/news/new-model';
@@ -145,4 +145,25 @@ test('枠切れ・サインインの失敗・途中で止まったことを見�
     assert.equal(fail('Authentication error'), 'auth');
     assert.equal(fail('something else'), 'error');
     assert.equal(readRun('', URL_).reason, 'error');
+});
+
+test('保管庫へ移した部屋は、投稿先の候補から外れる', () => {
+    const rooms = articleRooms([
+        { id: '1', type: 4, name: '====== 📦 保管庫 ======' }, { id: '2', type: 4, name: 'Google' },
+        { id: '10', type: 15, name: 'jules', parent_id: '1' }, { id: '11', type: 15, name: 'antigravity', parent_id: '2' },
+    ]);
+    assert.deepEqual(rooms.map(r => r.name), ['antigravity']);
+});
+
+test('部屋をしまったり改名したりしても、過去の記事の入れ先を覚えている', () => {
+    const posts = [1, 2, 3].map(i => ({ title: `Cursor、新機能${i}を公開`, channel: 'cursor', source_url: `https://cursor.com/blog/${i}` }));
+    const item = { url: 'https://cursor.com/blog/9', title: 'Cursor、エージェント画面を刷新' };
+    const names = to => ['grok', 'その他', to];
+    assert.equal(rankRooms(item, posts, names('cursor'))[0].name, 'cursor', '改名するまでは今までと同じ');
+    assert.equal(rankRooms(item, posts, names('grok-build'))[0].name, 'grok-build');
+    assert.equal(withRoomsNow(posts, names('cursor'))[0], posts[0]);
+    assert.equal(posts[0].channel, 'cursor', '元の記事は書き換えない');
+    // 行き先の無い部屋名（下の一覧に無いもの）を MOVED に書いていないか
+    const kept = ['qwen', 'google-labs', 'antigravity', 'google-ai-studio', 'grok-build', 'その他'];
+    for (const to of Object.values(MOVED)) assert.ok(kept.includes(to), to);
 });

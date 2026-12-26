@@ -33,8 +33,8 @@ export const picksFor = sure => [sure ? APPROVE : FIRST, SECOND, THIRD];
  * 記事の部屋かどうかの線引き。sync-discord.mjs の同名の定数と同じ内容にしておくこと。
  * ずれると「投稿したのにサイトに載らない部屋」ができる（article.test.mjs で一致を見ている）。
  */
-export const PRIVATE_CATEGORIES = [/運営/];
-export const NON_ARTICLE_CATEGORIES = [/運営/, /Welcome/i, /コミュニティ/, /デイリーレポート/];
+export const PRIVATE_CATEGORIES = [/運営/, /保管庫/];
+export const NON_ARTICLE_CATEGORIES = [/運営/, /保管庫/, /Welcome/i, /コミュニティ/, /デイリーレポート/];
 const FORUM_TYPES = new Set([15, 16]);
 /** フォーラムの「タグ必須」の印 */
 const REQUIRE_TAG = 1 << 4;
