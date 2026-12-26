@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T16:17:39.342Z",
+  "generated_at": "2026-12-26T17:17:37.497Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 60,
+  "count": 54,
   "previous_count": 60,
   "groups": [
     {
@@ -25,6 +25,7 @@
       "category": "デイリーレポート",
       "channels": [
         "一次情報ウォッチ",
+        "リークウォッチ",
         "ニュースをおさらい！",
         "今週のニュースランキング"
       ]
@@ -41,14 +42,10 @@
       "channels": [
         "google",
         "gemini",
-        "geminicli",
         "antigravity",
-        "jules",
-        "firebase",
         "google-ai-studio",
         "gemini-notebook",
-        "google-labs",
-        "stitch"
+        "google-labs"
       ]
     },
     {
@@ -56,8 +53,7 @@
       "channels": [
         "open-ai",
         "chatgpt",
-        "codex",
-        "sora"
+        "codex"
       ]
     },
     {
@@ -73,7 +69,7 @@
       "channels": [
         "space-x",
         "grok",
-        "grok-code"
+        "grok-build"
       ]
     },
     {
@@ -94,8 +90,7 @@
       "category": "Alibaba",
       "channels": [
         "alibaba",
-        "qwen",
-        "qwen-code"
+        "qwen"
       ]
     },
     {
@@ -111,7 +106,6 @@
         "genspark",
         "perplexity",
         "skywork",
-        "cursor",
         "wind-surf",
         "kiro",
         "qoder",
