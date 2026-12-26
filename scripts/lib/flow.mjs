@@ -26,6 +26,7 @@ import {
 } from './article.mjs';
 import { rankRooms } from './rooms.mjs';
 import { PERM, permissionsIn } from './discord.mjs';
+import { LEAK_ROOM, hasConfidence, isLeakUrl, leakWatchRoom } from './leak.mjs';
 
 const HOUR = 3600 * 1000;
 /** これより古い新着の ✅ は拾わない。導入した日に、昔付けた ✅ の記事が一斉に作られるのを防ぐ */
@@ -63,6 +64,7 @@ export async function openGuild(d, { guildId, watchChannelId, approvers = [] }) 
         approvers: new Set([guild.owner_id, ...approvers]),
         draftRooms: found,
         draftRoom: found.length === 1 ? found[0] : null,
+        leakWatch: leakWatchRoom(channels, guildId), // 無くてもよい。あれば、そこの ✅ も受け付ける
     };
 }
 
@@ -118,14 +120,17 @@ export async function collect(d, g, { perRun, now = Date.now(), log = console.lo
         wanted.push({ channelId: g.draftRoom.id, message: m, item: { watchId: p.watchId, url: p.url, title: p.embed.title, panelId: m.id } });
     }
 
-    for (const m of (await history(d, g.watchChannelId, 2)).reverse()) {
+    const watched = [[g.watchChannelId, () => true]];
+    // リークの部屋で受け付けるのは、決めた情報源のURLだけ
+    if (g.leakWatch.room) watched.push([g.leakWatch.room.id, isLeakUrl]);
+    for (const [channelId, allowed] of watched) for (const m of (await history(d, channelId, 2)).reverse()) {
         const embed = m.embeds?.[0];
-        if (m.author?.id !== g.botId || !/^https:\/\//.test(embed?.url || '')) continue;
+        if (m.author?.id !== g.botId || !/^https:\/\//.test(embed?.url || '') || !allowed(embed.url)) continue;
         if (now - new Date(m.timestamp).getTime() > WATCH_WINDOW) continue;
         if (markedByMe(m, CLAIMED)) continue;
         if ((embed.description || '').startsWith('✅')) continue; // 既に記事がある
-        if (!await approvedWith(d, g, g.watchChannelId, m, APPROVE)) continue;
-        wanted.push({ channelId: g.watchChannelId, message: m, item: { watchId: m.id, url: embed.url, title: embed.title || embed.url } });
+        if (!await approvedWith(d, g, channelId, m, APPROVE)) continue;
+        wanted.push({ channelId, message: m, item: { watchId: m.id, url: embed.url, title: embed.title || embed.url } });
     }
 
     // 書いても出せないなら、受け付けない（書いた記事が行き場を失い、利用枠も無駄になる）
@@ -158,6 +163,8 @@ export async function postDrafts(d, g, { items, results, posts, log = console.lo
         const r = (results || []).find(x => x?.watchId === item.watchId) || { ok: false, reason: 'error' };
         const article = tidy(r);
         const problems = r.ok ? problemsOf(article, item.url) : [];
+        const leak = isLeakUrl(item.url);
+        if (r.ok && leak && !hasConfidence(article.body)) problems.push('確度の行がありません');
 
         if (!r.ok || problems.length) {
             const limit = !r.ok && r.reason === 'limit';
@@ -181,7 +188,8 @@ export async function postDrafts(d, g, { items, results, posts, log = console.lo
         const name = threadNameOf(article.title);
         const content = contentOf(article.body, item.url);
         const ranked = rankRooms({ url: item.url, title: article.title }, posts, names);
-        const { rooms, sure } = decideRooms(r.rooms, ranked, g.rooms);
+        const leakRoom = leak && g.rooms.find(x => x.name === LEAK_ROOM);
+        const { rooms, sure } = leakRoom ? { rooms: [leakRoom], sure: true } : decideRooms(r.rooms, ranked, g.rooms);
 
         // 1通目は本文そのもの。リンクの埋め込みも本番と同じに出るので、カバー画像もここで確かめられる
         const body = await d.send('POST', `/channels/${room}/messages`, {
@@ -311,6 +319,12 @@ export async function inspect(d, g, { hasWriter }) {
         const lack = channel ? await lackingIn(d, g, channel, need) : [];
         if (lack.length) out.push(`#${label} で Bot に足りない権限: ${lack.join('、')}`);
     }
+
+    // リークの部屋は任意。無いだけなら足りない設定とは数えない
+    if (g.leakWatch.room) {
+        const lack = await lackingIn(d, g, g.leakWatch.room, NEED.draft);
+        if (lack.length) out.push(`#リークウォッチ で Bot に足りない権限: ${lack.join('、')}`);
+    } else if (!/がありません$/.test(g.leakWatch.problem)) out.push(g.leakWatch.problem);
 
     // 部屋は40ほどあるので、足りない権限ごとにまとめる
     const byLack = new Map();
