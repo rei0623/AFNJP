@@ -8,10 +8,11 @@
  *   これは「一次情報を確認して書く」という運営方針に沿わせるための線引きで、
  *   sitemap を使う場合も include でブログのパスだけに絞っている。
  *
- * 2つの取り方:
+ * 3つの取り方:
  *   rss     … フィードがある会社。タイトルと日付がそのまま取れる
  *   sitemap … フィードが無い会社。新しく現れた URL を検出し、
  *             そのページを1回だけ取ってタイトルを読む
+ *   hf      … Hugging Face の公式アカウントが公開したモデル（lib/hf.mjs）
  *
  * 状態の置き場所:
  *   5分ごとに動くため、既読URLをリポジトリに置くと履歴が汚れる。
@@ -50,6 +51,7 @@ import { dirname, resolve } from 'node:path';
 
 import * as jev from './lib/jev.mjs';
 import { KINDS, KIND_LABEL } from './lib/kinds.mjs';
+import { apiUrlOf, groupModels, modelsOf } from './lib/hf.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -315,6 +317,13 @@ async function pageInfo(url) {
 
 async function titleOf(url) {
     return (await pageInfo(url)).title;
+}
+
+/** ソースの種類に応じて、いま載っているものを全部取る */
+async function itemsOf(source) {
+    if (source.type === 'rss') return parseFeed(await get(source.url, 'application/rss+xml,application/xml,text/xml'));
+    if (source.type === 'hf') return modelsOf(JSON.parse(await get(apiUrlOf(source.author), 'application/json')), source);
+    return readSitemap(source);
 }
 
 /* ═══════════ 記事化ずみかの判定 ═══════════ */
@@ -808,9 +817,7 @@ if (CLASSIFY) {
     for (const source of sources) {
         let items = [];
         try {
-            items = source.type === 'rss'
-                ? parseFeed(await get(source.url, 'application/rss+xml,application/xml,text/xml'))
-                : await readSitemap(source);
+            items = await itemsOf(source);
         } catch { continue; }
         for (const item of items.slice(0, per)) {
             if (!item.title || !item.summary) {
@@ -855,9 +862,7 @@ if (VOLUME) {
 
     const rows = await Promise.all(sources.map(async source => {
         try {
-            const items = source.type === 'rss'
-                ? parseFeed(await get(source.url, 'application/rss+xml,application/xml,text/xml'))
-                : await readSitemap(source);
+            const items = await itemsOf(source);
             const dated = items.filter(i => i.date && !Number.isNaN(new Date(i.date).getTime()));
             const recent = dated.filter(i => new Date(i.date).getTime() >= since).length;
             return {
@@ -900,6 +905,8 @@ if (VOLUME) {
     show('rss');
     console.log('\n── sitemap（lastmod は一斉更新で動くため、あくまで参考値） ──');
     show('sitemap');
+    console.log('\n── Hugging Face（公開日が取れないので、数えない） ──');
+    show('hf');
 
     console.log(`\n実際に近いのは RSS 側の およそ ${sumRss.toFixed(1)} 件/日。`);
     console.log(`sitemap 側は ${sumSitemap.toFixed(1)} 件/日と出るが、これは水増しされている。`);
@@ -912,9 +919,7 @@ if (PREVIEW) {
     const picks = [];
     for (const source of sources.slice(0, 6)) {
         try {
-            const items = source.type === 'rss'
-                ? parseFeed(await get(source.url, 'application/rss+xml,application/xml,text/xml'))
-                : await readSitemap(source);
+            const items = await itemsOf(source);
             const item = items[0];
             if (!item) continue;
             if (!item.title) item.title = await titleOf(item.url);
@@ -972,9 +977,7 @@ if (DRY) {
     // 各ソースが実際に何件返すかを一覧する。定義の確認用で、投稿も保存もしない。
     const rows = await Promise.all(sources.map(async source => {
         try {
-            const items = source.type === 'rss'
-                ? parseFeed(await get(source.url, 'application/rss+xml,application/xml,text/xml'))
-                : await readSitemap(source);
+            const items = await itemsOf(source);
             return { source, count: items.length, sample: items[0] };
         } catch (e) {
             return { source, count: -1, error: e.message };
@@ -1003,9 +1006,7 @@ let seeded = 0;     // 初回登録したソース数
 await Promise.all(sources.map(async source => {
     let items;
     try {
-        items = source.type === 'rss'
-            ? parseFeed(await get(source.url, 'application/rss+xml,application/xml,text/xml'))
-            : await readSitemap(source);
+        items = await itemsOf(source);
     } catch (e) {
         errors.push(`${source.label}: ${e.message}`);
         return;
@@ -1029,7 +1030,7 @@ await Promise.all(sources.map(async source => {
     const fresh = items.filter(i => !seen.has(i.url));
     if (!fresh.length) return;
 
-    for (const item of fresh) found.push({ item, source });
+    for (const item of source.type === 'hf' ? groupModels(fresh) : fresh) found.push({ item, source });
 
     // ここでは既読にしない。実際に投稿できたものだけを、あとでまとめて既読にする。
     // 先に既読へ入れてしまうと、投稿に失敗したぶんや上限で溢れたぶんが
@@ -1087,7 +1088,7 @@ if (jev.enabled && needJudge.length) {
 const skipped = targets.filter(t => isOffTopic(judged.get(t.item.url), t.source));
 for (const t of skipped) {
     const list = Array.isArray(state[t.source.id]) ? state[t.source.id] : [];
-    state[t.source.id] = [t.item.url, ...list].slice(0, KEEP_PER_SOURCE);
+    state[t.source.id] = [t.item.url, ...(t.item.also || []), ...list].slice(0, KEEP_PER_SOURCE);
 }
 const toPost = targets.filter(t => !skipped.includes(t));
 
@@ -1109,7 +1110,7 @@ try {
 
         // 投稿できたものだけを既読にする。ここで初めて state を更新する
         const list = Array.isArray(state[t.source.id]) ? state[t.source.id] : [];
-        state[t.source.id] = [t.item.url, ...list].slice(0, KEEP_PER_SOURCE);
+        state[t.source.id] = [t.item.url, ...(t.item.also || []), ...list].slice(0, KEEP_PER_SOURCE);
 
         await new Promise(r => setTimeout(r, 700)); // 連投を避ける
     }

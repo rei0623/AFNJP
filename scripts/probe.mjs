@@ -1,5 +1,6 @@
-const UA = 'Mozilla/5.0 (compatible; AFNJP-web-watch/1.0; +https://rei0623.github.io/AFNJP/)';
-const get = async u => { try { const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15000) }); const b = await r.text(); console.log(`\n## ${r.status} ${b.length}B ${r.url}`); return r.ok ? b : null; } catch (e) { console.log(`\n## ERR ${u} ${e.message}`); return null; } };
-const maps = ['https://www.kimi.ai/sitemap.xml', 'https://www.kimi.com/sitemap.xml', 'https://z.ai/sitemap.xml', 'https://api-docs.deepseek.com/sitemap.xml', 'https://www.deepseek.com/sitemap.xml', 'https://www.minimax.io/sitemap.xml', 'https://hy.tencent.ai/sitemap.xml'];
-for (const u of maps) { const b = await get(u); if (!b) continue; const m = [...b.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(x => [x[1].match(/<loc>(.*?)<\/loc>/)?.[1], x[1].match(/<lastmod>(.*?)<\/lastmod>/)?.[1]]); console.log(m.length); for (const [l, d] of m.filter(([l]) => /blog|news|research|tech|updates/i.test(l)).slice(0, 60)) console.log('U|' + l + '|' + d); }
-for (const u of ['https://z.ai/blog', 'https://www.kimi.ai/blog', 'https://www.minimax.io/news', 'https://sakana.ai/feed.xml', 'https://qwenlm.github.io/blog/index.xml']) { const b = await get(u); if (!b) continue; if (/xml$/.test(u)) { console.log([...b.matchAll(/<(?:pubDate|published)>(.*?)<\//g)].slice(0, 5).map(m => m[1])); console.log([...b.matchAll(/<title[^>]*>(.*?)<\/title>/g)].slice(0, 5).map(m => m[1])); } else console.log([...new Set([...b.matchAll(/href="([^"]+)"/g)].map(m => m[1]).filter(h => /blog\/|news\//.test(h)))].slice(0, 15)); }
+import { readFileSync } from 'node:fs'; import { apiUrlOf, modelsOf } from './lib/hf.mjs';
+for (const s of JSON.parse(readFileSync('watch-sources.json')).sources.filter(s => s.type === 'hf')) {
+    const l = await (await fetch(apiUrlOf(s.author))).json(); const ok = new Set(modelsOf(l, s).map(x => x.url));
+    console.log(`\n## ${s.label} ${l.length} → ${ok.size}`);
+    for (const x of l.filter(x => ok.has(`https://huggingface.co/${x.id}`) && x.createdAt > '2026-08-01')) console.log('  ', x.createdAt.slice(0, 10), x.id);
+}
