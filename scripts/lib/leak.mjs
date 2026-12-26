@@ -1,9 +1,12 @@
 /**
- * AFNJP ─ リーク情報の候補を拾い、#リークウォッチ（運営だけが見える部屋）に出す
+ * AFNJP ─ リーク情報の候補を拾い、#リークウォッチ に出す
  *
  * #一次情報ウォッチ は公開済みの公式発表だけを扱う。そこには混ぜず、部屋ごと分けてある。
  * 候補に ✅ が付くと、いつもの流れ（article-flow.mjs）で下書きになり、
- * 人がもう一度 ✅ を付けたときだけリーク情報の部屋に出る。自動では何も公開しない。
+ * 人がもう一度 ✅ を付けたときだけリーク情報の部屋に出る。記事は自動では公開しない。
+ *
+ * 部屋は公開でも非公開でもよい。公開なら、候補の見出しとリンクは確認の前から参加者にも見えるので、
+ * 1件ごとに「未確認」と書く。✅ を数えるのは、どちらでも承認できる人のものだけ（flow.mjs）。
  *
  * 拾うのは TestingCatalog の RSS だけ。未公開ページやアプリの中身を、自分では探しに行かない。
  * 同じサイトは正式発表のニュースも多いので、見出しの言い回しでリークだけに絞る。
@@ -14,13 +17,14 @@
  */
 
 import { clean } from './article.mjs';
-import { PERM } from './discord.mjs';
 
 const SOURCE = { name: 'TestingCatalog', feed: 'https://www.testingcatalog.com/rss/', host: 'testingcatalog.com' };
 const UA = 'Mozilla/5.0 (compatible; AFNJP-web-watch/1.0; +https://rei0623.github.io/AFNJP/)';
 const DAY = 24 * 3600 * 1000;
 /** これより古い記事は拾わない。長く止まっていたあとに、まとめて流れるのを防ぐ */
 const WINDOW = 3 * DAY;
+/** 出したものを確かめるために遡るページ数の上限（1ページ100通） */
+const MAX_PAGES = 20;
 /** 1回の実行で出す上限。溢れたぶんは次の回に出る */
 const MAX_PER_RUN = 5;
 
@@ -89,38 +93,39 @@ export const hasConfidence = body => HEADER.test(body);
 /* ═══════════ 部屋 ═══════════ */
 
 /** #リークウォッチ を名前で探す。使えないときは理由を返す */
-export function leakWatchRoom(channels, guildId) {
+export function leakWatchRoom(channels) {
     const found = channels.filter(c => c.type === 0 && /リーク.?ウォッチ/.test(clean(c.name)));
     if (!found.length) return { room: null, problem: '「リークウォッチ」という名前のテキストチャンネルがありません' };
     if (found.length > 1) return { room: null, problem: '名前に「リークウォッチ」を含むチャンネルが2つ以上あります。1つにしてください' };
-    const everyone = (found[0].permission_overwrites || []).find(o => o.id === guildId);
-    if (!everyone || !(BigInt(everyone.deny) & PERM.VIEW_CHANNEL)) {
-        return { room: null, problem: '#リークウォッチ が参加者全員に見える設定です。プライベートチャンネルにしてください' };
-    }
     return { room: found[0], problem: null };
 }
 
 const plain = s => s.replace(/([\\*_`~|\[\]<>])/g, '\\$1');
 
 export async function run(d, { guildId, posts, feed = fetchFeed, now = Date.now(), log = console.log }) {
-    const { room, problem } = leakWatchRoom(await d.get(`/guilds/${guildId}/channels`), guildId);
+    const { room, problem } = leakWatchRoom(await d.get(`/guilds/${guildId}/channels`));
     if (!room) { log(`… リーク: ${problem}。何もしません。`); return 0; }
 
     const me = await d.get('/users/@me');
+    // 公開の部屋では参加者の会話も混ざるので、通数ではなく日付で区切る。
+    // Bot の投稿が1通も無いまま読み切れなかったら、始めたかどうかが分からないので何もしない
     const all = [];
-    for (let i = 0; i < 2; i++) {
+    let mine = [], whole = false;
+    for (let i = 0; i < MAX_PAGES; i++) {
         const before = all.length ? `&before=${all.at(-1).id}` : '';
         const page = await d.get(`/channels/${room.id}/messages?limit=100${before}`);
         all.push(...page);
-        if (page.length < 100) break;
+        mine = all.filter(m => m.author?.id === me.id);
+        whole = page.length < 100;
+        if (whole || (mine.length && Date.parse(mine.at(-1).timestamp) < now - WINDOW)) break;
     }
-    const mine = all.filter(m => m.author?.id === me.id);
+    if (!mine.length && !whole) { log('… リーク: 会話が多く、前に出した候補まで遡れません。何もしません。'); return 0; }
     if (!mine.length) {
         await d.send('POST', `/channels/${room.id}/messages`, {
             embeds: [{
                 title: 'リークウォッチを始めました',
                 description: `${SOURCE.name} の新しい記事のうち、正式発表の前とみられるものをここに出します。\n`
-                    + `✅ を付けると下書きを #記事下書き に出します。読んでもう一度 ✅ を付けるまで、公開はしません。`,
+                    + '**まだ確認の取れていない情報です。** 運営が選んだものだけを、内容を確かめてから記事にします。',
                 color: 0x9b59b6,
             }],
         });
@@ -141,7 +146,7 @@ export async function run(d, { guildId, posts, feed = fetchFeed, now = Date.now(
                 author: { name: SOURCE.name },
                 title: plain(x.title).slice(0, 250),
                 url: x.url,
-                description: '🗣 正式発表前の情報とみられます\n✅ で下書きを作ります',
+                description: '🗣 **未確認**｜正式発表前の情報とみられます',
                 color: 0x9b59b6,
                 timestamp: new Date(x.at).toISOString(),
             }],

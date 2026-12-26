@@ -17,7 +17,11 @@ function fake({ list = channels(), at = NOW } = {}) {
         if (path === `/guilds/${GUILD}/channels`) return Response.json(list);
         if (path === '/users/@me') return Response.json({ id: BOT });
         assert.equal(path, `/channels/${ROOM}/messages`);
-        if (init.method === 'GET') return Response.json(s.messages);
+        if (init.method === 'GET') {
+            const before = new URL(u).searchParams.get('before');
+            const from = before ? s.messages.findIndex(m => m.id === before) + 1 : 0;
+            return Response.json(s.messages.slice(from, from + 100));
+        }
         s.writes++;
         s.messages.unshift({ id: String(100 + s.writes), author: { id: BOT }, timestamp: new Date(s.clock).toISOString(), ...JSON.parse(init.body) });
         return Response.json({ id: 'x' });
@@ -59,13 +63,37 @@ test('一度に出しすぎず、長く止まっていても古い記事は流�
     assert.ok(!s.messages.some(m => m.embeds[0].url === url('stale')));
 });
 
-test('部屋が無い、または全員に見えるなら何もしない', async () => {
-    for (const list of [[], channels(false), [...channels(), ...channels()]]) {
+test('部屋が無い、または2つあるなら何もしない', async () => {
+    for (const list of [[], [...channels(), ...channels()]]) {
         const s = fake({ list });
-        assert.ok(leakWatchRoom(list, GUILD).problem);
+        assert.ok(leakWatchRoom(list).problem);
         assert.equal(await s.go([]), 0);
         assert.equal(s.writes, 0);
     }
+});
+
+test('公開の部屋でも動き、候補には必ず「未確認」と付く', async () => {
+    const s = fake({ list: channels(false) });
+    await s.go([]);
+    assert.match(s.messages[0].embeds[0].description, /確認の取れていない/);
+    s.clock = NOW + 7200e3;
+    assert.equal(await s.go([{ title: 'OpenAI prepares New', url: url('new'), at: NOW + 3600e3 }]), 1);
+    assert.match(s.messages[0].embeds[0].description, /未確認/);
+});
+
+test('参加者の会話で埋もれても、始め直さず、同じ候補を二度出さない', async () => {
+    const s = fake({ list: channels(false) });
+    await s.go([]);
+    s.clock = NOW + 7200e3;
+    const items = [{ title: 'OpenAI prepares New', url: url('new'), at: NOW + 3600e3 }];
+    assert.equal(await s.go(items), 1);
+    const chat = n => Array.from({ length: n }, (_, i) => ({ id: `c${n}-${i}`, author: { id: '7' }, timestamp: new Date(s.clock).toISOString(), embeds: [] }));
+    s.messages.unshift(...chat(450));
+    assert.equal(await s.go(items), 0);
+    assert.equal(s.writes, 2);
+    s.messages.unshift(...chat(2500));
+    assert.equal(await s.go(items), 0, '遡り切れないときは何もしない');
+    assert.equal(s.writes, 2);
 });
 
 test('フィードを読み、ほかのサイトへのリンクは捨てる', () => {
