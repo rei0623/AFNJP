@@ -1,0 +1,15 @@
+name: Probe data sources (temporary)
+on:
+  push:
+    branches: [probe/data-sources]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '20' }
+      - run: node scripts/probe.mjs
