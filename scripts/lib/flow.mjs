@@ -15,7 +15,7 @@
  *   - 投稿の直前に、Bot が立てた同名のスレッドが既に無いかを見る
  *
  * 承認できる人:
- *   #一次情報ウォッチ は参加者にも見えるので、✅ なら誰のものでもよいことにはしない。
+ *   #一次情報ウォッチ と #リークウォッチ は参加者にも見えるので、✅ なら誰のものでもよいことにはしない。
  *   サーバーの所有者と、ARTICLE_APPROVERS に書いた人の印だけを数える。
  */
 
@@ -64,7 +64,7 @@ export async function openGuild(d, { guildId, watchChannelId, approvers = [] }) 
         approvers: new Set([guild.owner_id, ...approvers]),
         draftRooms: found,
         draftRoom: found.length === 1 ? found[0] : null,
-        leakWatch: leakWatchRoom(channels, guildId), // 無くてもよい。あれば、そこの ✅ も受け付ける
+        leakWatch: leakWatchRoom(channels), // 無くてもよい。あれば、そこの ✅ も受け付ける
     };
 }
 
