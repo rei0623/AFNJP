@@ -20,7 +20,8 @@
  *   HAS_WRITER          … 'true' のときだけ新着を受け付ける（書く側の鍵が登録ずみかの合図。鍵そのものは渡さない）
  *   WATCH_CHANNEL_ID    … 省略時は #一次情報ウォッチ
  *   ARTICLE_APPROVERS   … 任意。所有者のほかに承認できる人の Discord ユーザーID（カンマ区切り）
- *   ITEMS / RESULTS     … --draft のとき。前の工程の出力（JSON）
+ *   ITEMS / RESULTS     … --draft のとき。前の工程の出力（ITEMS は JSON、RESULTS は封をしたもの）
+ *   GITHUB_RUN_ID       … 封の鍵を作る材料。Actions が自動で入れる
  */
 
 import { appendFile, readFile } from 'node:fs/promises';
@@ -30,6 +31,7 @@ import { dirname, resolve } from 'node:path';
 import { createDiscord } from './lib/discord.mjs';
 import { openGuild, draftRoomProblem, collect, postDrafts, publish, inspect } from './lib/flow.mjs';
 import { rankRooms } from './lib/rooms.mjs';
+import { sealingKey, unseal } from './lib/seal.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const has = flag => process.argv.includes(flag);
@@ -94,7 +96,12 @@ if (problem) {
 
 if (has('--draft')) {
     let results = [];
-    try { results = JSON.parse(env.RESULTS || '[]'); } catch { /* 書く側が落ちたら「書けなかった」として出す */ }
+    try {
+        results = JSON.parse(unseal(env.RESULTS, env.DISCORD_BOT_TOKEN, env.GITHUB_RUN_ID));
+    } catch {
+        // 書く側が落ちたか、封を開けられなかった。どちらも「書けなかった」として出し、🔁 でやり直せるようにする
+        console.log('… 書く側の結果を受け取れませんでした。');
+    }
     await postDrafts(d, g, { items: JSON.parse(env.ITEMS || '[]'), results, posts });
 }
 
@@ -115,7 +122,8 @@ if (has('--intake')) {
         // 書く側に渡すのは、URLと見出しと部屋の名前だけ
         const rooms = g.rooms.map(r => ({ name: r.name, category: r.category }));
         await appendFile(env.GITHUB_OUTPUT,
-            `count=${items.length}\nitems=${JSON.stringify(items)}\nrooms=${JSON.stringify(rooms)}\n`);
+            `count=${items.length}\nitems=${JSON.stringify(items)}\nrooms=${JSON.stringify(rooms)}\n`
+            + `seal_key=${sealingKey(env.DISCORD_BOT_TOKEN, env.GITHUB_RUN_ID)}\n`);
     }
 }
 
