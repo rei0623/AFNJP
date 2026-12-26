@@ -1,41 +1,33 @@
 // 一時的な確認用。公開データが GitHub Actions から取れるかだけを見る。秘密も Discord も使わない。
 const UA = 'Mozilla/5.0 (compatible; AFNJP-web-watch/1.0; +https://rei0623.github.io/AFNJP/)';
-const get = async (url) => {
-    const t = Date.now();
+const get = async (url, quiet) => {
     try {
-        const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+        const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(40000) });
         const body = await r.text();
-        console.log(`\n## ${r.status} ${body.length}B ${Date.now() - t}ms ${url}`);
+        if (!quiet || !r.ok) console.log(`\n## ${r.status} ${body.length}B ${url.slice(0, 220)}`);
         return r.ok ? body : (console.log(body.slice(0, 200)), null);
     } catch (e) { console.log(`\n## ERR ${url} ${e.message}`); return null; }
 };
-const DS = 'https://datasets-server.huggingface.co/filter?dataset=lmarena-ai%2Fleaderboard-dataset&split=latest&offset=0&length=12';
-for (const c of ['text', 'text_style_control', 'webdev', 'agent', 'vision', 'search', 'document', 'text_to_image', 'image_edit', 'text_to_video', 'image_to_video', 'video_edit']) {
-    const b = await get(`${DS}&config=${c}&where=${encodeURIComponent(`"category"='overall'`)}&orderby=${encodeURIComponent('"rank"')}`);
-    if (!b) continue;
-    const j = JSON.parse(b);
-    console.log('total', j.num_rows_total, 'partial', j.partial, 'cols', (j.features || []).map(f => f.name).join(','));
-    for (const r of j.rows.slice(0, 12)) console.log(JSON.stringify(r.row).slice(0, 330));
-}
-const info = await get('https://huggingface.co/api/datasets/lmarena-ai/leaderboard-dataset');
-if (info) { const j = JSON.parse(info); console.log(j.lastModified, j.cardData?.license, j.gated, j.tags?.slice(0, 5)); }
-const commits = await get('https://huggingface.co/api/datasets/lmarena-ai/leaderboard-dataset/commits/main?limit=100');
-if (commits) for (const c of JSON.parse(commits).slice(0, 100)) console.log(c.date, c.title);
-const rss = await get('https://www.testingcatalog.com/rss/');
-if (rss) {
-    const items = [...rss.matchAll(/<item>[\s\S]*?<\/item>/g)].map(m => m[0]);
-    console.log('items', items.length); console.log(items[0]?.slice(0, 1500));
-    for (const i of items) console.log((i.match(/<pubDate>(.*?)<\/pubDate>/) || [])[1], '|', (i.match(/<title>([\s\S]*?)<\/title>/) || [])[1], '|', [...i.matchAll(/<category>([\s\S]*?)<\/category>/g)].map(m => m[1]).join(','));
-}
+const Q = (config, split, where, order, offset = 0) => 'https://datasets-server.huggingface.co/filter?dataset=lmarena-ai%2Fleaderboard-dataset'
+    + `&config=${config}&split=${split}&where=${encodeURIComponent(where)}&orderby=${encodeURIComponent(order)}&offset=${offset}&length=100`;
+await Promise.all(['text_style_control', 'webdev', 'agent', 'text_to_image', 'text_to_video'].map(async c => {
+    const rows = [];
+    for (let off = 0; off < 1500; off += 100) {
+        const b = await get(Q(c, 'full', `"category"='overall' AND "rank"<=10 AND "leaderboard_publish_date">='2026-09-15'`, '"leaderboard_publish_date"', off), true);
+        if (!b) break;
+        const j = JSON.parse(b); rows.push(...j.rows.map(r => r.row));
+        if (rows.length >= j.num_rows_total) break;
+    }
+    const by = {};
+    for (const r of rows) (by[r.leaderboard_publish_date] ??= []).push([r.rank, r.model_name, Math.round((r.rating ?? r.score * 1000) * 10) / 10]);
+    console.log(`BACK ${c} rows ${rows.length} dates ${Object.keys(by).length}`);
+    for (const d of Object.keys(by).sort()) console.log(`BT|${c}|${d}|${JSON.stringify(by[d].sort((a, b) => a[0] - b[0]))}`);
+}));
 const or = await get('https://openrouter.ai/api/v1/models');
-if (or) {
-    const m = JSON.parse(or).data; console.log('models', m.length, Object.keys(m[0]).join(','));
-    for (const x of m.filter(x => /stealth|alpha|cloak/i.test(x.id + x.name) || /^openrouter\//.test(x.id))) console.log(new Date(x.created * 1000).toISOString(), x.id, '|', x.name, '|', (x.description || '').slice(0, 300).replace(/\n/g, ' '));
-    console.log('newest'); for (const x of m.sort((a, b) => b.created - a.created).slice(0, 10)) console.log(new Date(x.created * 1000).toISOString(), x.id);
-}
-for (const o of ['deepseek-ai', 'moonshotai', 'zai-org', 'tencent', 'MiniMaxAI', 'Qwen']) {
-    const b = await get(`https://huggingface.co/api/models?author=${o}&sort=createdAt&direction=-1&limit=60&full=true`);
-    if (!b) continue;
-    const l = JSON.parse(b); console.log(o, l.length, Object.keys(l[0]).join(','));
-    for (const x of l.slice(0, 45)) console.log(x.createdAt?.slice(0, 16), x.id, x.pipeline_tag, x.likes, (x.tags || []).filter(t => /base_model|gguf|license|fp8|awq|gptq|mlx/.test(t)).join(' ').slice(0, 160));
+for (const w of ['tinsel', 'ox-alpha', 'stealth', 'alpha']) console.log(w, (or.match(new RegExp(w, 'gi')) || []).length);
+for (const u of ['https://openrouter.ai/stealth', 'https://openrouter.ai/robots.txt', 'https://openrouter.ai/api/v1/models?use_rss=true', 'https://openrouter.ai/models/stealth/ox-alpha']) {
+    const b = await get(u); if (!b) continue;
+    console.log('tinsel', (b.match(/tinsel/gi) || []).length, 'ox-alpha', (b.match(/ox-alpha/gi) || []).length);
+    if (/robots/.test(u)) console.log(b.slice(0, 1500));
+    if (/stealth$/.test(u)) console.log([...new Set([...b.matchAll(/href="([^"]*stealth[^"]*|[^"]*alpha[^"]*)"/g)].map(m => m[1]))].slice(0, 30).join('\n'));
 }
