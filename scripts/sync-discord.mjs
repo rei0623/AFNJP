@@ -27,6 +27,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, resolve, extname } from 'node:path';
 import sharp from 'sharp';
 
+import { isRankingThread } from './lib/arena.mjs';
+
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
 const CHANNELS_OUT = resolve(ROOT, 'channels.json');
@@ -155,6 +157,8 @@ for (const g of publicGroups) {
 const active = await api(`/guilds/${GUILD_ID}/threads/active`);
 const threads = (active.threads || [])
     .filter(t => forumIds.has(t.parent_id))
+    // Bot が置く Arena の順位表は記事ではない。サイトにもプッシュ通知にも X の下書きにも載せない
+    .filter(t => !isRankingThread(t.name))
     .map(t => ({
         t,
         created: new Date(t.thread_metadata?.create_timestamp || t.id && snowflakeToDate(t.id)).getTime(),

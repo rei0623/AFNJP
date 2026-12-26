@@ -33,6 +33,7 @@ scripts/
   web-watch.mjs       各社の公式ブログの新着を拾い #一次情報ウォッチ へ流す
   article-flow.mjs    ✅ が付いた新着を受け付け、下書きを出し、承認されたら投稿する
   write-article.mjs   URL を読んで記事を書く(Claude Code を画面なしで動かす)
+  arena-watch.mjs     Arena のランキングの更新を arena-ai の部屋に載せる
   lib/oauth1.mjs      X 投稿に使う OAuth 1.0a 署名(node:crypto のみ)
   lib/jev.mjs         Jev(判断だけを返すモデル)への薄いラッパ。鍵が無ければ何もしない
   lib/text.mjs        文を途中で切らずに切り詰める処理
@@ -42,6 +43,7 @@ scripts/
   lib/discord.mjs     Discord API への薄いラッパ(dry-run つき)
   lib/seal.mjs        下書きに封をして工程のあいだを渡す(公開の実行記録に本文を出さない)
   lib/claude-run.mjs  Claude Code の出力を読み、本当にページを読んだかを確かめる
+  lib/arena.mjs       ランキングの取得・比較・文面・投稿の本体
   lib/*.test.mjs      署名・切り詰め・記事の流れの検証(npm test)
 prompts/article.md    記事の書き方と部屋の選び方。モデルに渡す文章(手で編集する)
 watch-sources.json    公式ブログの監視先(手で編集する)
@@ -49,6 +51,7 @@ watch-sources.json    公式ブログの監視先(手で編集する)
   update-channels.yml 毎時 :17 (UTC) に同期と静的化を実行するワークフロー
   web-watch.yml       5分ごとに公式ブログの新着を見にいくワークフロー
   articles.yml        Web watch のたびに、記事の受け付け・下書き・投稿を進めるワークフロー
+  arena.yml           1日4回、Arena のランキングを確かめるワークフロー
 feed.xml              最新記事の RSS フィード(自動生成)
 sitemap.xml           検索エンジン向けサイトマップ(自動生成。全記事ページを収録)
 404.html              Not Found ページ
@@ -271,6 +274,30 @@ node scripts/article-flow.mjs --judge-rooms 200
 - **本文に元のURL以外のリンクがあれば通しません。** ページに誘導リンクを仕込まれても、投稿には載りません
 - **下書きの本文と見出しを、公開の実行記録に出さない。** 工程のあいだは封をして渡します。鍵は `DISCORD_BOT_TOKEN` から毎回作るので、追加の設定は要りません。元の発表のURL、投稿先の部屋、文字数の問題点は記録に出ます
 - 記事を書く処理は Claude プランの利用枠を使います。API キーは要らず、API の従量課金も発生しません
+
+## Arena のランキング(自動投稿)
+
+`arena-ai` の部屋に、文章・コード・エージェント・画像生成・動画生成の順位表を1本ずつ置き、いつも最新の10位までに保ちます。
+次の2つが起きたときだけ、その投稿への返信で知らせます。
+
+- 1位のモデルが入れ替わった
+- 10位以内に、これまで入っていなかったモデルが入った
+
+点数の上下や、10位と11位の入れ替わりでは知らせません。
+
+**✅ を待たずに Bot が直接投稿する、ただ1つの仕組みです。** 公開データの数字を決まった型に入れるだけで、生成AIは使いません。
+
+- **データ**: Arena が Hugging Face で配っている [leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)(CC BY 4.0)。出典とライセンスを投稿ごとに書きます。
+  arena.ai のサイトは規約で自動取得を禁じているので、読みに行きません
+- **最初の実行**は順位表を5本置くだけで、過去の更新は知らせません
+- **順位表は記事として数えません。** `sync-discord.mjs` が取り除くので、サイト・プッシュ通知・X の下書きには出ません
+- データが取れなかった回は何も書かず、次の回でやり直します
+- 止めたいときは、Actions で Arena を無効にします。順位表の投稿だけを消すと、次の回にまた作られます
+
+```bash
+node scripts/arena-watch.mjs --dry-run              # いま載せる内容を見る（Discord に触らない）
+node scripts/arena-watch.mjs --dry-run 2026-12-01   # その日からの変化で何を知らせるかも見る
+```
 
 ## X への投稿(半自動 ─ 現在は無効)
 

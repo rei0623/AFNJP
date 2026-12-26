@@ -1,0 +1,50 @@
+name: Arena
+
+# Arena のランキングを読み、arena-ai の部屋の順位表を更新する。
+# 1位の交代と、新しいモデルの10位以内入りだけを返信で知らせる。
+#
+# ✅ を待たずに投稿する、このリポジトリでただ1つの自動投稿。
+# 公開データの数字を決まった型に入れるだけで、生成AIは使わない。
+# 止めたいときは、Actions の画面でこのワークフローを無効にする。
+#
+# 前提: Secrets に DISCORD_BOT_TOKEN。Bot が arena-ai で投稿の作成と埋め込みリンクをできること。
+
+on:
+  schedule:
+    # データは日本時間の13時すぎに更新されることが多い。そのあとと、取りこぼし用に1日4回
+    - cron: '37 4,7,10,22 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '通常は normal。dry-run=データを取って載せる内容を見る（Discord には触らない）'
+        type: choice
+        options: [normal, dry-run]
+        default: normal
+
+permissions:
+  contents: read
+
+# 重なると同じお知らせを2回出しうるので、必ず1つずつ動かす
+concurrency:
+  group: arena
+  cancel-in-progress: false
+
+jobs:
+  arena:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Dry run
+        if: inputs.mode == 'dry-run'
+        run: node scripts/arena-watch.mjs --dry-run
+      - name: Update rankings
+        if: inputs.mode != 'dry-run'
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+        run: node scripts/arena-watch.mjs
