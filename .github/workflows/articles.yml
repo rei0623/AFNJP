@@ -15,6 +15,9 @@ name: Articles
 # 工程を3つに分けているのは、秘密を混ぜないため。
 #   外部のページを読む write には Discord のトークンを渡さず、
 #   Discord に書く intake / draft には Claude のトークンを渡さない。
+#
+# このリポジトリは公開なので、実行記録も誰でも読める。env に渡した値はそこに出るため、
+# 下書きは封をして渡す（scripts/lib/seal.mjs）。本文や見出しをそのまま渡さないこと。
 
 on:
   workflow_run:
@@ -44,6 +47,7 @@ jobs:
       count: ${{ steps.flow.outputs.count }}
       items: ${{ steps.flow.outputs.items }}
       rooms: ${{ steps.flow.outputs.rooms }}
+      seal_key: ${{ steps.flow.outputs.seal_key }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -90,6 +94,7 @@ jobs:
           ARTICLE_MODEL: ${{ vars.ARTICLE_MODEL }}
           ITEMS: ${{ needs.intake.outputs.items }}
           ROOMS: ${{ needs.intake.outputs.rooms }}
+          SEAL_KEY: ${{ needs.intake.outputs.seal_key }}
         run: node scripts/write-article.mjs
 
   draft:

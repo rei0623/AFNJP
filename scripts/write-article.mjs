@@ -12,9 +12,11 @@
  * 必要な環境変数:
  *   CLAUDE_CODE_OAUTH_TOKEN … claude setup-token で作る、Claude プランのトークン（1年有効）
  *   ITEMS / ROOMS           … 前の工程の出力（JSON）
+ *   SEAL_KEY                … 結果に封をする鍵（lib/seal.mjs）
  *   ARTICLE_MODEL           … 任意。使うモデル。省略時はプランの既定
  *
- * 結果は GITHUB_OUTPUT の results に JSON で出す。本文はログに出さない。
+ * 結果は封をして GITHUB_OUTPUT の results に出す。実行記録は誰でも読めるので、
+ * 本文も見出しも、そのままの形ではどこにも出さない。
  */
 
 import { spawn } from 'node:child_process';
@@ -26,6 +28,7 @@ import { dirname, join, resolve } from 'node:path';
 import { ARTICLE_LIMIT, contentOf, dropOutlook, hostOf, problemsOf, tidy } from './lib/article.mjs';
 import { rankRooms, roomHistory, similarPosts } from './lib/rooms.mjs';
 import { readRun } from './lib/claude-run.mjs';
+import { seal } from './lib/seal.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const env = process.env;
@@ -36,6 +39,9 @@ const MAX_TURNS = 12;
 const TIMEOUT_MS = 6 * 60 * 1000;
 /** 形が合わなかったときの書き直しは1回だけ */
 const ATTEMPTS = 2;
+
+// 封をできないなら書き始めない（利用枠を使った後で気づいても、渡す手段が無い）
+seal('', env.SEAL_KEY);
 
 const items = JSON.parse(env.ITEMS || '[]');
 const rooms = JSON.parse(env.ROOMS || '[]');
@@ -137,5 +143,5 @@ for (const item of items) {
     results.push(last === 'limit' || last === 'auth'
         ? { watchId: item.watchId, ok: false, reason: last } : await write(item));
 }
-if (env.GITHUB_OUTPUT) await appendFile(env.GITHUB_OUTPUT, `results=${JSON.stringify(results)}\n`);
+if (env.GITHUB_OUTPUT) await appendFile(env.GITHUB_OUTPUT, `results=${seal(JSON.stringify(results), env.SEAL_KEY)}\n`);
 console.log(`✓ 記事: ${results.filter(r => r.ok).length} / ${items.length} 件`);

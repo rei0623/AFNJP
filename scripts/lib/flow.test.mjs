@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { createDiscord } from './discord.mjs';
+import { sealingKey, unseal } from './seal.mjs';
 import { openGuild, draftRoomProblem, collect, postDrafts, publish, inspect } from './flow.mjs';
 
 /*
@@ -300,6 +301,22 @@ test('短くしたことが、下書きに書かれる', async () => {
     }
 });
 
+test('投稿前の見出しと本文は、どの工程の記録にも出ない', async () => {
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    let log = '';
+    const to = { log: x => { log += `${x}\n`; } };
+    const items = ['1', '2', '3'].map(watchId => ({ watchId, url: `${URL_}/${watchId}`, title: 'x' }));
+    await postDrafts(d, g, { items, results: [written('1'), { ...written('2'), body: '短い' }, written('3')], posts, ...to });
+    const drafts = s.messages.get(DRAFT).filter(m => /よければ/.test(m.embeds[0]?.description));
+    s.press(DRAFT, drafts[0].id, '❌', OWNER);
+    s.press(DRAFT, drafts[1].id, '✅', OWNER);
+    s.failThread = 403;
+    await publish(d, g, to);
+    assert.match(log, /見送り: https[^]*投稿に失敗: https|投稿に失敗: https[^]*見送り: https/);
+    assert.ok(!/「Gemini 6」を発表|要約です|短い$/m.test(log), log);
+});
+
 test('dry-run は Discord に何も書かない', async () => {
     const s = fakeDiscord();
     const w = watchPost(s);
@@ -333,7 +350,7 @@ p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 
         const p = spawn(process.execPath, [fileURLToPath(new URL('../write-article.mjs', import.meta.url))], {
             env: {
                 PATH: process.env.PATH, HOME: dir, CLAUDE_BIN: bin, GITHUB_OUTPUT: outFile,
-                CLAUDE_CODE_OAUTH_TOKEN: 'dummy', DISCORD_BOT_TOKEN: 'must-not-leak', GITHUB_TOKEN: 'must-not-leak',
+                SEAL_KEY: sealingKey('dummy-bot', '1'), CLAUDE_CODE_OAUTH_TOKEN: 'dummy', DISCORD_BOT_TOKEN: 'must-not-leak', GITHUB_TOKEN: 'must-not-leak',
                 ITEMS: JSON.stringify([{ watchId: '1', url: URL_, title: 'Gemini 6' }]),
                 ROOMS: JSON.stringify([{ name: 'gemini', category: 'Google' }, { name: 'google', category: 'Google' }]),
             },
@@ -344,19 +361,20 @@ p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 
     });
     assert.equal(code, 0, log);
     const runs = (await readFile(seen, 'utf8')).trim().split('\n').map(l => JSON.parse(l));
-    return { runs, log, result: JSON.parse((await readFile(outFile, 'utf8')).replace('results=', ''))[0] };
+    const output = await readFile(outFile, 'utf8');
+    return { runs, log, output, result: JSON.parse(unseal(output.replace('results=', '').trim(), 'dummy-bot', '1'))[0] };
 }
 
 test('write-article: 形が悪ければ1度書き直させ、秘密を渡さない', async () => {
     const good = written('1').body;
-    const { runs, log, result } = await writeWith([`${good} https://evil.example`, good]);
+    const { runs, log, output, result } = await writeWith([`${good} https://evil.example`, good]);
     assert.equal(runs.length, 2);
     assert.ok(!runs[0].env.includes('DISCORD_BOT_TOKEN') && !runs[0].env.includes('GITHUB_TOKEN'));
     assert.ok(runs[0].args.includes('WebFetch(domain:blog.google)'));
     assert.equal(runs[0].args[runs[0].args.indexOf('--tools') + 1], 'WebFetch,WebSearch');
     assert.match(runs[1].prompt, /本文にURLやリンクが含まれています/);
     assert.deepEqual([result.ok, result.body, result.cut, result.rooms], [true, good, null, ['gemini', 'google']]);
-    assert.ok(!log.includes(good.slice(0, 40)), '本文を公開のログに出さない');
+    for (const seen of [log, output]) assert.ok(!/要約です|今後の展望|「Gemini 6」を発表/.test(seen), '本文も見出しも、公開の記録に出さない');
 });
 
 test('write-article: 2000字を超えたら、展望を消すか、少し短く書き直させる', async () => {

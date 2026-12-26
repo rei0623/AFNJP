@@ -199,7 +199,8 @@ export async function postDrafts(d, g, { items, results, posts, log = console.lo
             }).catch(() => { });
         }
         ok++;
-        log(`  ✓ 下書き: ${article.title} → ${rooms.map(x => x.name).join(' / ')}${sure ? '' : '（部屋は未定）'}`);
+        // 実行記録は誰でも読めるので、投稿前の見出しは出さない
+        log(`  ✓ 下書き: ${item.url} → ${rooms.map(x => x.name).join(' / ')}${sure ? '' : '（部屋は未定）'}`);
     }
     log(`✓ 下書き: ${ok} 件 / 書けなかったもの ${items.length - ok} 件`);
     return ok;
@@ -225,7 +226,7 @@ export async function publish(d, g, { log = console.log }) {
             await d.send('PATCH', `/channels/${g.draftRoom.id}/messages/${m.id}`, {
                 embeds: [closedPanel(p.embed, 'dropped', '見送りました')],
             });
-            log(`  − 見送り: ${p.name}`);
+            log(`  − 見送り: ${p.url}`);
             continue;
         }
 
@@ -234,7 +235,7 @@ export async function publish(d, g, { log = console.log }) {
         const roomId = chosenRoom(p, pressed, reply && roomInReply(reply.content));
         if (!roomId) continue;
         const target = g.rooms.find(r => r.id === roomId);
-        if (!target) { log(`  … 記事の部屋ではないので投稿しません: ${p.name}`); continue; }
+        if (!target) { log(`  … 記事の部屋ではないので投稿しません: ${p.url}`); continue; }
         if (done >= MAX_PUBLISH) { log('  … 残りは次回に投稿します'); break; }
 
         try {
@@ -262,7 +263,7 @@ export async function publish(d, g, { log = console.log }) {
             });
         } catch (e) {
             // 次回もう一度試す。理由は操作盤に1度だけ書く（5分ごとに書き換え続けない）
-            log(`  ✗ 投稿に失敗: ${p.name} — ${e.message}`);
+            log(`  ✗ 投稿に失敗: ${p.url} — ${e.message}`);
             const note = `⚠ 投稿に失敗しました（${e.status ?? '不明'}）。直ると自動でやり直します`;
             if (!p.embed.description.includes(note)) {
                 await d.send('PATCH', `/channels/${g.draftRoom.id}/messages/${m.id}`, {
