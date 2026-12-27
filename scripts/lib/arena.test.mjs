@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 
 import { createDiscord } from './discord.mjs';
-import { BOARDS, boardEmbed, changesOf, createSource, dateIn, isRankingThread, modelKey, newsEmbed, run, threadNameOf } from './arena.mjs';
+import { BOARDS, boardText, changesOf, createSource, dateIn, isRankingThread, modelKey, newsText, run, threadNameOf } from './arena.mjs';
 
 /* 偽物の Discord とデータセット。ネットワークには一切出ない（知らない宛先は例外になる） */
 const GUILD = '1', BOT = '900', ROOM = '40';
@@ -99,11 +99,11 @@ test('1位の交代と新しいモデルだけを、1つの返信で知らせる
     const [starter, reply, more] = s.messages.get(s.threads[0].id);
     assert.equal(more, undefined);
     assert.equal(dateIn(starter), '2026-12-15');
-    assert.match(starter.embeds[0].description, /\*\*1位\*\* GPT-6\.3 Astra \(Max\)｜acme｜1,550点（5,330票）/);
-    assert.equal(reply.embeds[0].title, '文章｜1位が入れ替わりました');
-    assert.match(reply.embeds[0].description, /GPT-6\.3 Astra \(Max\)\*\*（前回の1位は Gemini 4 Carbon \(High\)）/);
-    assert.match(reply.embeds[0].description, /🆕 3位に \*\*Mistral 5 \(Max\)\*\*/);
-    assert.match(reply.embeds[0].description, /CC BY 4\.0/);
+    assert.equal(starter.content.split('\n')[0], '🥇 **GPT-6.3 Astra (Max)**　1,550点', '一覧に出る1行目が1位');
+    assert.equal(starter.content.split('\n')[3], '4位 Claude Fable 5.2 (Max)　1,490点');
+    assert.ok(reply.content.startsWith('🥇 **文章の1位が GPT-6.3 Astra (Max) に変わりました**\n前回の1位は Gemini 4 Carbon (High) です。'));
+    assert.match(reply.content, /🆕 \*\*Mistral 5 \(Max\)\*\* が文章の3位に入りました/);
+    assert.match(reply.content, /CC BY 4\.0/);
     assert.deepEqual(reply.allowed_mentions, { parse: [] });
     assert.equal((await go(s, data)).news, 0);
 });
@@ -156,7 +156,7 @@ test('返信のあとで止まっても、二重に知らせない', async () =>
     s.failReply = false;
     await go(s, data);
     const list = s.messages.get(s.threads[0].id);
-    list[0].embeds = [boardEmbed(BOARDS[0], data.days['2026-12-01'].map(toRow))]; // 本文の更新だけ失敗した状態に戻す
+    list[0].content = boardText(BOARDS[0], data.days['2026-12-01'].map(toRow)); // 本文の更新だけ失敗した状態に戻す
     assert.deepEqual(await go(s, data), { posted: 0, news: 0, updated: 1, failed: 0 });
     assert.equal(list.length, 2);
 });
@@ -164,12 +164,39 @@ test('返信のあとで止まっても、二重に知らせない', async () =>
 test('文面: 誤差の範囲は断り、データの文字列は飾りにならず、エージェントは順位だけを載せる', () => {
     const near = rows('2026-12-15', ['B*[x](https://evil.example)', 'A']).map(toRow);
     near[0].low = 1500;
-    const e = newsEmbed(BOARDS[0], near, changesOf(near, rows('2026-12-01', ['A']).map(toRow)));
-    assert.match(e.description, /誤差の範囲/);
-    assert.ok(!e.description.includes('[x](https://evil'));
+    const news = newsText(BOARDS[0], near, changesOf(near, rows('2026-12-01', ['A']).map(toRow)));
+    assert.match(news, /誤差の範囲/);
+    assert.ok(!news.includes('[x](') && !news.includes('https://evil'));
     const agent = BOARDS.find(b => b.config === 'agent');
-    assert.ok(!/点/.test(boardEmbed(agent, near).description.split('\n\n')[0]));
-    for (const b of BOARDS) assert.ok(boardEmbed(b, near).description.length < 4096);
+    assert.ok(!/点/.test(boardText(agent, near).split('\n\n')[0]));
+    // Discord の本文は2000字まで。いちばん長くなる名前でも収まる
+    const long = near.map(x => ({ ...x, name: '*'.repeat(200) }));
+    for (const b of BOARDS) assert.ok(boardText(b, long).length <= 2000, String(boardText(b, long).length));
+    assert.ok(newsText(BOARDS[0], long, { top: { now: long[0], before: long[1] }, fresh: long.slice(0, 5) }).length <= 2000);
+    // リンクはどれも <> で囲み、プレビューを出さない
+    for (const t of [boardText(BOARDS[0], near), news]) assert.ok(!/(?<!<)https?:\/\//.test(t));
+});
+
+test('埋め込みで出していた投稿は、立て直さず、お知らせも出さずに本文へ書き換える', async () => {
+    const s = fakeDiscord();
+    const data = fakeData({ '2026-12-01': rows('2026-12-01', ['A']) });
+    await go(s, data);
+    const old = date => { for (const [m] of s.messages.values()) { m.content = ''; m.embeds = [{ description: '順位', footer: { text: `公開日 ${date}` } }]; } };
+    old('2026-12-01');
+    s.threads[1].thread_metadata.archived = true;
+    assert.deepEqual(await go(s, data), { posted: 0, news: 0, updated: N, failed: 0 });
+    for (const m of s.messages.values()) {
+        assert.equal(m.length, 1);
+        assert.deepEqual(m[0].embeds, []);
+        assert.ok(m[0].content.startsWith('🥇 **A**'));
+    }
+    const wrote = s.writes.length;
+    await go(s, data);
+    assert.equal(s.writes.length, wrote, '書き換えは1回だけ');
+
+    old('2026-12-01'); // 書き換える前に新しい公開日が来ても、比べる日付を読み違えない
+    data.days['2026-12-15'] = rows('2026-12-15', ['B', 'A']);
+    assert.deepEqual(await go(s, data), { posted: 0, news: N, updated: N, failed: 0 });
 });
 
 test('順位表はサイトの記事として数えない', async () => {

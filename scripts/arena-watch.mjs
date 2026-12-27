@@ -15,7 +15,7 @@
  */
 
 import { createDiscord } from './lib/discord.mjs';
-import { BOARDS, boardEmbed, changesOf, createSource, newsEmbed, run } from './lib/arena.mjs';
+import { BOARDS, boardText, changesOf, createSource, newsText, run } from './lib/arena.mjs';
 
 const at = process.argv.indexOf('--dry-run');
 const source = createSource();
@@ -26,11 +26,10 @@ if (at >= 0) {
     for (const board of BOARDS) {
         try {
             const latest = await source.latest(board);
-            const e = boardEmbed(board, latest);
-            console.log(`\n■ ${e.title}（${e.footer.text}）\n${e.description}`);
+            console.log(`\n■ ${board.name}\n${boardText(board, latest)}`);
             if (/^\d{4}-\d{2}-\d{2}$/.test(since || '')) {
-                const news = newsEmbed(board, latest, changesOf(latest, await source.past(board, since)));
-                console.log(news ? `\n  └ お知らせ: ${news.title}\n${news.description}` : `\n  └ ${since} からのお知らせはなし`);
+                const news = newsText(board, latest, changesOf(latest, await source.past(board, since)));
+                console.log(news ? `\n  └ お知らせ:\n${news}` : `\n  └ ${since} からのお知らせはなし`);
             }
         } catch (e) {
             failed++;

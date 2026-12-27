@@ -406,6 +406,7 @@ node scripts/leak-watch.mjs --dry-run   # いまのフィードで、何を拾�
 
 - **データ**: Arena が Hugging Face で配っている [leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)(CC BY 4.0)。出典とライセンスを投稿ごとに書きます。
   arena.ai のサイトは規約で自動取得を禁じているので、読みに行きません
+- **本文はふつうのテキスト**で、1行目が1位です。部屋の一覧を見るだけで1位が分かります
 - **最初の実行**は順位表を5本置くだけで、過去の更新は知らせません
 - **順位表は記事として数えません。** `sync-discord.mjs` が取り除くので、サイト・プッシュ通知・X の下書きには出ません
 - データが取れなかった回は何も書かず、次の回でやり直します
