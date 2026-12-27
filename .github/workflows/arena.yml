@@ -10,8 +10,14 @@ name: Arena
 # 前提: Secrets に DISCORD_BOT_TOKEN。Bot が arena-ai で投稿の作成と埋め込みリンクをできること。
 
 on:
+  # 毎時17分の Sync Discord data が終わるたびに起きて、下の if の時刻だけ動く。
+  # GitHub の schedule は数時間遅れるが、Sync は Cloudflare Worker が時刻どおりに起こしている。
+  # これなら Worker をデプロイし直さなくてよい（articles.yml と同じやり方）。
+  workflow_run:
+    workflows: ['Sync Discord data']
+    types: [completed]
+  # Worker が止まったときの予備。同じ公開日のものは二度載せないので、重なっても害はない
   schedule:
-    # データは日本時間の13時すぎに更新されることが多い。そのあとと、取りこぼし用に1日4回
     - cron: '37 4,7,10,22 * * *'
   workflow_dispatch:
     inputs:
@@ -31,6 +37,14 @@ concurrency:
 
 jobs:
   arena:
+    # データは日本時間の13時すぎに更新されることが多い。そのあとと、取りこぼし用に1日4回。
+    # 04・07・10・22時（UTC）= 日本時間の 13・16・19・7時
+    if: >-
+      github.event_name != 'workflow_run'
+      || contains(github.event.workflow_run.created_at, 'T04:')
+      || contains(github.event.workflow_run.created_at, 'T07:')
+      || contains(github.event.workflow_run.created_at, 'T10:')
+      || contains(github.event.workflow_run.created_at, 'T22:')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

@@ -55,7 +55,7 @@ watch-sources.json    公式ブログの監視先(手で編集する)
   update-channels.yml 毎時 :17 (UTC) に同期と静的化を実行するワークフロー
   web-watch.yml       5分ごとに公式ブログの新着を見にいくワークフロー
   articles.yml        Web watch のたびに、記事の受け付け・下書き・投稿を進めるワークフロー
-  arena.yml           1日4回、Arena のランキングを確かめるワークフロー
+  arena.yml           毎時の同期のあと、1日4回だけ Arena のランキングを確かめるワークフロー
 feed.xml              最新記事の RSS フィード(自動生成)
 sitemap.xml           検索エンジン向けサイトマップ(自動生成。全記事ページを収録)
 404.html              Not Found ページ

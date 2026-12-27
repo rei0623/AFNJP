@@ -21,7 +21,7 @@ GitHub Pages（main ブランチ直下から配信）
           └ 終わるたび  articles.yml → article-flow.mjs / write-article.mjs
             ✅ が付いた新着を記事にして #記事下書き へ。承認されたら部屋へ投稿する
 
-別系統: 1日4回  arena.yml → arena-watch.mjs
+別系統: 1日4回（毎時の同期が終わったあと）  arena.yml → arena-watch.mjs
         Arena の公開データを読み、arena-ai の順位表を直す。✅ を待たない唯一の自動投稿
 ```
 
@@ -30,6 +30,8 @@ GitHub Pages（main ブランチ直下から配信）
 5分ごと・毎時17分に `workflow_dispatch` を叩いている。ワークフロー側の schedule は
 Worker が止まったときの予備として残してある。cron の式は `wrangler.toml` の `crons` と
 `worker.js` の `DISPATCH` のキーで**同じ文字列**にしておくこと。
+
+時刻が要る処理を足すときは schedule に頼らず、この2つのどちらかの `workflow_run` につなぐ。
 
 ## 絶対に守ること
 
