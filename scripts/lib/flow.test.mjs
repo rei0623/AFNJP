@@ -93,6 +93,7 @@ function fakeDiscord({ privateDraft = true, botPerms = ALL, failThread = null, l
         if ((m = path.match(/^\/channels\/(\d+)$/))) return reply({ code: 10003 }, 404);
         if ((m = path.match(/^\/channels\/(\d+)\/messages\/(\d+)$/))) {
             const msg = find(m[1], m[2]);
+            if (!msg) return reply({ code: 10008 }, 404);
             if (init.method === 'PATCH') Object.assign(msg, body, { edited_timestamp: new Date(s.clock).toISOString() });
             return reply(msg);
         }
@@ -565,6 +566,131 @@ test('記事下書きのメッセージや投稿を消しても、同じ新着�
     }
 });
 
+/* ── 貼られたリンク ── */
+
+const LINKS = { ...AUTO, links: NOW - 3600e3 };
+const PAGE = 'https://www.newcompany.example/blog/launch?utm_source=x';
+const paste = (s, content, over = {}) => s.add(DRAFT, { author: { id: OWNER }, content, ...over });
+const last = s => s.messages.get(DRAFT)[0];
+
+test('リンク: 貼るだけで投稿まで進み、受け付けと投稿が貼った人に伝わる', async () => {
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    const m = paste(s, `これ頼む\n${PAGE}`, { embeds: [{ url: PAGE, title: '新会社、最初の製品を発表' }] });
+    const [item] = await collect(d, g, { ...limits, config: LINKS });
+    assert.deepEqual(item, { watchId: m.id, url: PAGE, link: true, title: '新会社、最初の製品を発表' });
+    assert.ok(m.users['📝'], '受け付けた印');
+    await postDrafts(d, g, { items: [item], results: [{ ...written(m.id), rooms: ['その他'] }], posts, config: LINKS, ...quiet });
+    await publish(d, g, quiet);
+    assert.equal(s.threads.length, 1);
+    assert.equal(s.threads[0].parent_id, OTHER, '知らない会社は、書く側の選んだ部屋へ');
+    assert.ok(s.threads[0].body.content.endsWith(`- ${PAGE}`), 'リンクは貼られたまま載せる');
+    assert.match(last(s).content, new RegExp(`🚀 <#${s.threads[0].id}> に投稿しました`));
+    assert.deepEqual([last(s).message_reference.message_id, last(s).allowed_mentions.replied_user], [m.id, true]);
+    assert.ok(m.users['🚀']);
+    for (let i = 0; i < 2; i++) assert.deepEqual(await round(d, g, LINKS), []);
+
+    // 知らせへの返信でも、貼ったメッセージへの返信でも直せる
+    for (const [to, from, into] of [[last(s).id, '要約です', '要点です'], [m.id, '要点です', '概要です']]) {
+        s.add(DRAFT, { author: { id: OWNER }, content: `${from} → ${into}`, message_reference: { message_id: to } });
+        await applyFixes(d, g, quiet);
+        assert.ok(s.threads[0].body.content.startsWith(into));
+    }
+});
+
+test('リンク: 本人以外・返信・切り替え前・切ってあるとき・リンクの無い文では動かない', async () => {
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    paste(s, PAGE, { author: { id: STRANGER } });
+    paste(s, PAGE, { author: { id: BOT } });
+    paste(s, PAGE, { message_reference: { message_id: '1' } });
+    paste(s, PAGE, { timestamp: new Date(NOW - 2 * 3600e3).toISOString() });
+    for (const t of ['メモ', 'http://plain.example/', 'https://discord.com/channels/1/2', 'https://user@evil.example/', 'https://127.0.0.1/']) paste(s, t);
+    assert.deepEqual(await round(d, g, LINKS), []);
+    paste(s, PAGE);
+    assert.deepEqual(await round(d, g, AUTO), []);
+    assert.equal(parseConfig('{"linksSince":"x"}').links, null);
+});
+
+test('リンク: X だけなら記事にせず、公式ページを貼ってほしいと知らせる。一緒に貼れば公式ページを使う', async () => {
+    const X = 'https://x.com/OpenAI/status/2090885187634905500?s=46';
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    const m = paste(s, X);
+    assert.deepEqual(await round(d, g, LINKS), []);
+    assert.match(last(s).embeds[0].description, /X のリンクは読めない[^]*公式ブログや公式サイト/);
+    assert.equal(last(s).message_reference.message_id, m.id);
+    assert.ok(!last(s).users['🔁']);
+    const n = s.messages.get(DRAFT).length;
+    s.press(DRAFT, last(s).id, '🔁', OWNER);
+    assert.deepEqual(await round(d, g, LINKS), []);
+    assert.equal(s.messages.get(DRAFT).length, n, '知らせは1度だけ');
+    paste(s, `${X} ${PAGE}`);
+    const [item] = await round(d, g, LINKS);
+    assert.deepEqual([item.url, item.refs], [PAGE, undefined]);
+});
+
+test('リンク: もう記事があるリンクは書かずに場所を知らせ、🔁 なら書く', async () => {
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    const old = [{ id: '777', title: '前の記事', channel: 'gemini', source_url: 'https://newcompany.example/blog/launch/' }];
+    const at = () => collect(d, g, { ...limits, config: LINKS, posts: old });
+    paste(s, PAGE);
+    assert.deepEqual(await at(), []);
+    assert.match(last(s).embeds[0].description, /このリンクの記事は、もうあります: <#777>/);
+    s.press(DRAFT, last(s).id, '🔁', OWNER);
+    const [again] = await at();
+    assert.deepEqual([again.url, again.force, again.link], [PAGE, true, true]);
+
+    // 毎時の同期より前でも、下書きの部屋の記録から気づく。新着の自動投稿とも重ならない
+    const b = fakeDiscord();
+    const o = await open(b);
+    paste(b, URL_);
+    await round(o.d, o.g, LINKS);
+    paste(b, `${URL_}?utm_source=x`);
+    watchPost(b);
+    assert.deepEqual(await round(o.d, o.g, LINKS), []);
+    assert.match(b.messages.get(DRAFT).find(x => /もうあります/.test(x.embeds[0]?.description)).embeds[0].description, new RegExp(`<#${b.threads[0].id}>`));
+    assert.equal(b.threads.length, 1);
+});
+
+test('リンク: 読めない・同じ発表・枠切れを、貼った人に知らせる。やり直しは元のメッセージから', async () => {
+    const two = `${PAGE}\nhttps://newcompany.example/pricing`;
+    for (const [reason, text] of [['unreadable', /ページの内容を読み取れませんでした[^]*別の公式ページ/], ['duplicate', /記事にしませんでした[^]*同じ発表の記事が、もうある/], ['limit', /順番待ち/]]) {
+        const s = fakeDiscord();
+        const { d, g } = await open(s);
+        const m = paste(s, two);
+        await round(d, g, LINKS, i => ({ watchId: i.watchId, ok: false, reason }));
+        assert.match(last(s).embeds[0].description, text);
+        assert.deepEqual([last(s).message_reference.message_id, last(s).allowed_mentions.replied_user], [m.id, true]);
+        s.press(DRAFT, last(s).id, '🔁', OWNER);
+        const [again] = await round(d, g, LINKS);
+        assert.deepEqual([again.refs.length, again.force], [2, true]);
+        assert.ok(s.threads[0].body.content.endsWith(`- ${PAGE}\n- https://newcompany.example/pricing`));
+        assert.equal(again.watchId, m.id);
+    }
+    // 貼ったメッセージを消しても、やり直しと投稿は止まらない
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    const m = paste(s, two);
+    await round(d, g, LINKS, i => ({ watchId: i.watchId, ok: false, reason: 'error' }));
+    s.press(DRAFT, last(s).id, '🔁', OWNER);
+    s.messages.set(DRAFT, s.messages.get(DRAFT).filter(x => x !== m));
+    assert.equal((await round(d, g, LINKS))[0].url, PAGE);
+    assert.equal(s.threads.length, 1);
+});
+
+test('リンク: 種類では絞らず、新着より先に書く。公式ページの記事はリーク情報の部屋に入れない', async () => {
+    const s = fakeDiscord({ leak: true });
+    watchPost(s);
+    paste(s, 'https://a.example/1');
+    paste(s, 'https://b.example/2');
+    const { d, g } = await open(s);
+    const items = await round(d, g, LINKS, i => ({ ...written(i.watchId), title: i.url, rooms: ['リーク情報', 'その他'] }));
+    assert.deepEqual(items.map(i => i.url), ['https://a.example/1', 'https://b.example/2']);
+    assert.ok(s.threads.every(t => t.parent_id === OTHER));
+});
+
 /* ── 投稿したあとに直す ── */
 
 async function posted({ leak = false } = {}) {
@@ -762,4 +888,20 @@ test('write-article: 見直しを使う設定なら、リークの確度は、�
         assert.equal(x.result.body, withConfidence(good, want));
         assert.match(x.reviews[0].prompt, /正式発表の前の情報/);
     }
+});
+
+test('write-article: 貼られたリンクは種類を問わず、重複だけを確かめさせ、貼られたサイトだけを読ませる', async () => {
+    const good = written('1').body, refs = [URL_, 'https://www.other.example/price'];
+    const a = await writeWith([good], { item: { link: true, refs }, recent: ['Gemini 5.9 を発表'] });
+    const schema = JSON.parse(a.runs[0].args[a.runs[0].args.indexOf('--json-schema') + 1]);
+    assert.deepEqual(schema.properties.status.enum, ['ok', 'unreadable', 'duplicate']);
+    assert.ok(!schema.properties.kind);
+    assert.match(a.runs[0].prompt, /URL: https:\/\/blog\.google[^]*URL: https:\/\/www\.other\.example[^]*公式ブログや公式サイト[^]*"duplicate"[^]*Gemini 5\.9 を発表/);
+    assert.ok(!/種類の一覧|\{\{/.test(a.runs[0].prompt));
+    assert.deepEqual(a.runs[0].args.filter(x => x.startsWith('WebFetch(')), ['WebFetch(domain:blog.google)', 'WebFetch(domain:www.blog.google)', 'WebFetch(domain:other.example)', 'WebFetch(domain:www.other.example)']);
+    assert.deepEqual([a.runs.length, a.reviews.length, a.result.ok], [1, 0, true]);
+    const dup = await writeWith([good], { item: { link: true }, answer: { status: 'duplicate' } });
+    assert.equal(dup.result.reason, 'duplicate');
+    const force = await writeWith([good], { item: { link: true, force: true }, recent: ['Gemini 5.9 を発表'] });
+    assert.ok(!/Gemini 5\.9/.test(force.runs[0].prompt));
 });

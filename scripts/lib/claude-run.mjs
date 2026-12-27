@@ -26,7 +26,7 @@ export function readRun(stdout, url, { alreadyRead = false } = {}) {
         const content = Array.isArray(e.message?.content) ? e.message.content : [];
         for (const c of content) {
             if (e.type === 'assistant' && c.type === 'tool_use' && c.name === 'WebFetch') {
-                if (same(c.input?.url, url)) fetches.set(c.id, true);
+                if ([url].flat().some(u => same(c.input?.url, u))) fetches.set(c.id, true);
             }
             if (e.type === 'user' && c.type === 'tool_result' && fetches.has(c.tool_use_id)) {
                 const t = textOf(c.content);

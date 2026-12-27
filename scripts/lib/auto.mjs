@@ -6,6 +6,7 @@
  *   autoSince    … この時刻より後に出た新着だけを自動の対象にする。null なら自動では書かない
  *                  （入れた日に、部屋に残っている古い新着が一斉に記事になるのを防ぐ）
  *   confirmDraft … true なら、投稿の前に #記事下書き での ✅ を待つ
+ *   linksSince   … この時刻より後に #記事下書き へ貼られたリンクを記事にする（lib/links.mjs）。null なら受け付けない
  *   review       … true なら、投稿の前に別の回で出典と照らす（1本あたりの利用枠がおよそ倍になる）。
  *                  2026-12-27 に、持ち主が使わないと決めた
  *
@@ -19,18 +20,20 @@
 
 import { KIND_LABEL } from './kinds.mjs';
 
-export const MANUAL = { kinds: [], since: null, confirm: true, review: false };
+export const MANUAL = { kinds: [], since: null, confirm: true, review: false, links: null };
 
 export function parseConfig(text) {
     let c;
     try { c = JSON.parse(text); } catch { return MANUAL; }
     const since = typeof c?.autoSince === 'string' ? Date.parse(c.autoSince) : NaN;
+    const links = typeof c?.linksSince === 'string' ? Date.parse(c.linksSince) : NaN;
     const kinds = (Array.isArray(c?.autoKinds) ? c.autoKinds : []).filter(k => Object.hasOwn(KIND_LABEL, k) && k !== 'other');
     return {
         kinds,
         since: Number.isNaN(since) || !kinds.length ? null : since,
         confirm: c?.confirmDraft !== false,
         review: c?.review === true,
+        links: Number.isNaN(links) ? null : links,
     };
 }
 
