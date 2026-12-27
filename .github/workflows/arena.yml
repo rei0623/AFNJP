@@ -7,7 +7,7 @@ name: Arena
 # 公開データの数字を決まった型に入れるだけで、生成AIは使わない。
 # 止めたいときは、Actions の画面でこのワークフローを無効にする。
 #
-# 前提: Secrets に DISCORD_BOT_TOKEN。Bot が arena-ai で投稿の作成と埋め込みリンクをできること。
+# 前提: Secrets に DISCORD_BOT_TOKEN。Bot が arena-ai で投稿の作成をできること。
 
 on:
   # 毎時17分の Sync Discord data が終わるたびに起きて、下の if の時刻だけ動く。

@@ -16,8 +16,11 @@
  *   - 10位以内に、これまで入っていなかったモデルが入った
  *   点数の上下や、10位と11位の入れ替わりでは出さない。
  *
+ * 文面は埋め込みではなく、ふつうの本文で出す。フォーラムの一覧に出るのは本文の書き出しだけで、
+ * 埋め込みしか無いと「タップして添付ファイルを表示」になるため。1行目に1位を置くのも同じ理由。
+ *
  * 状態の置き場所:
- *   リポジトリにも KV にも書かない。「どの公開日まで載せたか」は常設の投稿のフッターに書いてあり、
+ *   リポジトリにも KV にも書かない。「どの公開日まで載せたか」は常設の投稿の最後の行に書いてあり、
  *   前回との比較は、データセットの full（過去の全公開ぶん）から取り直す。
  *
  * 文はすべてコードが型に沿って組み立てる。生成AIは使わない（数字の取り違えを起こさないため）。
@@ -161,61 +164,46 @@ export function changesOf(latest, past) {
 
 /* ═══════════ 文面 ═══════════ */
 
-/** データの文字列が Discord の飾りやメンションにならないようにする */
-const plain = s => String(s).replace(/[\u0000-\u001f]/g, ' ').slice(0, 80)
+/** データの文字列が Discord の飾りやメンション、リンクにならないようにする */
+const plain = s => String(s).replace(/[\u0000-\u001f]/g, ' ').slice(0, 60).replaceAll('://', ': //')
     .replace(/([\\*_`~|\[\]<>@#])/g, '\\$1');
 
 const num = n => Math.round(n).toLocaleString('en-US');
-const jpDate = iso => { const [, m, d] = iso.split('-').map(Number); return `${m}月${d}日`; };
+const MEDAL = { 1: '🥇', 2: '🥈', 3: '🥉' };
 
-/** データの会社名は小文字の記号なので、よく出るものだけ読みやすくする。無いものはそのまま出す */
-const ORG = {
-    openai: 'OpenAI', google: 'Google', anthropic: 'Anthropic', meta: 'Meta', xai: 'xAI', alibaba: 'Alibaba',
-    moonshot: 'Moonshot AI', deepseek: 'DeepSeek', bytedance: 'ByteDance', tencent: 'Tencent', 'microsoft-ai': 'Microsoft',
-    mistral: 'Mistral AI', zai: 'Z.ai', minimax: 'MiniMax', xiaomi: 'Xiaomi', kling: 'Kling',
-};
-
+/** スマホで1行に収まるよう、モデル名と点数だけにする */
 function lineOf(r, board) {
-    const org = r.org ? `｜${plain(Object.hasOwn(ORG, r.org) ? ORG[r.org] : r.org)}` : '';
-    if (board.score === false || r.rating === null) return `**${r.rank}位** ${plain(r.name)}${org}`;
-    return `**${r.rank}位** ${plain(r.name)}${org}｜${num(r.rating)}点${r.votes ? `（${num(r.votes)}票）` : ''}`;
+    const name = r.rank === 1 ? `**${plain(r.name)}**` : plain(r.name);
+    const score = board.score === false || r.rating === null ? '' : `　${num(r.rating)}点`;
+    return `${MEDAL[r.rank] ?? `${r.rank}位`} ${name}${score}`;
 }
 
-const CREDIT = `出典: [Arena leaderboard dataset](${DATASET})（[CC BY 4.0](${LICENSE})）から上位を抜粋`;
-const footerOf = date => ({ text: `公開日 ${date}` });
-const COLOR = 0x5865f2;
+// リンクは <> で囲む。囲まないと、本文の下に大きなプレビューが出る
+const creditOf = date => `-# 公開日 ${date}｜出典: [Arena](<${DATASET}>)（[CC BY 4.0](<${LICENSE}>)）から上位を抜粋`;
 
 /** 常設の投稿の本文 */
-export function boardEmbed(board, latest) {
-    return {
-        title: `${board.name}ランキング 上位${TOP}`,
-        description: `${latest.map(r => lineOf(r, board)).join('\n')}\n\n`
-            + '利用者の投票や利用記録をもとにした順位です。1位の交代や新しいモデルの上位入りは、この下に返信でお知らせします。\n'
-            + CREDIT,
-        color: COLOR,
-        footer: footerOf(latest[0].date),
-    };
-}
+export const boardText = (board, latest) => [
+    ...latest.map(r => lineOf(r, board)),
+    '',
+    '-# 利用者の投票や利用記録による順位です。1位の交代や新しいモデルの上位入りは、返信でお知らせします。',
+    creditOf(latest[0].date),
+].join('\n');
 
 /** お知らせ。出すものが無ければ null */
-export function newsEmbed(board, latest, { top, fresh }) {
+export function newsText(board, latest, { top, fresh }) {
     if (!top && !fresh.length) return null;
     const lines = [];
-    if (top) lines.push(`🥇 **${plain(top.now.name)}**（前回の1位は ${plain(top.before.name)}）`);
-    for (const r of fresh) if (r !== top?.now) lines.push(`🆕 ${r.rank}位に **${plain(r.name)}** が入りました`);
+    if (top) lines.push(`🥇 **${board.name}の1位が ${plain(top.now.name)} に変わりました**`, `前回の1位は ${plain(top.before.name)} です。`);
+    for (const r of fresh) if (r !== top?.now) lines.push(`🆕 **${plain(r.name)}** が${board.name}の${r.rank}位に入りました`);
     const [a, b] = latest;
     // 点数の幅が重なっているうちは、順位が入れ替わりうる
     if (top && b && a.low <= b.high) lines.push('1位と2位の差は、まだ誤差の範囲です。');
-    return {
-        title: top ? `${board.name}｜1位が入れ替わりました` : `${board.name}｜新しいモデルが${TOP}位以内に入りました`,
-        description: `${lines.join('\n')}\n\n**いまの上位3つ**\n${latest.slice(0, 3).map(r => lineOf(r, board)).join('\n')}\n\n`
-            + `${jpDate(latest[0].date)}公開のデータです。${CREDIT}`,
-        color: COLOR,
-        footer: footerOf(latest[0].date),
-    };
+    return [...lines, '', '**いまの上位3つ**', ...latest.slice(0, 3).map(r => lineOf(r, board)), '', creditOf(latest[0].date)].join('\n');
 }
 
-export const dateIn = message => message?.embeds?.[0]?.footer?.text?.match(/公開日 (\d{4}-\d{2}-\d{2})/)?.[1] ?? null;
+/** その投稿がどの公開日のものか。2026-12-27 までの投稿は埋め込みで、フッターに書いてある */
+export const dateIn = message =>
+    (message?.content || message?.embeds?.[0]?.footer?.text || '').match(/公開日 (\d{4}-\d{2}-\d{2})(?![\s\S]*公開日 )/)?.[1] ?? null;
 
 /* ═══════════ Discord 側 ═══════════ */
 
@@ -262,8 +250,12 @@ export async function run(d, source, { guildId, log = console.log }) {
                 starter = await d.get(`/channels/${thread.id}/messages/${thread.id}`);
                 const last = dateIn(starter);
                 if (!last) throw new Error('常設の投稿から公開日を読み取れません');
-                if (last >= latest[0].date) { log(`  変化なし ${board.name}（${last}）`); continue; }
-                past = await source.past(board, last);
+                // 本文が空なら、埋め込みで出していたころの投稿。同じ公開日でも本文に書き換える
+                if (last > latest[0].date || (last === latest[0].date && starter.content)) {
+                    log(`  変化なし ${board.name}（${last}）`);
+                    continue;
+                }
+                if (last < latest[0].date) past = await source.past(board, last);
             }
         } catch (e) {
             // 何も書かずに次へ。公開日を進めていないので、次の実行でやり直せる
@@ -276,16 +268,16 @@ export async function run(d, source, { guildId, log = console.log }) {
             // 初めての実行。いまの順位を置くだけで、過去の更新は1件も知らせない
             await d.send('POST', `/channels/${room.id}/threads`, {
                 name: threadNameOf(board),
-                message: { embeds: [boardEmbed(board, latest)], ...NO_PING },
+                message: { content: boardText(board, latest), ...NO_PING },
             });
             sum.posted++;
             log(`  ✓ 常設の投稿を作成 ${board.name}（${latest[0].date}）`);
             continue;
         }
 
-        const change = changesOf(latest, past);
+        const change = past ? changesOf(latest, past) : { renamed: false, top: null, fresh: [] };
         if (change.renamed) log(`::warning::${board.name}: 新顔が多すぎるため、名前の書き方が変わったと見てお知らせは出しません`);
-        const news = change.renamed ? null : newsEmbed(board, latest, change);
+        const news = change.renamed ? null : newsText(board, latest, change);
         if (thread.thread_metadata?.archived) await d.send('PATCH', `/channels/${thread.id}`, { archived: false });
         if (news) {
             // 前回、返信のあとで止まっていたら同じ公開日の返信がある。二重に出さない
@@ -293,13 +285,15 @@ export async function run(d, source, { guildId, log = console.log }) {
             if (recent.some(m => m.id !== thread.id && m.author?.id === me.id && dateIn(m) === latest[0].date)) {
                 log(`  … ${board.name}: ${latest[0].date} のお知らせは投稿ずみです`);
             } else {
-                await d.send('POST', `/channels/${thread.id}/messages`, { embeds: [news], ...NO_PING });
+                await d.send('POST', `/channels/${thread.id}/messages`, { content: news, ...NO_PING });
                 sum.news++;
-                log(`  ✓ お知らせ ${board.name}: ${news.title}`);
+                log(`  ✓ お知らせ ${board.name}: ${news.split('\n')[0]}`);
             }
         }
         // 公開日が進むのはここだけ。返信に失敗したら進まないので、取りこぼさない
-        await d.send('PATCH', `/channels/${thread.id}/messages/${thread.id}`, { embeds: [boardEmbed(board, latest)], ...NO_PING });
+        await d.send('PATCH', `/channels/${thread.id}/messages/${thread.id}`, {
+            content: boardText(board, latest), embeds: [], ...NO_PING,
+        });
         sum.updated++;
         log(`  ✓ 順位表を更新 ${board.name}（${latest[0].date}）`);
     }
