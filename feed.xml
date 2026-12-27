@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:26:41 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:27:58 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google、Geminiに暗号解読対策を導入 広く使われる暗号を弱める利用は禁止、防御目的の作業は対象外</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1586767607761993829</link>
+      <guid isPermaLink="false">afnjp-1586767607761993829</guid>
+      <pubDate>Sun, 27 Dec 2026 15:27:58 GMT</pubDate>
+      <category>google</category>
+      <description>Google DeepMindは2026年12月27日、Geminiに暗号解読（暗号の弱点を分析して破る研究・技術）向けの専用セーフガードを設けると発表しました。最新のGeminiモデル（現行名はCarbonとNeon）への展開を始めており、あわせて生成AI…</description>
+    </item>
     <item>
       <title>OpenAI、新たなSolモデル「GPT-6.3 Sol」を一部パートナーとテスト中か コード名「haylo-alpha」が浮上</title>
       <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586540793773162668</link>
@@ -94,14 +102,6 @@
       <pubDate>Tue, 22 Dec 2026 02:51:27 GMT</pubDate>
       <category>kimi</category>
       <description>Moonshot AIは、日常業務での速度とコスト効率を重視した初のFlashモデル「Kimi K3.2 Flash」を発表しました。100万トークンのコンテキストウィンドウと画像・動画のネイティブ入力に対応し、すでにKimi各製品で提供が始まっています。A…</description>
-    </item>
-    <item>
-      <title>Anthropic、対話で3Dモデルを設計・検証できる「Claude 3D Builds」をベータ公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1584688931415396464</link>
-      <guid isPermaLink="false">afnjp-1584688931415396464</guid>
-      <pubDate>Mon, 21 Dec 2026 21:48:03 GMT</pubDate>
-      <category>claude</category>
-      <description>Anthropicは2026年12月21日、Claudeとの対話を通じて物理的なオブジェクトを設計できる新たなアーティファクト機能「Claude 3D Builds」をベータ版として公開しました。CAD（コンピュータ支援設計）の専門知識がなくても、作りたいも…</description>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-27T15:17:38.076Z",
+  "generated_at": "2026-12-27T16:06:17.168Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1586767607761993829",
+      "title": "Google、Geminiに暗号解読対策を導入 広く使われる暗号を弱める利用は禁止、防御目的の作業は対象外",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-27T15:27:58.407Z",
+      "excerpt": "Google DeepMindは2026年12月27日、Geminiに暗号解読（暗号の弱点を分析して破る研究・技術）向けの専用セーフガードを設けると発表しました。最新のGeminiモデル（現行名はCarbonとNeon）への展開を始めており、あわせて生成AI…",
+      "lead": "Google DeepMindは2026年12月27日、Geminiに暗号解読（暗号の弱点を分析して破る研究・技術）向けの専用セーフガードを設けると発表しました。最新のGeminiモデル（現行名はCarbonとNeon）への展開を始めており、あわせて生成AIの禁止用途ポリシーも改定し、広く使われる暗号の安全性を低下させる利用の禁止を明記します。",
+      "headings": [
+        "何を防ぎ、何を認めるのか",
+        "背景：暗号解読へのAI活用と移行の加速",
+        "開発者・企業への影響と課題",
+        "今後の展望"
+      ],
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source_urls": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      ],
+      "source_label": "deepmind.google",
+      "cover": "assets/posts/1586767607761993829.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1586767607761993829",
+      "first_seen": "2026-12-27T15:27:58.407Z",
+      "kind": "policy",
+      "kind_confidence": 0.81
+    },
     {
       "id": "1586540793773162668",
       "title": "OpenAI、新たなSolモデル「GPT-6.3 Sol」を一部パートナーとテスト中か コード名「haylo-alpha」が浮上",
@@ -283,30 +309,6 @@
       "first_seen": "2026-12-22T02:51:27.668Z",
       "kind": "model",
       "kind_confidence": 1
-    },
-    {
-      "id": "1584688931415396464",
-      "title": "Anthropic、対話で3Dモデルを設計・検証できる「Claude 3D Builds」をベータ公開",
-      "channel": "claude",
-      "category": "Anthropic",
-      "date": "2026-12-21T21:48:03.346Z",
-      "excerpt": "Anthropicは2026年12月21日、Claudeとの対話を通じて物理的なオブジェクトを設計できる新たなアーティファクト機能「Claude 3D Builds」をベータ版として公開しました。CAD（コンピュータ支援設計）の専門知識がなくても、作りたいも…",
-      "lead": "Anthropicは2026年12月21日、Claudeとの対話を通じて物理的なオブジェクトを設計できる新たなアーティファクト機能「Claude 3D Builds」をベータ版として公開しました。CAD（コンピュータ支援設計）の専門知識がなくても、作りたいものを言葉やスケッチで伝えるだけで、3Dモデルの生成から物理シミュレーションによる検証、3DプリントやDIY向けのデータ出力までを一貫して行えます。対象はClaude Pro、Max、Ultraプランです。",
-      "headings": [
-        "設計・検証・製作を一気通貫で実現",
-        "技術的背景と実運用上の注意点",
-        "今後の展望"
-      ],
-      "source_url": "https://claude.com/ja/resources/articles/claude-3d-builds",
-      "source_urls": [
-        "https://claude.com/ja/resources/articles/claude-3d-builds"
-      ],
-      "source_label": "claude.com",
-      "cover": "assets/posts/1584688931415396464.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1584688931415396464",
-      "first_seen": "2026-12-21T21:48:03.346Z",
-      "kind": "feature",
-      "kind_confidence": 0.97
     }
   ]
 }
