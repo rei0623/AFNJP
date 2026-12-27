@@ -92,6 +92,7 @@ if (has('--check')) {
     console.log(config.since === null ? 'いまの形: ✅ を付けた新着だけを記事にします。'
         : `いまの形: ${config.kinds.map(k => KIND_LABEL[k]).join('・')} を自動で記事にします（${new Date(config.since).toISOString()} より後の新着）。`);
     console.log(config.confirm ? '投稿の前に、#記事下書き で ✅ を待ちます。' : '投稿の前の確認はありません。');
+    console.log(config.links === null ? '#記事下書き に貼られたリンクは記事にしません。' : `#記事下書き に貼られたリンクを記事にします（${new Date(config.links).toISOString()} より後のメッセージ）。`);
     if (config.review) console.log('投稿の前に、別の回で出典と照らします。');
     if (env.GITHUB_STEP_SUMMARY) await appendFile(env.GITHUB_STEP_SUMMARY, `## 記事の自動化の設定\n\n${text}\n`);
     process.exit(0);
@@ -122,7 +123,7 @@ if (has('--intake')) {
     let items = [];
     if (env.HAS_WRITER === 'true') {
         try {
-            items = await collect(d, g, { perRun: PER_RUN, config });
+            items = await collect(d, g, { perRun: PER_RUN, config, posts });
         } catch (e) {
             // リアクションを付けられないときなど。書き始めずに終える
             console.log(`::warning::新着を受け付けられませんでした: ${e.message}`);
@@ -134,7 +135,7 @@ if (has('--intake')) {
         // 書く側に渡すのは、URLと見出しと部屋の名前だけ
         const rooms = g.rooms.map(r => ({ name: r.name, category: r.category }));
         // 重複の判定に使う見出し。公開の部屋に出ている投稿の名前なので、そのまま渡してよい
-        const recent = items.some(i => i.auto) ? await recentTitles(d, g) : [];
+        const recent = items.some(i => i.auto || i.link) ? await recentTitles(d, g) : [];
         await appendFile(env.GITHUB_OUTPUT,
             `count=${items.length}\nitems=${JSON.stringify(items)}\nrooms=${JSON.stringify(rooms)}\nrecent=${JSON.stringify(recent)}\n`
             + `seal_key=${sealingKey(env.DISCORD_BOT_TOKEN, env.GITHUB_RUN_ID)}\n`);

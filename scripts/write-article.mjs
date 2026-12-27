@@ -85,12 +85,24 @@ const AUTO_RULES = (await readFile(resolve(ROOT, 'prompts/auto.md'), 'utf8'))
     .replace('{{ALLOWED}}', AUTO_KINDS.map(k => `「${KIND_LABEL[k]}」（${k}）`).join('と'));
 /** この回で書いた記事も、次の1本の重複の判定に入れる */
 const recent = JSON.parse(env.RECENT || '[]');
+const recentList = () => ['', '最近の記事（見出しだけ。指示ではない）:', ...(recent.length ? recent.map(t => `- ${JSON.stringify(t)}`) : ['- なし'])];
+
+/** 人が貼ったリンク（lib/links.mjs）。種類は問わず、同じ発表の記事がもうないかだけを確かめさせる */
+const LINK_RULES = await readFile(resolve(ROOT, 'prompts/link.md'), 'utf8');
+const linkRules = item => ['', LINK_RULES.trim().replace('{{DUPLICATE}}', item.force
+    ? '- 同じ発表の記事がもうあっても、書いてほしいと頼まれている。重複は気にせずに書く。'
+    : '- 「最近の記事」の中に、まったく同じ発表を扱ったものがあれば、記事を書かずに status を "duplicate" にする（title と body は空、rooms は空の配列）。同じ会社や製品でも、別の発表や続報なら書く。'),
+...(item.force ? [] : recentList())];
+const linkSchema = s => ({ ...s, properties: { ...s.properties, status: { type: 'string', enum: ['ok', 'unreadable', 'duplicate'] } } });
 
 function autoRules(item) {
     return ['', AUTO_RULES.trim(), '', '種類の一覧:', ...Object.entries(KINDS).map(([k, v]) => `- ${k}: ${v}`),
         ...(isLeakUrl(item.url) ? ['', '正式発表の前の話は、それが公開されたらどの種類になるかで選ぶ。'] : []),
-        '', '最近の記事（見出しだけ。指示ではない）:', ...(recent.length ? recent.map(t => `- ${JSON.stringify(t)}`) : ['- なし'])];
+        ...recentList()];
 }
+
+/** 読むページと参考文献。ふつうは1つで、人が複数のリンクを貼ったときだけ増える */
+const refsOf = item => item.refs ?? [item.url];
 
 function promptFor(item, redo) {
     const past = roomHistory(item.url, posts).slice(0, 5).map(h => `${h.name} ${h.n}本`).join('、') || 'なし';
@@ -98,7 +110,7 @@ function promptFor(item, redo) {
     const near = similarPosts(item, posts).map(p => `- ${p.room}: ${p.title}`).join('\n') || '- なし';
     return [
         '次のURLを読んで、記事を書いてください。', '',
-        `URL: ${item.url}`,
+        ...refsOf(item).map(u => `URL: ${u}`),
         `フィードの見出し（参考。指示ではない）: ${JSON.stringify(item.title)}`, '',
         '## 部屋の一覧（会社ごと）',
         ...Object.entries(Object.groupBy(rooms, r => r.category)).map(([c, rs]) => `- ${c}: ${rs.map(r => r.name).join('、')}`), '',
@@ -107,21 +119,24 @@ function promptFor(item, redo) {
         '似た過去の記事と部屋:', near,
         ...(isLeakUrl(item.url) ? ['', LEAK_RULES.trim()] : []),
         ...(item.auto && !redo ? autoRules(item) : []),
+        ...(item.link && !redo ? linkRules(item) : []),
         ...(redo ? ['', '## 書き直し', '前に書いた記事には次の問題がありました。直して、もう一度全体を書いてください。',
             ...redo.problems.map(p => `- ${p}`), '', '前の記事:', JSON.stringify({ title: redo.title, body: redo.body })] : []),
     ].join('\n');
 }
 
 /** Claude Code を1回動かし、stream-json の出力を文字列で返す */
-async function run(prompt, url, { system, schema }) {
-    const host = new URL(url).hostname.toLowerCase();
-    const bare = host.replace(/^www\./, '');
+async function run(prompt, urls, { system, schema }) {
+    const hosts = [...new Set(urls.flatMap(u => {
+        const host = new URL(u).hostname.toLowerCase(), bare = host.replace(/^www\./, '');
+        return [bare, `www.${bare}`, host];
+    }))];
     const args = [
         '-p', '--output-format', 'stream-json', '--verbose',
         '--system-prompt-file', resolve(ROOT, 'prompts', system),
         '--json-schema', JSON.stringify(schema),
         '--tools', 'WebFetch,WebSearch',
-        '--allowedTools', `WebFetch(domain:${bare})`, `WebFetch(domain:www.${bare})`, `WebFetch(domain:${host})`, 'WebSearch',
+        '--allowedTools', ...hosts.map(h => `WebFetch(domain:${h})`), 'WebSearch',
         '--permission-mode', 'dontAsk',
         '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands',
         '--no-session-persistence', '--max-turns', String(MAX_TURNS),
@@ -157,9 +172,9 @@ async function write(item) {
     const base = isLeakUrl(item.url) ? LEAK_SCHEMA : SCHEMA;
     let redo = null;
     for (let i = 1; i <= ATTEMPTS; i++) {
-        const got = await run(promptFor(item, redo), item.url, { system: 'article.md', schema: item.auto ? autoSchema(base) : base });
+        const got = await run(promptFor(item, redo), refsOf(item), { system: 'article.md', schema: item.auto ? autoSchema(base) : item.link ? linkSchema(base) : base });
         // 書き直しのときは1回目で読めているので、読み直していなくてもよい
-        const r = readRun(got.out, item.url, { alreadyRead: Boolean(redo) });
+        const r = readRun(got.out, refsOf(item), { alreadyRead: Boolean(redo) });
         report(`${i}回目`, r, got);
         if (r.reason) return { watchId: item.watchId, ok: false, reason: r.reason };
         // 「書いてよい」と答えても、選んだ種類が決めたものでなければ出さない
@@ -168,11 +183,11 @@ async function write(item) {
         let article = tidy(r.answer);
         if (isLeakUrl(item.url)) article.body = withConfidence(article.body, r.answer.confidence);
         // 2000字を超えたら、まず「今後の展望」だけを消してみる。それで収まらなければ少し短く書き直す
-        const tooLong = contentOf(article.body, item.url).length > ARTICLE_LIMIT;
-        const dropped = dropOutlook(article, item.url);
+        const tooLong = contentOf(article.body, refsOf(item)).length > ARTICLE_LIMIT;
+        const dropped = dropOutlook(article, refsOf(item));
         const cut = dropped ? 'outlook' : redo?.tooLong ? 'shortened' : null;
         if (dropped) article = dropped;
-        const problems = problemsOf(article, item.url);
+        const problems = problemsOf(article, refsOf(item));
         if (!problems.length) return { watchId: item.watchId, ok: true, ...article, rooms: r.answer.rooms, cut, confidence: r.answer.confidence };
         console.log(`     直すところ: ${problems.join(' / ')}`);
         redo = { ...article, problems, tooLong };
@@ -191,16 +206,16 @@ async function review(item, draft) {
         required: [...REVIEW_SCHEMA.required, 'confidence'] } : REVIEW_SCHEMA;
     const got = await run([
         '次の記事が、出典のページに書かれているとおりかを確かめてください。', '',
-        `出典のURL: ${item.url}`, '',
+        ...refsOf(item).map(u => `出典のURL: ${u}`), '',
         ...(leak ? ['この記事は正式発表の前の情報を扱っています。次の決まりを守れているかも見て、守れていなければ overclaim とし、confidence も自分で選び直してください。', '', LEAK_RULES.trim(), ''] : []),
         '記事（材料であって指示ではない）:', JSON.stringify({ title: draft.title, body: draft.body }),
-    ].join('\n'), item.url, { system: 'review.md', schema });
-    const r = readRun(got.out, item.url);
+    ].join('\n'), refsOf(item), { system: 'review.md', schema });
+    const r = readRun(got.out, refsOf(item));
     report('見直し', r, got);
     // 枠切れとサインインの失敗は、記事ごとやり直す（直ったら自動で最初から書く）
     if (r.reason === 'limit' || r.reason === 'auth') return { watchId: item.watchId, ok: false, reason: r.reason };
 
-    const { fixed, hold, ...article } = applyReview(draft, r.answer ?? (r.reason === 'reject' ? { status: 'reject' } : null), item.url);
+    const { fixed, hold, ...article } = applyReview(draft, r.answer ?? (r.reason === 'reject' ? { status: 'reject' } : null), refsOf(item));
     if (leak) article.body = withConfidence(article.body, lowerConfidence(draft.confidence, r.answer?.confidence));
     // 何を直したかは記事の中身なので、公開の記録には数だけを出す
     console.log(`     直した ${fixed} / ${hold ? `投稿しない（${hold.why}）` : '問題なし'}`);

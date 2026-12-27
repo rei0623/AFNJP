@@ -1,5 +1,6 @@
 {
   "note": "記事の自動投稿の切り替え。説明は README の「記事の自動投稿」。autoSince を null にすると、✅ を付けたものだけを記事にする形に戻る。",
+  "linksSince": "2026-12-27T16:08:11Z",
   "autoKinds": ["model", "feature"],
   "autoSince": "2026-12-27T00:46:36Z",
   "confirmDraft": false,

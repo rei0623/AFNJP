@@ -112,8 +112,8 @@ export const threadNameOf = title => `🚨${title}`;
 
 const tooLong = n => `本文が参考文献を含めて${n}字あり、上限の${ARTICLE_LIMIT}字を${n - ARTICLE_LIMIT}字超えています。構成と内容は変えずに、少しだけ短くしてください`;
 
-/** 参考文献はモデルに書かせず、必ずここで足す。元のURLだけが載ることを保証するため */
-export const contentOf = (body, url) => `${body.trim()}\n\n## 参考文献\n\n- ${url}`;
+/** 参考文献はモデルに書かせず、必ずここで足す。元のURLだけが載ることを保証するため。url は1つでも、並びでもよい */
+export const contentOf = (body, url) => `${body.trim()}\n\n## 参考文献\n\n${[url].flat().map(u => `- ${u}`).join('\n')}`;
 
 /** モデルが付けがちな飾りを落とす。中身は変えない */
 export function tidy({ title = '', body = '' }) {
@@ -177,11 +177,11 @@ export function problemsOf({ title, body }, url) {
 
 const FOOT = { draft: 'AFNJP記事の下書き', failed: 'AFNJP記事を書けなかった', limit: 'AFNJP記事は利用枠待ち', retried: 'AFNJP記事を書き直した', posted: 'AFNJP記事を投稿した', dropped: 'AFNJP記事を見送った' };
 
-/** 操作盤のフッターに付ける札。AUTO=✅ なしで選ばれた新着、GO=✅ を待たずに投稿してよい下書き */
-const AUTO = '自動', GO = '確認なし';
-const tags = o => `${o.auto ? ` · ${AUTO}` : ''}${o.go ? ` · ${GO}` : ''}`;
+/** 操作盤のフッターに付ける札。AUTO=✅ なしで選ばれた新着、GO=✅ を待たずに投稿してよい下書き、LINK=人が貼ったリンク */
+const AUTO = '自動', GO = '確認なし', LINK = '貼ったリンク';
+const tags = o => `${o.auto ? ` · ${AUTO}` : ''}${o.go ? ` · ${GO}` : ''}${o.link ? ` · ${LINK}` : ''}`;
 
-export function draftPanel({ name, url, rooms, sure, watchId, length, cut, auto = false, go = false, fixed = 0, hold = null }) {
+export function draftPanel({ name, url, rooms, sure, watchId, length, cut, auto = false, go = false, link = false, fixed = 0, hold = null }) {
     const picks = picksFor(sure);
     const lines = rooms.map((r, i) => `${picks[i]} <#${r.id}>${r.needsTag ? '（タグ必須の部屋なので投稿に失敗します）' : ''}`);
     return {
@@ -198,19 +198,19 @@ export function draftPanel({ name, url, rooms, sure, watchId, length, cut, auto 
             '-# ほかの部屋にするときは、このメッセージに返信で #部屋名 だけを送ってください',
         ].join('\n'),
         color: 0xf5a623,
-        footer: { text: `${FOOT.draft} · ${length}字 · watch:${watchId}${tags({ auto, go })}` },
+        footer: { text: `${FOOT.draft} · ${length}字 · watch:${watchId}${tags({ auto, go, link })}` },
     };
 }
 
-export function failedPanel({ title, url, reason, watchId, limit = false, passed = false, auto = false }) {
+export function failedPanel({ title, url, reason, watchId, limit = false, passed = false, auto = false, link = false, retry = true }) {
     return {
         title: (title || url).slice(0, 250),
         url,
         description: limit
             ? `**記事は順番待ちです**\n${reason}\n\n${RETRY} を押すと、待たずに試します`
-            : `**${passed ? '自動では記事にしませんでした' : '記事を書けませんでした'}**\n${reason}\n\n${RETRY} を押すと、${passed ? '記事にします' : 'もう一度書きます'}`,
+            : `**${passed ? (link ? '記事にしませんでした' : '自動では記事にしませんでした') : '記事を書けませんでした'}**\n${reason}${retry ? `\n\n${RETRY} を押すと、${passed ? '記事にします' : 'もう一度書きます'}` : ''}`,
         color: 0x8b8e93,
-        footer: { text: `${limit ? FOOT.limit : FOOT.failed} · watch:${watchId}${tags({ auto })}` },
+        footer: { text: `${limit ? FOOT.limit : FOOT.failed} · watch:${watchId}${tags({ auto, link })}` },
     };
 }
 
@@ -246,6 +246,7 @@ export function readPanel(message, botId) {
         auto: text.split(' · ').includes(AUTO),
         notes: (embed.description || '').split('\n').filter(l => /^(?:✂|🔎) /u.test(l)),
         go: text.split(' · ').includes(GO),
+        link: text.split(' · ').includes(LINK),
         threadId: kind === 'posted' ? (embed.description || '').match(/<#(\d+)> に投稿しました/)?.[1] ?? null : null,
     };
 }

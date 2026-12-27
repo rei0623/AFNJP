@@ -60,7 +60,10 @@ export function whole(body, before, url) {
     if (title) b = b.slice(title[0].length).trim();
     const level = confidenceOf(before.content);
     if (level && !confidenceOf(b)) b = `${level}\n\n${b}`;
-    if (!b.includes(url)) b = contentOf(b.replace(/\n#{1,3}\s*参考文献[\s\S]*$/, ''), url);
+    if (!b.includes(url)) {
+        const refs = before.content.match(/\n## 参考文献\n\n((?:- \S+\n?)+)$/)?.[1].trim().split('\n').map(l => l.slice(2));
+        b = contentOf(b.replace(/\n#{1,3}\s*参考文献[\s\S]*$/, ''), refs?.includes(url) ? refs : url);
+    }
     return { name: title ? `🚨${title[1].replace(/^🚨\s*/u, '').trim()}` : before.name, content: b };
 }
 
@@ -121,12 +124,14 @@ export async function applyFixes(d, g, { log = console.log } = {}) {
     const drafts = await history(d, room, DRAFT_PAGES);
     const byId = new Map(drafts.map(m => [m.id, m]));
     const byBody = new Map(drafts.filter(m => m.author?.id === g.botId && m.message_reference?.message_id).map(m => [m.message_reference.message_id, m]));
+    // リンクを貼った人には「投稿しました」と返信している。そこや、貼ったメッセージへの返信でも直せるようにする
+    const byLink = new Map(drafts.map(m => [m, readPanel(m, g.botId)]).filter(([, p]) => p?.link && p.kind === 'posted').map(([m, p]) => [p.watchId, m]));
     let n = 0;
 
     for (const m of [...drafts].reverse()) {
         const to = m.message_reference?.message_id;
         if (!to || !g.approvers.has(m.author?.id) || markedByMe(m, CLAIMED)) continue;
-        const panel = [byId.get(to), byBody.get(to), m.referenced_message].find(x => x && readPanel(x, g.botId)?.kind === 'posted');
+        const panel = [byId.get(to), byBody.get(to), byLink.get(to), byLink.get(byId.get(to)?.message_reference?.message_id), m.referenced_message].find(x => x && readPanel(x, g.botId)?.kind === 'posted');
         const p = panel && readPanel(panel, g.botId);
         // 投稿より前の返信は、投稿先を選んだときのもの
         if (!p?.threadId || BigInt(m.id) < BigInt(p.threadId)) continue;
