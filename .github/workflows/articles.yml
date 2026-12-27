@@ -1,8 +1,8 @@
 name: Articles
 
-# #一次情報ウォッチ の新着に ✅ が付いたら記事を書いて #記事下書き に出し、
-# 下書きに ✅（または番号）が付いたら、その部屋のフォーラムへ投稿する。
-# ✅ を付けるのは人なので、承認しなければ何も出ない。
+# #一次情報ウォッチ の新着を記事にして #記事下書き に記録し、その部屋のフォーラムへ投稿する。
+# どれを自動で記事にするか、投稿の前に人の ✅ を待つかは article-config.json で決まる。
+# 止めたいときは、このワークフローを無効にするか、article-config.json の autoSince を null にする。
 #
 # 5分ごとの Web watch が終わるたびに動く。Cloudflare Worker の cron を増やさずに済み、
 # デプロイし直さなくても時刻どおりに動く。
@@ -47,6 +47,7 @@ jobs:
       count: ${{ steps.flow.outputs.count }}
       items: ${{ steps.flow.outputs.items }}
       rooms: ${{ steps.flow.outputs.rooms }}
+      recent: ${{ steps.flow.outputs.recent }}
       seal_key: ${{ steps.flow.outputs.seal_key }}
     steps:
       - uses: actions/checkout@v5
@@ -74,7 +75,8 @@ jobs:
     needs: intake
     if: needs.intake.outputs.count > 0
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # 2本ぶん。1本につき、書く（最大2回）と、使う設定なら見直す（1回）で、1回は6分まで
+    timeout-minutes: 40
     outputs:
       results: ${{ steps.write.outputs.results }}
     steps:
@@ -94,6 +96,7 @@ jobs:
           ARTICLE_MODEL: ${{ vars.ARTICLE_MODEL }}
           ITEMS: ${{ needs.intake.outputs.items }}
           ROOMS: ${{ needs.intake.outputs.rooms }}
+          RECENT: ${{ needs.intake.outputs.recent }}
           SEAL_KEY: ${{ needs.intake.outputs.seal_key }}
         run: node scripts/write-article.mjs
 

@@ -1,9 +1,10 @@
 /**
  * AFNJP ─ 記事の下書きから投稿までの流れ（Discord 側の本体）
  *
- *   collect … #一次情報ウォッチ で ✅ が付いた新着を受け付ける（📝 を付ける）
+ *   collect … #一次情報ウォッチ の新着のうち、✅ が付いたものと、自動の対象（lib/auto.mjs）を受け付ける（📝 を付ける）
  *   draft   … 書けた記事を #記事下書き に出す。書けなければ理由を出す
- *   publish … 下書きに ✅（または番号）が付いたら、その部屋のフォーラムへ投稿する
+ *   publish … 「確認なし」の下書きと、✅（または番号）が付いた下書きを、その部屋のフォーラムへ投稿する
+ *   fix     … 投稿ずみの操作盤への返信どおりに、投稿を直す（lib/fix.mjs）
  *
  * 状態の置き場所:
  *   リポジトリにも KV にも書かない。Discord のメッセージに Bot が付けた印と、
@@ -16,16 +17,19 @@
  *
  * 承認できる人:
  *   #一次情報ウォッチ と #リークウォッチ は参加者にも見えるので、✅ なら誰のものでもよいことにはしない。
- *   サーバーの所有者と、ARTICLE_APPROVERS に書いた人の印だけを数える。
+ *   サーバーの所有者と、ARTICLE_APPROVERS に書いた人の印だけを数える。直す指示の返信も同じ。
  */
 
 import {
     APPROVE, FIRST, SECOND, THIRD, REJECT, RETRY, CLAIMED, DONE, DROPPED,
     articleRooms, isDraftRoom, readPanel, chosenRoom, roomInReply, picksFor, decideRooms,
-    draftPanel, failedPanel, closedPanel, threadNameOf, contentOf, tidy, problemsOf,
+    draftPanel, failedPanel, closedPanel, postedNote, threadNameOf, contentOf, tidy, problemsOf,
 } from './article.mjs';
 import { rankRooms } from './rooms.mjs';
+import { isRankingThread } from './arena.mjs';
 import { PERM, permissionsIn } from './discord.mjs';
+import { MANUAL, isAuto, sameKey } from './auto.mjs';
+import { HOLDS } from './review.mjs';
 import { LEAK_ROOM, hasConfidence, isLeakUrl, leakWatchRoom } from './leak.mjs';
 
 const HOUR = 3600 * 1000;
@@ -34,7 +38,7 @@ const WATCH_WINDOW = 72 * HOUR;
 /** Claude プランの利用枠に当たった記事を、次に自動で試すまでの間隔 */
 const LIMIT_RETRY = 1 * HOUR;
 /** #記事下書き をどこまで遡るか（1ページ100通、下書き1本で2通）。約150本ぶんの承認待ちを見る */
-const DRAFT_PAGES = 3;
+export const DRAFT_PAGES = 3;
 /** 1回の実行で投稿する上限。事故ったときに連投しないための歯止め */
 const MAX_PUBLISH = 3;
 
@@ -45,11 +49,18 @@ export const REASONS = {
     auth: 'Claude にサインインできませんでした。CLAUDE_CODE_OAUTH_TOKEN の期限切れか、値の間違いの可能性があります',
     shape: '記事が決まりの形になりませんでした',
     error: '記事を書く処理が途中で止まりました',
+    other_kind: '読んでみると、自動で記事にする種類の発表ではなさそうでした',
+    duplicate: '同じ発表の記事が、もうあるようです',
 };
+/** 失敗ではなく、自動では書かないと決めたもの */
+const PASSED = new Set(['other_kind', 'duplicate']);
+
+/** 書く側から来た短い文を、リンクもメンションも装飾も効かない1行にする */
+const safeLine = s => String(s).replace(/https?:\/\/\S+/g, '（URL）').replace(/[<>@`*_~|\[\]\\]/g, '').replace(/\s+/g, ' ').trim().slice(0, 90);
 
 const mark = (message, emoji) => (message.reactions || []).find(r => r.emoji?.name === emoji);
 /** Discord は 🗑️ のような異体字つきの絵文字を、付きでも無しでも返すことがある */
-const markedByMe = (message, emoji) =>
+export const markedByMe = (message, emoji) =>
     Boolean(mark(message, emoji)?.me || mark(message, emoji.replace('\uFE0F', ''))?.me);
 
 /** サーバーの状態を1回だけ読んで、以後の処理で使い回す */
@@ -79,6 +90,18 @@ export function draftRoomProblem(g) {
     return null;
 }
 
+/** 重複の判定に見せる、最近の記事の見出し（いまフォーラムに出ている投稿の名前） */
+const RECENT_WINDOW = 5 * 24 * HOUR;
+const RECENT_MAX = 60;
+export async function recentTitles(d, g, now = Date.now()) {
+    const rooms = new Set(g.rooms.map(r => r.id));
+    return ((await d.get(`/guilds/${g.guildId}/threads/active`)).threads || [])
+        .filter(t => rooms.has(t.parent_id) && !isRankingThread(t.name))
+        .map(t => ({ name: t.name.replace(/^🚨\s*/u, ''), at: Number(BigInt(t.id) >> 22n) + 1420070400000 }))
+        .filter(t => now - t.at < RECENT_WINDOW)
+        .sort((a, b) => b.at - a.at).slice(0, RECENT_MAX).map(t => t.name);
+}
+
 /** その印を、承認できる人が付けているか。Bot だけが付けている印は問い合わせずに弾く */
 async function approvedWith(d, g, channelId, message, emoji) {
     const r = mark(message, emoji);
@@ -87,7 +110,7 @@ async function approvedWith(d, g, channelId, message, emoji) {
     return users.some(u => g.approvers.has(u.id));
 }
 
-async function history(d, channelId, pages) {
+export async function history(d, channelId, pages) {
     const out = [];
     for (let i = 0; i < pages; i++) {
         const before = out.length ? `&before=${out.at(-1).id}` : '';
@@ -101,12 +124,12 @@ async function history(d, channelId, pages) {
 /* ═══════════ 1. 受け付ける ═══════════ */
 
 /**
- * ✅ が付いた新着から、これから書くものを選ぶ。
+ * ✅ が付いた新着と自動の対象から、これから書くものを選ぶ。✅ が付いたものを先に書く。
  * 書き始める前に 📝 を付ける。付けられなければ書かない（同じ記事を何度も書かないため）。
  */
-export async function collect(d, g, { perRun, now = Date.now(), log = console.log }) {
+export async function collect(d, g, { perRun, config = MANUAL, now = Date.now(), log = console.log }) {
     const drafts = await history(d, g.draftRoom.id, DRAFT_PAGES);
-    const wanted = [];
+    const wanted = [], auto = [];
 
     // 書けなかったものに 🔁 が付いたら、もう一度書く。
     // 利用枠で止まったものは、🔁 が無くても時間をおいて自動で試す
@@ -117,20 +140,35 @@ export async function collect(d, g, { perRun, now = Date.now(), log = console.lo
         // 枠切れで試し直した後（edited）は、残っている 🔁 で5分ごとに試し続けない
         const asked = !(p.kind === 'limit' && p.edited) && !due && await approvedWith(d, g, g.draftRoom.id, m, RETRY);
         if (!due && !asked) continue;
-        wanted.push({ channelId: g.draftRoom.id, message: m, item: { watchId: p.watchId, url: p.url, title: p.embed.title, panelId: m.id } });
+        wanted.push({
+            channelId: g.draftRoom.id, message: m,
+            // 🔁 を押したのは人なので、種類や重複はもう問わない
+            item: { watchId: p.watchId, url: p.url, title: p.embed.title, panelId: m.id, ...(p.auto && !asked ? { auto: true } : {}) },
+        });
     }
+    // 枠が切れているあいだは、自動の新着を受け付けない。枠を人の ✅ に残し、順番待ちの知らせを増やさないため
+    const limited = drafts.some(m => { const p = readPanel(m, g.botId); return p?.kind === 'limit' && now - p.at < LIMIT_RETRY; });
 
     const watched = [[g.watchChannelId, () => true]];
     // リークの部屋で受け付けるのは、決めた情報源のURLだけ
     if (g.leakWatch.room) watched.push([g.leakWatch.room.id, isLeakUrl]);
+    const taken = new Set(); // もう受け付けた発表の見出し
     for (const [channelId, allowed] of watched) for (const m of (await history(d, channelId, 2)).reverse()) {
         const embed = m.embeds?.[0];
         if (m.author?.id !== g.botId || !/^https:\/\//.test(embed?.url || '') || !allowed(embed.url)) continue;
         if (now - new Date(m.timestamp).getTime() > WATCH_WINDOW) continue;
-        if (markedByMe(m, CLAIMED)) continue;
+        const key = sameKey(embed.title);
+        if (markedByMe(m, CLAIMED)) { taken.add(key); continue; }
         if ((embed.description || '').startsWith('✅')) continue; // 既に記事がある
-        if (!await approvedWith(d, g, channelId, m, APPROVE)) continue;
-        wanted.push({ channelId, message: m, item: { watchId: m.id, url: embed.url, title: embed.title || embed.url } });
+        const item = { watchId: m.id, url: embed.url, title: embed.title || embed.url };
+        if (await approvedWith(d, g, channelId, m, APPROVE)) wanted.push({ channelId, message: m, item });
+        else if (!limited && isAuto(m, config, { leak: isLeakUrl(embed.url) })) auto.push({ channelId, message: m, key, item: { ...item, auto: true } });
+    }
+    for (const w of wanted) taken.add(sameKey(w.item.title));
+    for (const { key, ...w } of auto) {
+        if (key && taken.has(key)) continue; // 同じ見出しが別のブログにも出ている。✅ を付ければ書ける
+        taken.add(key);
+        wanted.push(w);
     }
 
     // 書いても出せないなら、受け付けない（書いた記事が行き場を失い、利用枠も無駄になる）
@@ -154,7 +192,7 @@ export async function collect(d, g, { perRun, now = Date.now(), log = console.lo
  * 書く側から受け取った結果を下書きとして出す。
  * 書く側は外部のページを読んでいるので、結果を信用せず、ここで形を検査し直す。
  */
-export async function postDrafts(d, g, { items, results, posts, log = console.log }) {
+export async function postDrafts(d, g, { items, results, posts, config = MANUAL, log = console.log }) {
     const room = g.draftRoom.id;
     const names = g.rooms.map(r => r.name);
     let ok = 0;
@@ -167,10 +205,10 @@ export async function postDrafts(d, g, { items, results, posts, log = console.lo
         if (r.ok && leak && !hasConfidence(article.body)) problems.push('確度の行がありません');
 
         if (!r.ok || problems.length) {
-            const limit = !r.ok && r.reason === 'limit';
+            const limit = !r.ok && r.reason === 'limit', passed = !r.ok && PASSED.has(r.reason);
             const reason = REASONS[r.ok ? 'shape' : r.reason] || REASONS.error;
             const embed = failedPanel({
-                ...item, limit, reason: problems.length ? `${reason}: ${problems.join(' / ')}` : reason,
+                ...item, limit, passed, reason: problems.length ? `${reason}: ${problems.join(' / ')}` : reason,
             });
             if (limit && item.panelId) {
                 // まだ枠が戻っていない。知らせを増やさず、同じ操作盤を更新して次の回に回す
@@ -181,7 +219,7 @@ export async function postDrafts(d, g, { items, results, posts, log = console.lo
             }
             const msg = await d.send('POST', `/channels/${room}/messages`, { embeds: [embed] });
             await d.react(room, msg.id, RETRY);
-            log(`  ✗ 書けませんでした（${r.ok ? 'shape' : r.reason}）: ${item.url}`);
+            log(`  ${passed ? '− 自動では書かない' : '✗ 書けませんでした'}（${r.ok ? 'shape' : r.reason}）: ${item.url}`);
             continue;
         }
 
@@ -189,18 +227,25 @@ export async function postDrafts(d, g, { items, results, posts, log = console.lo
         const content = contentOf(article.body, item.url);
         const ranked = rankRooms({ url: item.url, title: article.title }, posts, names);
         const leakRoom = leak && g.rooms.find(x => x.name === LEAK_ROOM);
-        const { rooms, sure } = leakRoom ? { rooms: [leakRoom], sure: true } : decideRooms(r.rooms, ranked, g.rooms);
+        const picked = leakRoom ? { rooms: [leakRoom], sure: true } : decideRooms(r.rooms, ranked, g.rooms);
+        const other = g.rooms.find(x => x.name === 'その他');
+        const rooms = picked.rooms.length ? picked.rooms : other ? [other] : [], { sure } = picked;
+        // 確認なしで出せるのは、投稿先が決まっていて、タグが要らない部屋のときだけ。だめなら ✅ を待つ
+        // 見直しを使う設定なら、通っていない記事も止める。hold が null と書かれているものだけが、見直しを通った記事
+        const hold = !config.review || r.hold === null ? null
+            : { text: HOLDS[r.hold?.why] ?? HOLDS.unread, points: (Array.isArray(r.hold?.points) ? r.hold.points : []).slice(0, 8).map(safeLine) };
+        const go = !config.confirm && !hold && Boolean(rooms.length) && !rooms[0].needsTag;
 
         // 1通目は本文そのもの。リンクの埋め込みも本番と同じに出るので、カバー画像もここで確かめられる
         const body = await d.send('POST', `/channels/${room}/messages`, {
             content, allowed_mentions: { parse: [] },
         });
         const panel = await d.send('POST', `/channels/${room}/messages`, {
-            embeds: [draftPanel({ name, url: item.url, rooms, sure, watchId: item.watchId, length: content.length, cut: r.cut })],
+            embeds: [draftPanel({ name, url: item.url, rooms, sure, watchId: item.watchId, length: content.length, cut: r.cut, auto: item.auto, go, fixed: Number(r.fixed) || 0, hold })],
             message_reference: { message_id: body.id },
             allowed_mentions: { parse: [] },
         });
-        for (const e of [...picksFor(sure).slice(0, rooms.length), REJECT]) await d.react(room, panel.id, e);
+        if (!go) for (const e of [...picksFor(sure).slice(0, rooms.length), REJECT]) await d.react(room, panel.id, e);
         if (item.panelId) {
             await d.send('PATCH', `/channels/${room}/messages/${item.panelId}`, {
                 embeds: [closedPanel({ title: item.title, url: item.url, footer: { text: `x · watch:${item.watchId}` } }, 'retried', '書けました。新しい下書きを見てください')],
@@ -208,7 +253,7 @@ export async function postDrafts(d, g, { items, results, posts, log = console.lo
         }
         ok++;
         // 実行記録は誰でも読めるので、投稿前の見出しは出さない
-        log(`  ✓ 下書き: ${item.url} → ${rooms.map(x => x.name).join(' / ')}${sure ? '' : '（部屋は未定）'}`);
+        log(`  ✓ 下書き: ${item.url} → ${rooms.map(x => x.name).join(' / ')}${sure ? '' : '（部屋は未定）'}${hold ? '（見直しで止めた）' : ''}`);
     }
     log(`✓ 下書き: ${ok} 件 / 書けなかったもの ${items.length - ok} 件`);
     return ok;
@@ -240,14 +285,15 @@ export async function publish(d, g, { log = console.log }) {
 
         const reply = drafts.find(x => x.message_reference?.message_id === m.id
             && g.approvers.has(x.author?.id) && roomInReply(x.content));
-        const roomId = chosenRoom(p, pressed, reply && roomInReply(reply.content));
+        const roomId = chosenRoom(p, pressed, reply && roomInReply(reply.content))
+            ?? (p.go ? p.rooms[APPROVE] ?? p.rooms[FIRST] : null);
         if (!roomId) continue;
         const target = g.rooms.find(r => r.id === roomId);
         if (!target) { log(`  … 記事の部屋ではないので投稿しません: ${p.url}`); continue; }
         if (done >= MAX_PUBLISH) { log('  … 残りは次回に投稿します'); break; }
 
         try {
-            // 投稿するのは、人が読んだ1通目そのもの
+            // 投稿するのは、1通目そのもの
             const body = await d.get(`/channels/${g.draftRoom.id}/messages/${p.bodyId}`);
             if (body.author?.id !== g.botId || !body.content) throw new Error('下書きの本文が見つかりません');
 
@@ -267,7 +313,7 @@ export async function publish(d, g, { log = console.log }) {
             await d.react(g.draftRoom.id, m.id, DONE)
                 .catch(e => log(`  … 🚀 を付けられませんでした: ${e.message}`));
             await d.send('PATCH', `/channels/${g.draftRoom.id}/messages/${m.id}`, {
-                embeds: [closedPanel(p.embed, 'posted', `🚀 <#${thread.id}> に投稿しました`)],
+                embeds: [closedPanel(p.embed, 'posted', postedNote(thread.id, p.go && !p.rooms[APPROVE] ? Object.values(p.rooms).filter(id => id !== roomId) : [], p.notes))],
             });
         } catch (e) {
             // 次回もう一度試す。理由は操作盤に1度だけ書く（5分ごとに書き換え続けない）

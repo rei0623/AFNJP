@@ -6,13 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Frontier News JP | AIニュースを一次情報から日本語で届けるDiscordコミュニティ</title>
     <meta name="description"
-        content="海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。参加無料。">
+        content="海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。参加無料。">
     <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0f1013" media="(prefers-color-scheme: dark)">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="AI Frontier News JP">
     <meta property="og:title" content="AI Frontier News JP | AIニュースを一次情報から日本語で届けるDiscordコミュニティ">
-    <meta property="og:description" content="公式発表を直接確認して、出典リンク付きで日本語記事にしているDiscordコミュニティ。参加無料。">
+    <meta property="og:description" content="公式発表をもとに、出典リンク付きで日本語記事にしているDiscordコミュニティ。参加無料。">
     <meta property="og:url" content="https://rei0623.github.io/AFNJP/">
     <meta property="og:image" content="https://rei0623.github.io/AFNJP/AFNJP.jpg">
     <meta property="og:image:type" content="image/jpeg">
@@ -23,7 +23,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@AI_FrontierNews">
     <meta name="twitter:title" content="AI Frontier News JP | AIニュースを一次情報から日本語で届けるDiscordコミュニティ">
-    <meta name="twitter:description" content="公式発表を直接確認して、出典リンク付きで日本語記事にしているDiscordコミュニティ。参加無料。">
+    <meta name="twitter:description" content="公式発表をもとに、出典リンク付きで日本語記事にしているDiscordコミュニティ。参加無料。">
     <meta name="twitter:image" content="https://rei0623.github.io/AFNJP/AFNJP.jpg">
     <meta name="twitter:image:alt" content="AI Frontier News JP のロゴ">
     <link rel="canonical" href="https://rei0623.github.io/AFNJP/">
@@ -50,7 +50,7 @@
           "alternateName": "AFNJP",
           "url": "https://rei0623.github.io/AFNJP/",
           "logo": "https://rei0623.github.io/AFNJP/AFNJP.jpg",
-          "description": "海外のAIニュースを、一次情報を確認したうえで出典リンク付きで日本語記事にしているDiscordコミュニティ。",
+          "description": "海外のAIニュースを、一次情報をもとに出典リンク付きで日本語記事にしているDiscordコミュニティ。",
           "foundingDate": "2025-09-11",
           "sameAs": ["https://x.com/AI_FrontierNews", "https://twitter.com/AI_FrontierNews", "https://discord.gg/WUWE6Ev7yh"]
         },
@@ -72,7 +72,7 @@
               "name": "どのようなAIニュースを読めますか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "OpenAI・Anthropic・Google・Microsoft など主要AI企業の公式発表やモデルリリースを中心に、海外のAIニュースを日本語で読めます。記事には確認した一次情報への出典リンクが付きます。"
+                "text": "OpenAI・Anthropic・Google・Microsoft など主要AI企業の公式発表やモデルリリースを中心に、海外のAIニュースを日本語で読めます。記事にはもとになった一次情報への出典リンクが付きます。"
               }
             },
             {
@@ -80,7 +80,7 @@
               "name": "記事はどのように作られていますか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "管理人が公式発表やリリースノートなどの一次情報を直接確認し、出典リンク付きの日本語記事として投稿しています。執筆にはAIを補助として使っていますが、取り上げるニュースの選定と、公開する文章の確認・編集は人が行っています。"
+                "text": "公式発表やリリースノートなどの一次情報をAIが読み、出典リンク付きの日本語記事にしています。新しいモデルの公開と機能追加は、選定から投稿まで自動です。AIが書くため、誤りが含まれることがあります。大事な判断の前には出典をご確認ください。誤りに気づいたら、Discord の #ご意見-ご要望 で教えてください。"
               }
             },
             {
@@ -109,7 +109,7 @@
       ───────────────────────────────────────────────────────────
       設計メモ
         主役は「いま出ている記事」。最初の画面の右半分にいちばん新しい記事を置き、
-        「一次情報を確認した」ことを朱印で示す。記事カード・チャンネル・グラフの元データは
+        「一次情報の出典が付いている」ことを朱印で示す。記事カード・チャンネル・グラフの元データは
         scripts/generate-seo.mjs が毎時焼き込み、ブラウザでは posts.json で最新に差し替える。
       色  代表色は朱。藍（速報の帯・グラフ・締めの帯）と墨（文字とロゴ）で支える。
       書体 見出しは明朝（Zen Old Mincho）、本文はゴシック（Zen Kaku Gothic New）、数字は JetBrains Mono。
@@ -312,7 +312,7 @@
         .src .d em { font-style: normal; color: var(--ink-3); margin-right: 8px; }
         .src .go { color: var(--shu-ink); font-weight: 700; white-space: nowrap; }
 
-        /* 朱印。「一次情報を確認した」ことの印 */
+        /* 朱印。「一次情報の出典が付いている」ことの印 */
         .hanko {
             position: absolute; right: -26px; top: 150px; width: 128px; height: 128px;
             transform: rotate(-12deg); pointer-events: none; mix-blend-mode: multiply; opacity: .92;
@@ -677,7 +677,7 @@
                     <h1><span>世界のAIニュースを、</span><br><span><span class="u">一次情報</span>から</span><br><span>日本語で。</span></h1>
 
                     <p class="txt">
-                        OpenAI、Google、Anthropic などの発表を、管理人が<b>公式ブログやリリースノートで確かめてから</b>日本語の記事にして、毎日投稿しています。すべての記事に<b>出典リンク</b>が付きます。読むだけの参加も歓迎です。
+                        OpenAI、Google、Anthropic などの発表を、<b>公式ブログやリリースノートをもとに</b>日本語の記事にして投稿しています。記事は AI が書いています。すべての記事に<b>出典リンク</b>が付きます。読むだけの参加も歓迎です。
                     </p>
 
                     <div class="cta">
@@ -842,12 +842,11 @@
                 <div>
                     <p class="kicker">How it's made</p>
                     <h2>1本の記事が<br>できるまで。</h2>
-                    <p class="intro">下書きに AI を使いますが、どのニュースを選ぶか、一次情報が本当にそう言っているかは、管理人が確かめて決めています。サーバーのルールでも、ニュースの投稿は運営だけができると決めています。</p>
+                    <p class="intro">記事は AI が公式の発表を読んで書き、自動で投稿します。誤りに気づいたら、Discord の #ご意見-ご要望 で教えてください。サーバーのルールでも、ニュースの投稿は運営だけができると決めています。</p>
                     <ol class="steps">
                         <li><span class="n">1</span><div><h3>各社の発表を見張る<span class="who b">BOT</span></h3><p>各社の公式ブログを5分おきに確認し、新着を #一次情報ウォッチ に流します。</p></div></li>
-                        <li class="me"><span class="n">2</span><div><h3>管理人が一次情報を読む<span class="who h">人</span></h3><p>取り上げるニュースを選び、公式の発表そのものを読んで内容を確かめます。</p></div></li>
-                        <li class="me"><span class="n">3</span><div><h3>日本語の記事にする<span class="who h">人</span></h3><p>リード、小見出し、注意点、出典という決まった形で書きます。AI の下書きは人が確認して直します。</p></div></li>
-                        <li><span class="n">4</span><div><h3>Discord に投稿、サイトにも反映<span class="who b">BOT</span></h3><p>1時間ごとにこのサイト、RSS、プッシュ通知へ届きます。21時ごろには #ニュースをおさらい！ にその日のまとめが、週に1回は #今週のニュースランキング に反応の多かった3本が出ます。</p></div></li>
+                        <li><span class="n">2</span><div><h3>AI が一次情報を読んで書く<span class="who b">BOT</span></h3><p>新しいモデルの公開と機能追加は自動で、それ以外は管理人が選んだものを、公式の発表そのものを読んで記事にします。リード、小見出し、注意点、出典という決まった形です。</p></div></li>
+                        <li><span class="n">3</span><div><h3>Discord に投稿、サイトにも反映<span class="who b">BOT</span></h3><p>1時間ごとにこのサイト、RSS、プッシュ通知へ届きます。21時ごろには #ニュースをおさらい！ にその日のまとめが、週に1回は #今週のニュースランキング に反応の多かった3本が出ます。</p></div></li>
                     </ol>
                 </div>
                 <div>
@@ -1112,9 +1111,9 @@
                         <div class="chat-head"><span>#</span>はじめに<small>AI Frontier News JP</small></div>
                         <div class="log" id="log">
                             <div class="msg q"><div class="av q" aria-hidden="true">あ</div><div><p class="who">参加を考えている人</p><p class="bubble">どのようなAIニュースを読めますか？</p></div></div>
-                            <div class="msg a"><div class="av a" aria-hidden="true"><span class="emb"></span></div><div><p class="who">AFNJP 運営<em>運営</em></p><p class="bubble">OpenAI・Anthropic・Google・Microsoft など主要AI企業の公式発表やモデルリリースを中心に、海外のAIニュースを日本語で読めます。記事には確認した一次情報への出典リンクが付きます。</p></div></div>
+                            <div class="msg a"><div class="av a" aria-hidden="true"><span class="emb"></span></div><div><p class="who">AFNJP 運営<em>運営</em></p><p class="bubble">OpenAI・Anthropic・Google・Microsoft など主要AI企業の公式発表やモデルリリースを中心に、海外のAIニュースを日本語で読めます。記事にはもとになった一次情報への出典リンクが付きます。</p></div></div>
                             <div class="msg q"><div class="av q" aria-hidden="true">あ</div><div><p class="who">参加を考えている人</p><p class="bubble">記事はどのように作られていますか？</p></div></div>
-                            <div class="msg a"><div class="av a" aria-hidden="true"><span class="emb"></span></div><div><p class="who">AFNJP 運営<em>運営</em></p><p class="bubble">管理人が公式発表やリリースノートなどの一次情報を直接確認し、出典リンク付きの日本語記事として投稿しています。執筆にはAIを補助として使っていますが、取り上げるニュースの選定と、公開する文章の確認・編集は人が行っています。</p></div></div>
+                            <div class="msg a"><div class="av a" aria-hidden="true"><span class="emb"></span></div><div><p class="who">AFNJP 運営<em>運営</em></p><p class="bubble">公式発表やリリースノートなどの一次情報をAIが読み、出典リンク付きの日本語記事にしています。新しいモデルの公開と機能追加は、選定から投稿まで自動です。AIが書くため、誤りが含まれることがあります。大事な判断の前には出典をご確認ください。誤りに気づいたら、Discord の #ご意見-ご要望 で教えてください。</p></div></div>
                             <div class="msg q"><div class="av q" aria-hidden="true">あ</div><div><p class="who">参加を考えている人</p><p class="bubble">参加は無料ですか？</p></div></div>
                             <div class="msg a"><div class="av a" aria-hidden="true"><span class="emb"></span></div><div><p class="who">AFNJP 運営<em>運営</em></p><p class="bubble">無料です。登録費用も審査もなく、Discordアカウントがあれば30秒で参加できます。読むだけの参加も歓迎です。</p></div></div>
                             <div class="msg q"><div class="av q" aria-hidden="true">あ</div><div><p class="who">参加を考えている人</p><p class="bubble">興味のある話題だけ追えますか？</p></div></div>
@@ -1195,9 +1194,9 @@
             const SEAL = `<svg viewBox="0 0 120 120"><defs><path id="sealArc" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/>
 <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.6"/><feComposite in="SourceGraphic" operator="in"/></filter></defs>
 <g filter="url(#grain)" fill="none" stroke="var(--shu)"><circle cx="60" cy="60" r="56" stroke-width="3.2"/><circle cx="60" cy="60" r="35" stroke-width="1.4"/>
-<text font-family="JetBrains Mono,monospace" font-size="8.6" letter-spacing="2.4" fill="var(--shu)" stroke="none"><textPath href="#sealArc">PRIMARY SOURCE · VERIFIED · AFNJP ·</textPath></text>
+<text font-family="JetBrains Mono,monospace" font-size="8.6" letter-spacing="2.4" fill="var(--shu)" stroke="none"><textPath href="#sealArc">PRIMARY SOURCE · LINKED · AFNJP ·</textPath></text>
 <text x="60" y="56" text-anchor="middle" font-family="Zen Old Mincho,serif" font-weight="900" font-size="17" fill="var(--shu)" stroke="none">一次</text>
-<text x="60" y="76" text-anchor="middle" font-family="Zen Old Mincho,serif" font-weight="900" font-size="17" fill="var(--shu)" stroke="none">確認</text></g></svg>`;
+<text x="60" y="76" text-anchor="middle" font-family="Zen Old Mincho,serif" font-weight="900" font-size="17" fill="var(--shu)" stroke="none">出典</text></g></svg>`;
             $$('[data-seal]').forEach((el, i) => { el.innerHTML = i ? SEAL.replace(/sealArc/g, 'sealArc' + i).replace(/grain/g, 'grain' + i) : SEAL; });
 
             /* ══════ 記事 ══════

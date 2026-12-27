@@ -6,6 +6,7 @@
  *   1. channels.json      … カテゴリ別のチャンネル一覧と総数
  *   2. posts.json         … 各フォーラムの最新投稿（記事）。トップに出す直近ぶんだけ
  *   3. posts-archive.json … 過去記事の蓄積。追記のみで、消さない
+ *                           （例外: Bot が出して間もない記事を人が消したとき。lib/archive.mjs）
  *   4. assets/posts/      … 記事のカバー画像（DiscordのCDN URLは期限切れになるため取り込む）
  *
  * カバー画像は sharp で 640px 幅の WebP に変換してから保存する。
@@ -28,6 +29,7 @@ import { dirname, resolve, extname } from 'node:path';
 import sharp from 'sharp';
 
 import { isRankingThread } from './lib/arena.mjs';
+import { MAX_REMOVE, mayBeEdited, missingPosts } from './lib/archive.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -97,7 +99,7 @@ async function api(path) {
         await new Promise(r => setTimeout(r, retry * 1000 + 250));
         return api(path);
     }
-    if (!res.ok) throw new Error(`Discord API ${res.status} ${res.statusText} — ${await res.text()}`);
+    if (!res.ok) throw Object.assign(new Error(`Discord API ${res.status} ${res.statusText} — ${await res.text()}`), { status: res.status });
     return res.json();
 }
 
@@ -154,6 +156,7 @@ for (const g of publicGroups) {
 }
 
 // アクティブスレッド（＝フォーラムの投稿）を一括取得
+const { id: BOT_ID } = await api('/users/@me');
 const active = await api(`/guilds/${GUILD_ID}/threads/active`);
 const threads = (active.threads || [])
     .filter(t => forumIds.has(t.parent_id))
@@ -316,9 +319,10 @@ for (const { t, created } of threads) {
     const meta = forumIds.get(t.parent_id);
     const known = archive.get(t.id);
 
-    // 記事は投稿後に書き換わらない運用なので、そろっているものは再取得しない。
+    // 人が投稿した記事は投稿後に書き換わらない運用なので、そろっているものは再取得しない。
     // Discord API の呼び出し回数を記事の増分ぶんに抑える。
-    if (isComplete(known) && known.title === cleanTitle(t.name)) {
+    // Bot が出した記事は、出したあとに人が直すので、しばらくは毎回読み直す。
+    if (!mayBeEdited(t, created, BOT_ID) && isComplete(known) && known.title === cleanTitle(t.name)) {
         posts.push(known);
         continue;
     }
@@ -351,6 +355,7 @@ for (const { t, created } of threads) {
         source_urls,
         source_label,
         cover,
+        ...(t.owner_id === BOT_ID ? { bot: true } : {}),
         url: `https://discord.com/channels/${GUILD_ID}/${t.parent_id}/threads/${t.id}`,
     });
 }
@@ -372,6 +377,16 @@ if (!posts.length && prevArchive?.posts?.length) {
             first_seen: before?.first_seen || p.date,
         });
     }
+
+    // Bot が出した記事が消されていたら、サイトからも消す。
+    // 「見つからない」とはっきり返ってきたときだけで、それ以外の失敗では消さない。
+    let taken = 0;
+    for (const p of missingPosts([...archive.values()], new Set((active.threads || []).map(t => t.id)))) {
+        if (taken >= MAX_REMOVE) break;
+        const gone = await api(`/channels/${p.id}`).then(() => false, e => e.status === 404);
+        if (gone) { archive.delete(p.id); taken++; }
+    }
+    if (taken) console.log(`  … Discord で消された記事を ${taken} 件、サイトからも消します`);
 
     const archived = [...archive.values()].sort((a, b) => new Date(b.date) - new Date(a.date));
 

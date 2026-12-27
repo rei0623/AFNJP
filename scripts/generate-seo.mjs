@@ -62,8 +62,8 @@ const POSTS_DIR = resolve(ROOT, 'posts');
 const SITE = 'https://rei0623.github.io/AFNJP/';
 const FEED_URL = `${SITE}feed.xml`;
 const SITE_TITLE = 'AI Frontier News JP';
-const SITE_DESC = '海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、'
-    + '出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。';
+const SITE_DESC = '海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、'
+    + '出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。';
 const DISCORD_INVITE = 'https://discord.gg/WUWE6Ev7yh';
 
 /** index.html に表示する記事の数。先頭1本がトップの大枠、残りがカード（index.html の CARD_COUNT と合わせる） */

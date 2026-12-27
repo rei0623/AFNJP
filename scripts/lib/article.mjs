@@ -177,34 +177,40 @@ export function problemsOf({ title, body }, url) {
 
 const FOOT = { draft: 'AFNJP記事の下書き', failed: 'AFNJP記事を書けなかった', limit: 'AFNJP記事は利用枠待ち', retried: 'AFNJP記事を書き直した', posted: 'AFNJP記事を投稿した', dropped: 'AFNJP記事を見送った' };
 
-export function draftPanel({ name, url, rooms, sure, watchId, length, cut }) {
+/** 操作盤のフッターに付ける札。AUTO=✅ なしで選ばれた新着、GO=✅ を待たずに投稿してよい下書き */
+const AUTO = '自動', GO = '確認なし';
+const tags = o => `${o.auto ? ` · ${AUTO}` : ''}${o.go ? ` · ${GO}` : ''}`;
+
+export function draftPanel({ name, url, rooms, sure, watchId, length, cut, auto = false, go = false, fixed = 0, hold = null }) {
     const picks = picksFor(sure);
     const lines = rooms.map((r, i) => `${picks[i]} <#${r.id}>${r.needsTag ? '（タグ必須の部屋なので投稿に失敗します）' : ''}`);
     return {
         title: name,
         url,
         description: [
-            sure ? '**よければ ✅ を押してください。下の部屋に投稿します**'
+            ...(hold ? ['**AI の見直しで気になる点が残ったので、投稿していません**', hold.text, ...hold.points.map(p => `- ${p}`), ''] : []),
+            go ? '**まもなく自動で投稿します**' : sure ? '**よければ ✅ を押してください。下の部屋に投稿します**'
                 : '**部屋に迷っています。番号で選んでください**',
             ...lines,
             `${REJECT} 見送る`,
             ...(CUTS[cut] ? [`✂ ${CUTS[cut]}`] : []),
+            ...(fixed ? [`🔎 AI の見直しで ${fixed} か所を直しました`] : []),
             '-# ほかの部屋にするときは、このメッセージに返信で #部屋名 だけを送ってください',
         ].join('\n'),
         color: 0xf5a623,
-        footer: { text: `${FOOT.draft} · ${length}字 · watch:${watchId}` },
+        footer: { text: `${FOOT.draft} · ${length}字 · watch:${watchId}${tags({ auto, go })}` },
     };
 }
 
-export function failedPanel({ title, url, reason, watchId, limit = false }) {
+export function failedPanel({ title, url, reason, watchId, limit = false, passed = false, auto = false }) {
     return {
         title: (title || url).slice(0, 250),
         url,
         description: limit
             ? `**記事は順番待ちです**\n${reason}\n\n${RETRY} を押すと、待たずに試します`
-            : `**記事を書けませんでした**\n${reason}\n\n${RETRY} を押すと、もう一度書きます`,
+            : `**${passed ? '自動では記事にしませんでした' : '記事を書けませんでした'}**\n${reason}\n\n${RETRY} を押すと、${passed ? '記事にします' : 'もう一度書きます'}`,
         color: 0x8b8e93,
-        footer: { text: `${limit ? FOOT.limit : FOOT.failed} · watch:${watchId}` },
+        footer: { text: `${limit ? FOOT.limit : FOOT.failed} · watch:${watchId}${tags({ auto })}` },
     };
 }
 
@@ -237,6 +243,10 @@ export function readPanel(message, botId) {
         at: new Date(message.edited_timestamp || message.timestamp).getTime(),
         edited: Boolean(message.edited_timestamp),
         reactions: message.reactions || [],
+        auto: text.split(' · ').includes(AUTO),
+        notes: (embed.description || '').split('\n').filter(l => /^(?:✂|🔎) /u.test(l)),
+        go: text.split(' · ').includes(GO),
+        threadId: kind === 'posted' ? (embed.description || '').match(/<#(\d+)> に投稿しました/)?.[1] ?? null : null,
     };
 }
 
@@ -250,6 +260,19 @@ export function chosenRoom(panel, pressed, replyRoom = null) {
     if (nums.length > 1) return null;
     return panel.rooms[nums[0] ?? (pressed.has(APPROVE) ? APPROVE : '')] ?? null;
 }
+
+/** 投稿したあとの操作盤の文面。直し方も毎回ここに書き、覚えておかなくて済むようにする */
+export const postedNote = (threadId, others = [], notes = []) => [
+    `${DONE} <#${threadId}> に投稿しました`,
+    ...notes,
+    ...(others.length ? [`🤔 部屋に迷いました。ほかの候補: ${others.map(id => `<#${id}>`).join(' ')}`] : []),
+    '',
+    '-# 直すときは、このメッセージに返信してください（5分ほどで直ります）',
+    '-# ・一部だけ: 古い言葉 → 新しい言葉（何行でも）',
+    '-# ・全文: 上の本文をコピーして直したもの',
+    '-# ・部屋: #部屋名',
+    '-# タイトルの変更と投稿の削除は、投稿を長押しするとできます',
+].join('\n');
 
 /** 返信が部屋の指定だけなら、その部屋のIDを返す */
 export const roomInReply = text => String(text || '').trim().match(/^<#(\d+)>$/)?.[1] ?? null;

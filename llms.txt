@@ -1,6 +1,6 @@
 # AI Frontier News JP (AFNJP)
 
-> 海外のAIニュースを、公式発表・リリースノートなどの一次情報を直接確認したうえで、出典リンク付きの日本語記事として毎日配信しているDiscordコミュニティの公式サイト。
+> 海外のAIニュースを、公式発表・リリースノートなどの一次情報をもとに、AI を使って出典リンク付きの日本語記事にして配信しているDiscordコミュニティの公式サイト。
 
 ## 概要
 
@@ -8,7 +8,7 @@
 - Discord サーバー参加(無料): https://discord.gg/WUWE6Ev7yh
 - X (Twitter): https://x.com/AI_FrontierNews
 - 対象領域: OpenAI / Anthropic / Google / Meta / Microsoft / xAI / Alibaba ほか主要AI企業の公式発表、モデルリリース、開発者ツール
-- 記事の特徴: 一次情報の直接確認・出典リンク付き・日本語
+- 記事の特徴: 一次情報をもとに AI が執筆・出典リンク付き・日本語
 
 ## 機械可読データ
 

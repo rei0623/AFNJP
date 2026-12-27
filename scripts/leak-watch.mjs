@@ -14,6 +14,7 @@
 import { readFile } from 'node:fs/promises';
 import { createDiscord } from './lib/discord.mjs';
 import { fetchFeed, looksLikeLeak, run } from './lib/leak.mjs';
+import { parseConfig } from './lib/auto.mjs';
 
 if (process.argv.includes('--dry-run')) {
     const items = await fetchFeed();
@@ -26,6 +27,7 @@ if (!process.env.DISCORD_BOT_TOKEN) {
     process.exit(0);
 }
 const posts = JSON.parse(await readFile(new URL('../posts-archive.json', import.meta.url), 'utf8')).posts || [];
+const config = parseConfig(await readFile(new URL('../article-config.json', import.meta.url), 'utf8').catch(() => ''));
 await run(createDiscord({ token: process.env.DISCORD_BOT_TOKEN }), {
-    guildId: process.env.DISCORD_GUILD_ID || '1415350002255007784', posts,
+    guildId: process.env.DISCORD_GUILD_ID || '1415350002255007784', posts, auto: config.since !== null,
 });
