@@ -3,10 +3,26 @@
   <channel>
     <title>AI Frontier News JP</title>
     <link>https://rei0623.github.io/AFNJP/</link>
-    <description>海外のAIニュースを、管理人が公式発表やリリースノートなどの一次情報を直接確認して、出典リンク付きで日本語記事にして投稿しているDiscordコミュニティ。</description>
+    <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:31:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:26:41 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI、新たなSolモデル「GPT-6.3 Sol」を一部パートナーとテスト中か コード名「haylo-alpha」が浮上</title>
+      <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586540793773162668</link>
+      <guid isPermaLink="false">afnjp-1586540793773162668</guid>
+      <pubDate>Sun, 27 Dec 2026 00:26:41 GMT</pubDate>
+      <category>リーク情報</category>
+      <description>OpenAIが、一部のパートナー企業と新しいSolモデルをテストしている可能性があると、TestingCatalogが報じました。発端はX上の@tozix氏による投稿で、設定画面とみられる画像に未公表のコード名が記載されていたとされます。OpenAIは「GP…</description>
+    </item>
+    <item>
+      <title>Google、Gemini 4 Neonの新版と「Hydrogen Fast」を準備中か テスターが痕跡を報告</title>
+      <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586540782888820918</link>
+      <guid isPermaLink="false">afnjp-1586540782888820918</guid>
+      <pubDate>Sun, 27 Dec 2026 00:26:39 GMT</pubDate>
+      <category>リーク情報</category>
+      <description>Googleが「Gemini 4 Neon」の新しい版や、高速版とみられる「Gemini 4 Hydrogen Fast」を準備している可能性を、TestingCatalogが2026年12月27日に報じました。根拠はテスターがXなどに投稿した画面や、Goo…</description>
+    </item>
     <item>
       <title>AWS、AIエージェント基盤「Bedrock AgentCore」で他社製ガードレールに対応</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1586375982015713320</link>
@@ -86,22 +102,6 @@
       <pubDate>Mon, 21 Dec 2026 21:48:03 GMT</pubDate>
       <category>claude</category>
       <description>Anthropicは2026年12月21日、Claudeとの対話を通じて物理的なオブジェクトを設計できる新たなアーティファクト機能「Claude 3D Builds」をベータ版として公開しました。CAD（コンピュータ支援設計）の専門知識がなくても、作りたいも…</description>
-    </item>
-    <item>
-      <title>Meta、AIエージェント同士が連携する「Muse Network」と共有スペースを発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1441473829951111330/threads/1584688788679037018</link>
-      <guid isPermaLink="false">afnjp-1584688788679037018</guid>
-      <pubDate>Mon, 21 Dec 2026 21:47:29 GMT</pubDate>
-      <category>meta</category>
-      <description>Metaは2026年12月21日、パーソナルAIエージェント「Muse」の新機能として、信頼する相手のMuseと自律的に連携する「Muse Network」と、共同編集可能な「共有スペース」を発表しました。個人の業務や生活支援にとどまっていたAIエージェント…</description>
-    </item>
-    <item>
-      <title>OpenAI、自律型セキュリティモデル「GPT-6.2 Cyber」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1415353131604377641/threads/1584688516955246652</link>
-      <guid isPermaLink="false">afnjp-1584688516955246652</guid>
-      <pubDate>Mon, 21 Dec 2026 21:46:24 GMT</pubDate>
-      <category>chatgpt</category>
-      <description>OpenAIは2026年12月21日、脆弱性の発見からパッチ作成、修正内容の堅牢性検証までを自律的に行う最新モデル「GPT-6.2 Cyber」を発表しました。あわせて、防御者向けプログラム「Daybreak」を通じ、セキュリティ業務での拒否率を抑えた複数モ…</description>
     </item>
   </channel>
 </rss>

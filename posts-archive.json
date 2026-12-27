@@ -1,9 +1,63 @@
 {
-  "generated_at": "2026-12-27T00:17:34.673Z",
+  "generated_at": "2026-12-27T00:53:00.998Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 739,
+  "count": 741,
   "posts": [
+    {
+      "id": "1586540793773162668",
+      "title": "OpenAI、新たなSolモデル「GPT-6.3 Sol」を一部パートナーとテスト中か コード名「haylo-alpha」が浮上",
+      "channel": "リーク情報",
+      "category": "リーク情報",
+      "date": "2026-12-27T00:26:41.738Z",
+      "excerpt": "OpenAIが、一部のパートナー企業と新しいSolモデルをテストしている可能性があると、TestingCatalogが報じました。発端はX上の@tozix氏による投稿で、設定画面とみられる画像に未公表のコード名が記載されていたとされます。OpenAIは「GP…",
+      "lead": "OpenAIが、一部のパートナー企業と新しいSolモデルをテストしている可能性があると、TestingCatalogが報じました。発端はX上の@tozix氏による投稿で、設定画面とみられる画像に未公表のコード名が記載されていたとされます。OpenAIは「GPT-6.3 Sol」を発表しておらず、コード名やテストの実施も認めていません。",
+      "headings": [
+        "見つかった手がかり",
+        "料金と性能の見立て",
+        "背景と影響",
+        "まだ分かっていないこと",
+        "今後の展望"
+      ],
+      "source_url": "https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/",
+      "source_urls": [
+        "https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/"
+      ],
+      "source_label": "testingcatalog.com",
+      "cover": "assets/posts/1586540793773162668.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586540793773162668",
+      "first_seen": "2026-12-27T00:26:41.738Z",
+      "kind": "model",
+      "kind_confidence": 0.97
+    },
+    {
+      "id": "1586540782888820918",
+      "title": "Google、Gemini 4 Neonの新版と「Hydrogen Fast」を準備中か テスターが痕跡を報告",
+      "channel": "リーク情報",
+      "category": "リーク情報",
+      "date": "2026-12-27T00:26:39.143Z",
+      "excerpt": "Googleが「Gemini 4 Neon」の新しい版や、高速版とみられる「Gemini 4 Hydrogen Fast」を準備している可能性を、TestingCatalogが2026年12月27日に報じました。根拠はテスターがXなどに投稿した画面や、Goo…",
+      "lead": "Googleが「Gemini 4 Neon」の新しい版や、高速版とみられる「Gemini 4 Hydrogen Fast」を準備している可能性を、TestingCatalogが2026年12月27日に報じました。根拠はテスターがXなどに投稿した画面や、Google Cloudの割り当て（利用上限）記録で見つかったとする識別子です。いずれもGoogleは正式に発表も確認もしていません。",
+      "headings": [
+        "Antigravityで新しいNeonに振り分けか",
+        "コードネーム「Cobalt」の後続版",
+        "Hydrogen FastとNeon 2の識別子",
+        "まだ分かっていないこと",
+        "今後の展望"
+      ],
+      "source_url": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
+      "source_urls": [
+        "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/"
+      ],
+      "source_label": "testingcatalog.com",
+      "cover": "assets/posts/1586540782888820918.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586540782888820918",
+      "first_seen": "2026-12-27T00:26:39.143Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1586375982015713320",
       "title": "AWS、AIエージェント基盤「Bedrock AgentCore」で他社製ガードレールに対応",
@@ -28,7 +82,8 @@
       "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1586375982015713320",
       "first_seen": "2026-12-26T13:31:47.553Z",
       "kind": "feature",
-      "kind_confidence": 0.84
+      "kind_confidence": 0.84,
+      "bot": true
     },
     {
       "id": "1585912074121510943",
