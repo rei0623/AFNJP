@@ -1,9 +1,36 @@
 {
-  "generated_at": "2026-12-27T16:17:38.184Z",
+  "generated_at": "2026-12-27T17:17:40.471Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 742,
+  "count": 743,
   "posts": [
+    {
+      "id": "1586784075891478558",
+      "title": "日本語特化の音声合成「Drama-3-Japanese v2」公開 約8万2000時間で追加学習、読み正答率は94.81%に",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-27T16:33:24.715Z",
+      "excerpt": "Aratako氏がHugging Faceで、日本語音声合成モデル「Drama-3-Japanese v2」を公開しています。Fish Audioの音声合成モデル「Drama 3」を約8万2000時間の日本語音声で追加学習したものです。漢字の読みの指標はベー…",
+      "lead": "Aratako氏がHugging Faceで、日本語音声合成モデル「Drama-3-Japanese v2」を公開しています。Fish Audioの音声合成モデル「Drama 3」を約8万2000時間の日本語音声で追加学習したものです。漢字の読みの指標はベースモデルを上回る一方、声の複製では多くの指標でベースを下回っています。",
+      "headings": [
+        "モデルの仕組み",
+        "v1からの変更点",
+        "読みは改善、声の類似度は低下",
+        "利用上の制約",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2",
+      "source_urls": [
+        "https://huggingface.co/Aratako/Drama-3-Japanese-v2"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1586784075891478558.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1586784075891478558",
+      "first_seen": "2026-12-27T16:33:24.715Z",
+      "kind": "model",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1586767607761993829",
       "title": "Google、Geminiに暗号解読対策を導入 広く使われる暗号を弱める利用は禁止、防御目的の作業は対象外",

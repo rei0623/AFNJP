@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:27:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:33:24 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>日本語特化の音声合成「Drama-3-Japanese v2」公開 約8万2000時間で追加学習、読み正答率は94.81%に</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1586784075891478558</link>
+      <guid isPermaLink="false">afnjp-1586784075891478558</guid>
+      <pubDate>Sun, 27 Dec 2026 16:33:24 GMT</pubDate>
+      <category>その他</category>
+      <description>Aratako氏がHugging Faceで、日本語音声合成モデル「Drama-3-Japanese v2」を公開しています。Fish Audioの音声合成モデル「Drama 3」を約8万2000時間の日本語音声で追加学習したものです。漢字の読みの指標はベー…</description>
+    </item>
     <item>
       <title>Google、Geminiに暗号解読対策を導入 広く使われる暗号を弱める利用は禁止、防御目的の作業は対象外</title>
       <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1586767607761993829</link>
@@ -94,14 +102,6 @@
       <pubDate>Tue, 22 Dec 2026 02:51:51 GMT</pubDate>
       <category>claude</category>
       <description>2026年12月21日、Anthropicは新モデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表しました。コーディング、分析、デザインの各能力を前世代から大幅に向上させつつ、トークン単価を据え置いています。無料プランの…</description>
-    </item>
-    <item>
-      <title>Moonshot AI、初の高速モデル「Kimi K3.2 Flash」を発表</title>
-      <link>https://discord.com/channels/1415350002255007784/1417459869341978704/threads/1584765285875974224</link>
-      <guid isPermaLink="false">afnjp-1584765285875974224</guid>
-      <pubDate>Tue, 22 Dec 2026 02:51:27 GMT</pubDate>
-      <category>kimi</category>
-      <description>Moonshot AIは、日常業務での速度とコスト効率を重視した初のFlashモデル「Kimi K3.2 Flash」を発表しました。100万トークンのコンテキストウィンドウと画像・動画のネイティブ入力に対応し、すでにKimi各製品で提供が始まっています。A…</description>
     </item>
   </channel>
 </rss>
