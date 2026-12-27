@@ -62,30 +62,6 @@ jobs:
         continue-on-error: true
         run: node scripts/generate-seo.mjs
 
-      # 新しい記事の X 投稿用の下書きを組み立て、Discord の #x-下書き へ送る。
-      # TYPESAFE_API_KEY があれば、送る前に要約が途中で切れていないかを下読みし、
-      # 引っかかったら注意書きを1行足す（投稿は止めない。承認するのは人）。
-      # 失敗しても Discord データの同期は止めない。
-      - name: Post X drafts to Discord
-        continue-on-error: true
-        env:
-          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
-        run: node scripts/post-x-drafts.mjs
-
-      # #x-下書き で ✅ が付いた下書きだけを X へ投稿する。
-      # ✅ を付けるのは人なので、承認しなければ何も出ない。
-      # X の鍵（X_API_KEY など）が未設定のときは何もせず正常終了する。
-      - name: Post approved drafts to X
-        continue-on-error: true
-        env:
-          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-          X_API_KEY: ${{ secrets.X_API_KEY }}
-          X_API_SECRET: ${{ secrets.X_API_SECRET }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
-        run: node scripts/post-to-x.mjs
-
       # 新着記事があれば、サイトの通知を購読している人へプッシュを送る。
       # 送るのは「新着があった」という合図だけで、中身は各ブラウザの sw.js が組み立てる。
       # push-config.json が無効、または PUSH_SEND_TOKEN が未設定なら何もしない。
@@ -99,7 +75,7 @@ jobs:
         run: |
           git add -A channels.json posts.json posts-archive.json search.json assets/posts \
                     index.html archive.html posts feed.xml sitemap.xml \
-                    .x-drafted.json .x-posted.json .push-sent.json
+                    .push-sent.json
           if git diff --cached --quiet; then
             echo "変化なし。コミットしません。"
             exit 0

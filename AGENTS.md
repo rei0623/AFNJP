@@ -44,7 +44,7 @@ Worker が止まったときの予備として残してある。cron の式は `
 ```text
 posts.json  posts-archive.json  channels.json  assets/posts/
 posts/*.html  archive.html  feed.xml  sitemap.xml  search.json
-.x-drafted.json  .x-posted.json  .push-sent.json
+.push-sent.json
 ```
 
 `index.html` の中でも、**`LEAD` / `POSTS` / `CHANNELS` / `ARCHIVE` / `STATS` のマーカー区間は自動生成**。
@@ -117,18 +117,17 @@ node scripts/web-watch.mjs --volume       # 各ソースが1日何件出して�
 | `--judge N` | 記事化ずみの判定が当たるかを実データで測る。Discord も状態も触らない |
 | `--classify N` | 発表の種類と「AIの話か」の判定を実データで測る。Discord も状態も触らない（ワークフローの mode=classify でも動く） |
 
-`post-x-drafts.mjs --dry-run N` と `tag-posts.mjs --dry-run` も同じく副作用が無い。
+`tag-posts.mjs --dry-run` も同じく副作用が無い。
 
 ## Jev（判断だけを任せるモデル）
 
 `TYPESAFE_API_KEY` があるときだけ動く。**無ければ全部スキップされ、挙動は導入前と同じ**。
-使っているのは3か所で、いずれも「コードでは書けないが答えが一意に決まる判断」だけ。
+使っているのは2か所で、いずれも「コードでは書けないが答えが一意に決まる判断」だけ。
 
 | どこ | 何を判断させているか |
 |---|---|
 | `web-watch.mjs` | URL が一致しない新着について、同じ発表の記事がアーカイブにあるか／重要度／AI関連か／発表の種類 |
 | `tag-posts.mjs` | 記事の「発表の種類」（モデル公開・機能追加・企業動向…） |
-| `post-x-drafts.mjs` | 下書きの要約が途中で切れていないか／記事より強く読めないか |
 
 守ること。
 
@@ -192,7 +191,7 @@ X の下書きを 280 字に収めるとき、空白を文の切れ目として�
 全URLが同じ日時になるところもある (Runway が該当) ので、表示ではそう断っている。
 
 **初回実行では投稿しない**
-`web-watch.mjs` も `notify-push.mjs` も `post-x-drafts.mjs` も、初回はその時点の内容を
+`web-watch.mjs` も `notify-push.mjs` も、初回はその時点の内容を
 「既読」として登録するだけ。これをしないと過去記事が数百〜数千件流れる。
 **件数を絞って登録してはいけない。** 溢れたぶんが延々と新着として出続ける
 (実際に Anthropic の過去記事372件で踏んだ)。
@@ -240,11 +239,11 @@ Google と Google DeepMind は同じ見出しの記事を同時に出す。サ�
 
 **記事の投稿に `flags: 4` を付けない**
 参考文献のリンクのプレビューが、そのままサイトのカバー画像になる（`sync-discord.mjs` の `coverUrlOf`）。
-X の下書きと同じつもりで埋め込みを抑制すると、カバーの無い記事になる。
+埋め込みを抑制すると、カバーの無い記事になる。
 
 **arena-ai の順位表は `📊 Arena ` で始まる名前で見分けている**
 `sync-discord.mjs` はこの名前の投稿を記事から除いている。名前を変えると、順位表がサイトの記事になり、
-プッシュ通知と X の下書きにも流れる。モデル名の書き方はデータ側で一斉に変わることがある
+プッシュ通知にも流れる。モデル名の書き方はデータ側で一斉に変わることがある
 (2026-10-15 に `gemini-4-argon-high` → `Gemini 4 Argon (High)`)ので、比べるときは必ず `modelKey` を通すこと。
 
 ## 状態の置き場所
@@ -258,17 +257,16 @@ X の下書きと同じつもりで埋め込みを抑制すると、カバーの
 | Arena のどの公開日まで載せたか | 順位表の投稿の最後の行 |
 | 記事の受け付け・下書き・投稿ずみ・直す指示を済ませたか | Discord のメッセージに付けた Bot の印と、#記事下書き の操作盤 |
 | プッシュ購読者 | Cloudflare KV |
-| 通知ずみ記事ID・X下書きの記録 | リポジトリ (毎時なので許容) |
+| 通知ずみ記事ID | リポジトリ (毎時なので許容) |
 
 Worker: `https://afnjp-push.big32on.workers.dev`
 `GET /selftest` で鍵まわりが健全か確認できる (真偽値だけ返す。鍵は返さない)。
 
 ## 意図的にやっていないこと
 
-**X への自動投稿** — コードは `scripts/post-to-x.mjs` にあるが**無効**。
-X API は2026年2月に無料枠を廃止し、**URL付き投稿が $0.200/件**。AFNJP の下書きは必ず
-記事リンクを含むため全件が該当し、1日約7本で月$40前後になる。割に合わないと判断した。
-鍵を Secrets に入れない限り何も起きない (`post-to-x.mjs` は何もせず正常終了する)。
+**X への投稿と、X 用の下書き** — X への投稿をやめたので、2026-12-28 に止めた。
+`post-x-drafts.mjs` と `post-to-x.mjs` は残してあるが、どのワークフローからも動かしていない。
+戻すときは README の「X への投稿(停止中)」の順に。`.x-drafted.json` を残したまま動かすと、下書きがまとめて流れる。
 
 **Perplexity の監視** — GitHub Actions の実行IPからは 0件が返る (ローカルでは取れる)。
 毎回警告が出るが他32ソースは正常なので放置している。

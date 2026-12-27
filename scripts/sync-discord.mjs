@@ -160,7 +160,7 @@ const { id: BOT_ID } = await api('/users/@me');
 const active = await api(`/guilds/${GUILD_ID}/threads/active`);
 const threads = (active.threads || [])
     .filter(t => forumIds.has(t.parent_id))
-    // Bot が置く Arena の順位表は記事ではない。サイトにもプッシュ通知にも X の下書きにも載せない
+    // Bot が置く Arena の順位表は記事ではない。サイトにもプッシュ通知にも載せない
     .filter(t => !isRankingThread(t.name))
     .map(t => ({
         t,
