@@ -2,8 +2,8 @@
  * AFNJP ─ リーク情報の候補を拾い、#リークウォッチ に出す
  *
  * #一次情報ウォッチ は公開済みの公式発表だけを扱う。そこには混ぜず、部屋ごと分けてある。
- * 候補に ✅ が付くと、いつもの流れ（article-flow.mjs）で下書きになり、
- * 人がもう一度 ✅ を付けたときだけリーク情報の部屋に出る。記事は自動では公開しない。
+ * 候補は、いつもの流れ（article-flow.mjs）で記事になり、リーク情報の部屋に出る。
+ * 自動で書くか、✅ を待つかは article-config.json（lib/auto.mjs）で決まる。
  *
  * 部屋は公開でも非公開でもよい。公開なら、候補の見出しとリンクは確認の前から参加者にも見えるので、
  * 1件ごとに「未確認」と書く。✅ を数えるのは、どちらでも承認できる人のものだけ（flow.mjs）。
@@ -89,6 +89,7 @@ const HEADER = /^\*\*確度 [高中低]\*\*｜[^\n]*\n+/;
 export const withConfidence = (body, level) =>
     `${Object.hasOwn(CONFIDENCE, level ?? '') ? CONFIDENCE[level] : CONFIDENCE.low}\n\n${body.replace(HEADER, '')}`;
 export const hasConfidence = body => HEADER.test(body);
+export const confidenceOf = body => body.match(HEADER)?.[0].trim() ?? null;
 
 /* ═══════════ 部屋 ═══════════ */
 
@@ -102,7 +103,13 @@ export function leakWatchRoom(channels) {
 
 const plain = s => s.replace(/([\\*_`~|\[\]<>])/g, '\\$1');
 
-export async function run(d, { guildId, posts, feed = fetchFeed, now = Date.now(), log = console.log }) {
+/** 部屋の最初の1通。記事がどう作られるかを参加者に伝えるので、やり方を変えたら文面も変わるようにしてある */
+const START_TITLE = 'リークウォッチを始めました';
+const startText = auto => `${SOURCE.name} の新しい記事のうち、正式発表の前とみられるものをここに出します。\n`
+    + (auto ? '**まだ確認の取れていない情報です。** 新しいモデルと新機能の話は、確度を付けて自動で記事にします。'
+        : '**まだ確認の取れていない情報です。** 運営が選んだものだけを、内容を確かめてから記事にします。');
+
+export async function run(d, { guildId, posts, auto = false, feed = fetchFeed, now = Date.now(), log = console.log }) {
     const { room, problem } = leakWatchRoom(await d.get(`/guilds/${guildId}/channels`));
     if (!room) { log(`… リーク: ${problem}。何もしません。`); return 0; }
 
@@ -123,14 +130,19 @@ export async function run(d, { guildId, posts, feed = fetchFeed, now = Date.now(
     if (!mine.length) {
         await d.send('POST', `/channels/${room.id}/messages`, {
             embeds: [{
-                title: 'リークウォッチを始めました',
-                description: `${SOURCE.name} の新しい記事のうち、正式発表の前とみられるものをここに出します。\n`
-                    + '**まだ確認の取れていない情報です。** 運営が選んだものだけを、内容を確かめてから記事にします。',
+                title: START_TITLE,
+                description: startText(auto),
                 color: 0x9b59b6,
             }],
         });
         log('✓ リーク: 始めました。これより後の記事から拾います');
         return 0;
+    }
+
+    const start = mine.find(m => m.embeds?.[0]?.title === START_TITLE);
+    if (start && start.embeds[0].description !== startText(auto)) {
+        await d.send('PATCH', `/channels/${room.id}/messages/${start.id}`, { embeds: [{ title: START_TITLE, description: startText(auto), color: 0x9b59b6 }] });
+        log('✓ リーク: 最初の案内を、いまのやり方に合わせました');
     }
 
     const started = Math.min(...mine.map(m => Date.parse(m.timestamp)));

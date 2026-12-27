@@ -23,6 +23,8 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 
+import { isNewer } from './lib/archive.mjs';
+
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
 const ARCHIVE = resolve(ROOT, 'posts-archive.json');
@@ -68,7 +70,8 @@ if (!prev?.last_id) {
     process.exit(0);
 }
 
-if (prev.last_id === newest.id) {
+// 記事が消されて1つ前の記事が先頭に来たときも、新着ではない
+if (!isNewer(newest.id, prev.last_id)) {
     console.log('✓ 新しい記事はありません。通知は送りません。');
     process.exit(0);
 }

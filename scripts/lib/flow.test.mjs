@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
-import { chmod, mkdtemp, readFile, writeFile } from 'node:fs/promises';
+import { chmod, cp, mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +9,9 @@ import { fileURLToPath } from 'node:url';
 import { createDiscord } from './discord.mjs';
 import { sealingKey, unseal } from './seal.mjs';
 import { withConfidence } from './leak.mjs';
-import { openGuild, draftRoomProblem, collect, postDrafts, publish, inspect } from './flow.mjs';
+import { openGuild, draftRoomProblem, collect, postDrafts, publish, inspect, recentTitles } from './flow.mjs';
+import { applyFixes } from './fix.mjs';
+import { parseConfig } from './auto.mjs';
 
 /*
  * 偽物の Discord。本物と同じ形の応答を、メモリの中だけで返す。
@@ -67,6 +69,28 @@ function fakeDiscord({ privateDraft = true, botPerms = ALL, failThread = null, l
             else s.press(m[1], m[2], m[3], null);
             return reply(null, 204);
         }
+        const t = s.threads.find(x => path.startsWith(`/channels/${x.id}`));
+        if (t) { // 投稿そのものへの操作
+            if (path === `/channels/${t.id}`) {
+                if (init.method === 'DELETE') {
+                    if (s.failDelete) return reply({}, 403);
+                    s.threads = s.threads.filter(x => x !== t);
+                }
+                if (init.method === 'PATCH') {
+                    if ('archived' in body) t.thread_metadata = { archived: body.archived };
+                    if (body.name) t.name = body.name;
+                }
+                return reply(t);
+            }
+            assert.equal(path, `/channels/${t.id}/messages/${t.id}`);
+            if (init.method === 'PATCH') {
+                if (t.thread_metadata?.archived) return reply({ code: 50083 }, 400);
+                assert.ok(body.content.length <= 2000);
+                Object.assign(t.body, body);
+            }
+            return reply({ id: t.id, author: { id: BOT }, content: t.body.content });
+        }
+        if ((m = path.match(/^\/channels\/(\d+)$/))) return reply({ code: 10003 }, 404);
         if ((m = path.match(/^\/channels\/(\d+)\/messages\/(\d+)$/))) {
             const msg = find(m[1], m[2]);
             if (init.method === 'PATCH') Object.assign(msg, body, { edited_timestamp: new Date(s.clock).toISOString() });
@@ -353,31 +377,297 @@ test('リークの候補は専用の部屋から受け付け、確度の行が�
     assert.equal(s.threads[0].parent_id, LEAK);
 });
 
+/* ── 確認なしの自動投稿 ── */
+
+const AUTO = parseConfig(JSON.stringify({ autoKinds: ['model', 'feature'], autoSince: new Date(NOW - 3600e3).toISOString(), confirmDraft: false }));
+const CHECKED = { ...AUTO, review: true };
+/** 5分ごとの1回ぶん。受け付けて、書けたことにして、投稿するまで */
+async function round(d, g, config, make = i => written(i.watchId), now = NOW) {
+    const items = await collect(d, g, { ...limits, now, config });
+    if (items.length) await postDrafts(d, g, { items, results: items.map(make), posts, config, ...quiet });
+    await publish(d, g, quiet);
+    return items;
+}
+
+test('自動: モデル公開と機能追加だけが、✅ も確認もなしで1本ずつ投稿される', async () => {
+    const s = fakeDiscord();
+    const at = min => ({ timestamp: new Date(NOW - min * 60e3).toISOString() });
+    const put = (n, title, over = {}, msg = {}) => watchPost(s, { embed: { url: `https://blog.google/${n}`, title, ...over }, msg });
+    put('model', '🔥 ［モデル公開］Gemini 6');
+    put('feature', '［機能追加］Canvas の共有');
+    put('dup', '［モデル公開］Gemini 6 | Google DeepMind');
+    put('tool', '［開発者向け］ADK 3');
+    put('none', '新しい話');
+    put('fake', '新しい話 ［モデル公開］');
+    put('maybe', '［モデル公開］Gemini 5.9', { description: '🟡 記事化ずみかもしれない' });
+    put('rumor', '🗣 ［モデル公開］Gemini 7');
+    put('old', '［モデル公開］Gemini 5', {}, at(90));
+    put('person', '［モデル公開］Gemini 8', {}, { author: { id: STRANGER } });
+    const { d, g } = await open(s);
+    const got = [];
+    const make = i => ({ ...written(i.watchId), title: i.title });
+    for (let i = 0; i < 4; i++) got.push(...await round(d, g, AUTO, make));
+    assert.deepEqual(got.map(i => i.url.split('/').pop()), ['model', 'feature']);
+    assert.ok(got.every(i => i.auto));
+    assert.equal(s.threads.length, 2);
+    const panel = s.messages.get(DRAFT)[0];
+    assert.match(panel.embeds[0].description, /に投稿しました[^]*古い言葉 → 新しい言葉/);
+    assert.deepEqual(Object.keys(panel.users), ['🚀'], '選ぶための印は付けない');
+
+    // ほかの種類も、✅ を1回付ければ投稿まで進む
+    s.press(WATCH, s.messages.get(WATCH).find(m => m.embeds[0].url.endsWith('/tool')).id, '✅', OWNER);
+    const [tool] = await round(d, g, AUTO, make);
+    assert.equal(tool.auto, undefined);
+    assert.equal(s.threads.length, 3);
+});
+
+test('自動: 切り替えていない、または設定が壊れているときは、✅ と確認を待つ', async () => {
+    const at = new Date(NOW - 3600e3).toISOString();
+    for (const text of ['', '{', '[]', '{}', '{"autoKinds":["model"],"autoSince":null}', '{"autoKinds":["model"],"autoSince":"いつか"}', '{"autoKinds":[],"autoSince":"2026-01-01T00:00:00Z"}', '{"autoKinds":["other","x"],"autoSince":"2026-01-01T00:00:00Z"}', `{"autoKinds":["feature"],"autoSince":"${at}"}`]) {
+        const s = fakeDiscord({ leak: !text.includes('feature') });
+        watchPost(s);
+        s.add(LEAK_WATCH, { embeds: [{ url: 'https://www.testingcatalog.com/x/', title: 'X', description: '🗣' }] });
+        const { d, g } = await open(s);
+        assert.deepEqual(await collect(d, g, { ...limits, config: parseConfig(text) }), [], text);
+        assert.equal(parseConfig(text).confirm, true);
+    }
+});
+
+test('自動: 下書きの部屋にある古い下書きは、切り替えても勝手に投稿されない', async () => {
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    await postDrafts(d, g, { items: [{ watchId: '1', url: URL_, title: 'x' }], results: [written('1')], posts, ...quiet });
+    for (let i = 0; i < 2; i++) await round(d, g, AUTO);
+    assert.equal(s.threads.length, 0);
+});
+
+test('自動: 種類違い・重複・読めない・形が悪いものは投稿せず、🔁 なら書く', async () => {
+    for (const bad of [{ ok: false, reason: 'other_kind' }, { ok: false, reason: 'duplicate' }, { ok: false, reason: 'unreadable' }, { ok: true, title: 'x', body: '短い', rooms: [] }]) {
+        const s = fakeDiscord();
+        watchPost(s);
+        const { d, g } = await open(s);
+        await round(d, g, AUTO, i => ({ watchId: i.watchId, ...bad }));
+        await round(d, g, AUTO);
+        assert.equal(s.threads.length, 0);
+        const [panel] = s.messages.get(DRAFT);
+        assert.match(panel.embeds[0].description, ['other_kind', 'duplicate'].includes(bad.reason) ? /自動では記事にしませんでした/ : /記事を書けませんでした/);
+        s.press(DRAFT, panel.id, '🔁', OWNER);
+        const [again] = await round(d, g, AUTO);
+        assert.equal(again.auto, undefined, '人が押したら、種類や重複はもう問わない');
+        assert.equal(s.threads.length, 1);
+    }
+});
+
+test('自動: 利用枠が切れているあいだは新着を待たせ、戻ったら続ける。人の ✅ は待たせない', async () => {
+    const s = fakeDiscord();
+    for (let i = 0; i < 6; i++) watchPost(s, { embed: { url: `https://blog.google/${i}`, title: `［機能追加］その${i}` } });
+    const { d, g } = await open(s);
+    const limited = i => ({ watchId: i.watchId, ok: false, reason: 'limit' });
+    const title = i => ({ ...written(i.watchId), title: i.title });
+    await round(d, g, AUTO, limited);
+    const n = s.messages.get(DRAFT).length;
+    assert.deepEqual(await round(d, g, AUTO, limited, NOW + 300e3), []);
+    assert.equal(s.messages.get(DRAFT).length, n, '順番待ちの知らせが増えない');
+    const w = watchPost(s, { embed: { url: 'https://blog.google/hand', title: '［研究・評価］人が選んだもの' } });
+    s.press(WATCH, w.id, '✅', OWNER);
+    assert.deepEqual((await round(d, g, AUTO, title, NOW + 600e3)).map(i => i.url), ['https://blog.google/hand']);
+    const later = [];
+    s.clock = NOW + 3700e3;
+    for (let i = 0; i < 4; i++) later.push(...await round(d, g, AUTO, title, s.clock));
+    assert.ok(later.slice(0, 2).every(i => i.auto && i.panelId), '順番待ちだったものが先。種類の確かめも残る');
+    assert.equal(s.threads.length, 7);
+});
+
+test('自動: 部屋に迷ったら第1候補に出して書き添え、タグ必須なら止まる', async () => {
+    const s = fakeDiscord();
+    watchPost(s);
+    const { d, g } = await open(s);
+    await round(d, g, AUTO, i => ({ ...written(i.watchId), rooms: ['google', 'gemini'] }));
+    assert.equal(s.threads[0].parent_id, GOOGLE);
+    assert.match(s.messages.get(DRAFT)[0].embeds[0].description, new RegExp(`部屋に迷いました。ほかの候補: <#${GEMINI}>`));
+
+    const b = fakeDiscord();
+    watchPost(b);
+    const o = await open(b);
+    o.g.rooms.find(x => x.id === GEMINI).needsTag = true;
+    await round(o.d, o.g, AUTO);
+    assert.equal(b.threads.length, 0);
+    assert.match(b.messages.get(DRAFT)[0].embeds[0].description, /よければ ✅/);
+});
+
+test('自動: 投稿に失敗しても失われず、直れば1本だけ出る', async () => {
+    const s = fakeDiscord({ failThread: 500 });
+    watchPost(s);
+    const { d, g } = await open(s);
+    await round(d, g, AUTO);
+    assert.equal(s.threads.length, 0);
+    s.failThread = null;
+    await round(d, g, AUTO);
+    await round(d, g, AUTO);
+    assert.equal(s.threads.length, 1);
+});
+
+test('自動: リークは確度の行が付いたものだけが、リーク情報の部屋に出る', async () => {
+    const s = fakeDiscord({ leak: true });
+    for (const n of ['a', 'b']) s.add(LEAK_WATCH, { embeds: [{ url: `https://www.testingcatalog.com/${n}/`, title: `OpenAI prepares ${n}`, description: '🗣' }] });
+    const { d, g } = await open(s);
+    await round(d, g, AUTO, i => ({ ...written(i.watchId), title: i.title, body: i.url.endsWith('/a/') ? withConfidence(written('1').body, 'low') : written('1').body }));
+    assert.deepEqual(s.threads.map(t => [t.parent_id, t.body.content.slice(0, 8)]), [[LEAK, '**確度 低**']]);
+});
+
+test('重複の判定に見せるのは、記事の部屋に最近出た投稿の見出しだけ', async () => {
+    const s = fakeDiscord();
+    const id = ms => String(BigInt(ms - 1420070400000) << 22n);
+    s.threads.push({ id: id(NOW - 3600e3), parent_id: GEMINI, name: '🚨Gemini 6 を発表' }, { id: id(NOW - 3700e3), parent_id: WATCH, name: '運営の話' },
+        { id: id(NOW - 30 * 86400e3), parent_id: GEMINI, name: '古い記事' }, { id: id(NOW), parent_id: GEMINI, name: '📊 Arena 文章' });
+    const { d, g } = await open(s);
+    assert.deepEqual(await recentTitles(d, g, NOW), ['Gemini 6 を発表']);
+});
+
+test('見直しを使う設定: 通っていない記事は投稿せず、理由を出して人の ✅ を待つ', async () => {
+    for (const [hold, text] of [[{ why: 'unresolved', points: ['数字: 「3倍」 https://evil.example <@1> [x](y)'] }, /直し方を決められない[^]*数字: 「3倍」/], [undefined, /見直しができませんでした/], [{ why: '勝手な文 https://evil.example' }, /見直しができませんでした/]]) {
+        const s = fakeDiscord();
+        watchPost(s);
+        const { d, g } = await open(s);
+        for (let i = 0; i < 2; i++) await round(d, g, CHECKED, i => ({ ...written(i.watchId), hold }));
+        assert.equal(s.threads.length, 0);
+        const [panel] = s.messages.get(DRAFT);
+        assert.match(panel.embeds[0].description, text);
+        assert.ok(!/evil|<@|\]\(/.test(panel.embeds[0].description));
+        s.press(DRAFT, panel.id, '✅', OWNER);
+        await round(d, g, CHECKED);
+        assert.equal(s.threads.length, 1);
+    }
+    const s = fakeDiscord();
+    watchPost(s);
+    const { d, g } = await open(s);
+    await round(d, g, CHECKED, i => ({ ...written(i.watchId), fixed: 2, hold: null }));
+    assert.match(s.messages.get(DRAFT)[0].embeds[0].description, /に投稿しました\n🔎 AI の見直しで 2 か所を直しました/);
+});
+
+test('記事下書きのメッセージや投稿を消しても、同じ新着はもう一度記事にならない', async () => {
+    const make = { posted: undefined, failed: i => ({ watchId: i.watchId, ok: false, reason: 'unreadable' }), limited: i => ({ watchId: i.watchId, ok: false, reason: 'limit' }), held: i => ({ ...written(i.watchId), hold: { why: 'reject', points: [] } }) };
+    for (const [name, how] of Object.entries(make)) {
+        for (const what of ['操作盤だけ', '本文だけ', '全部', '投稿も']) {
+            const s = fakeDiscord();
+            const w = watchPost(s);
+            const { d, g } = await open(s);
+            await round(d, g, CHECKED, how ?? (i => ({ ...written(i.watchId), hold: null })));
+            const n = s.threads.length, box = s.messages.get(DRAFT);
+            s.messages.set(DRAFT, what === '操作盤だけ' ? box.slice(1) : what === '本文だけ' ? box.slice(0, 1) : []);
+            if (what === '投稿も') s.threads = [];
+            s.press(WATCH, w.id, '✅', OWNER); // あとから ✅ を付けても同じ
+            const later = name === 'limited' && what === '本文だけ' ? NOW : NOW + 2 * 3600e3;
+            for (let i = 0; i < 3; i++) assert.deepEqual(await round(d, g, AUTO, undefined, later), [], `${name} ${what}`);
+            await applyFixes(d, g, quiet);
+            assert.equal(s.threads.length, what === '投稿も' ? 0 : n, `${name} ${what}`);
+        }
+    }
+});
+
+/* ── 投稿したあとに直す ── */
+
+async function posted({ leak = false } = {}) {
+    const s = fakeDiscord({ leak });
+    if (leak) s.add(LEAK_WATCH, { embeds: [{ url: 'https://www.testingcatalog.com/a/', title: 'OpenAI prepares a', description: '🗣' }] });
+    else watchPost(s);
+    const { d, g } = await open(s);
+    await round(d, g, AUTO, i => ({ ...written(i.watchId), body: leak ? withConfidence(written('1').body, 'mid') : written('1').body }));
+    const [panel, body] = s.messages.get(DRAFT);
+    const say = async (content, { to = panel.id, by = OWNER } = {}) => {
+        s.add(DRAFT, { author: { id: by }, content, message_reference: { message_id: to } });
+        await applyFixes(d, g, quiet);
+        const [last] = s.messages.get(DRAFT);
+        return last.author.id === BOT ? last.content : null;
+    };
+    return { s, d, g, panel, body, say, thread: s.threads[0] };
+}
+
+test('直す: 言葉の置き換えは本文とタイトルに効き、同じ指示を二度実行しない', async () => {
+    const x = await posted();
+    x.thread.thread_metadata = { archived: true };
+    assert.match(await x.say('Gemini 6 → Gemini 6.5\n要約です -> 要点です'), /直しました（2か所）/);
+    assert.equal(x.thread.name, '🚨Google「Gemini 6.5」を発表');
+    assert.ok(x.thread.body.content.startsWith('要点です'));
+    assert.equal(x.body.content, x.thread.body.content, '写しもそろう');
+    const n = x.s.writes.length;
+    await applyFixes(x.d, x.g, quiet);
+    assert.equal(x.s.writes.length, n);
+    // 本文の写しへの返信でもよい。かぎかっこで囲んでも通じる
+    assert.match(await x.say('「要点です」→「要約です」', { to: x.body.id }), /1か所/);
+    assert.ok(x.thread.body.content.startsWith('要約です'));
+});
+
+test('直す: 見つからない・短すぎる・長すぎる・出典が消える・読み取れない指示では、何も変えない', async () => {
+    const x = await posted();
+    const before = JSON.stringify(x.thread);
+    assert.match(await x.say('要約です → 要点です\n無い言葉 → 何か'), /「無い言葉」が記事に見つかりませんでした/);
+    assert.match(await x.say('6 → 7'), /短すぎて/);
+    assert.match(await x.say(`要約です → ${'あ'.repeat(1900)}`), /上限の2000字を超えます/);
+    assert.match(await x.say('blog.google → example.com'), /出典のURLが無くなる/);
+    assert.match(await x.say('なんか変'), /直し方が読み取れませんでした/);
+    assert.equal(JSON.stringify(x.thread), before);
+    assert.equal(await x.say('要約です → 乗っ取り', { by: STRANGER }), null, '所有者でない人の返信は無視する');
+    assert.equal(JSON.stringify(x.thread), before);
+});
+
+test('直す: 全文を差し替えても、出典のURLとリークの確度の行は残る', async () => {
+    const x = await posted({ leak: true });
+    assert.match(await x.say(`# 新しい題\n\n直した要約。\n\n## 詳細\n\n${para}\n\n## 影響\n\n${para}`), /差し替えました/);
+    assert.equal(x.thread.name, '🚨新しい題');
+    assert.match(x.thread.body.content, /^\*\*確度 中\*\*[^]*直した要約[^]*## 参考文献\n\n- https:\/\/www\.testingcatalog\.com\/a\/$/);
+});
+
+test('直す: 部屋を移すと出し直し、返信の付いた投稿や消せない投稿は残して知らせる', async () => {
+    const x = await posted();
+    assert.match(await x.say(`<#${WATCH}>`), /記事の部屋ではない/);
+    assert.match(await x.say(`<#${OTHER}>`), /に移しました/);
+    assert.deepEqual(x.s.threads.map(t => t.parent_id), [OTHER]);
+    assert.match(x.panel.embeds[0].description, new RegExp(`<#${x.s.threads[0].id}> に投稿しました`));
+    assert.match(await x.say('要約です → 要点です'), /直しました/, '移したあとも直せる');
+    x.s.failDelete = true;
+    assert.match(await x.say(`<#${GEMINI}>`), /長押しして消してください/);
+    x.s.threads.at(-1).message_count = 2;
+    assert.match(await x.say(`<#${GOOGLE}>`), /返信が付いているので残しました/);
+    x.s.threads = [];
+    assert.match(await x.say('要点です → 要約です'), /もう消えています/);
+});
+
 /* ── 記事を書く側を、偽物の claude で通す ── */
 
 /** drafts を順に返す偽の claude で write-article.mjs を動かし、呼ばれ方と結果を返す */
-async function writeWith(drafts, { url = URL_, answer = {} } = {}) {
+async function writeWith(drafts, { url = URL_, answer = {}, item = {}, recent = [], review = null, reviewError = null } = {}) {
     const dir = await mkdtemp(join(tmpdir(), 'fake-claude-'));
     const bin = join(dir, 'claude'), seen = join(dir, 'seen.jsonl'), outFile = join(dir, 'out');
     await writeFile(outFile, '');
     await writeFile(seen, '');
     await writeFile(bin, `#!${process.execPath}
 const fs = require('fs'); const prompt = fs.readFileSync(0, 'utf8');
-const n = fs.readFileSync(${JSON.stringify(seen)}, 'utf8').split('\\n').length - 1;
-fs.appendFileSync(${JSON.stringify(seen)}, JSON.stringify({ args: process.argv.slice(2), env: Object.keys(process.env), prompt }) + '\\n');
+const reviewing = process.argv.some(a => a.endsWith('review.md')); const n = fs.readFileSync(${JSON.stringify(seen)}, 'utf8').split('\\n').filter(l => l && !JSON.parse(l).reviewing).length;
+fs.appendFileSync(${JSON.stringify(seen)}, JSON.stringify({ reviewing, args: process.argv.slice(2), env: Object.keys(process.env), prompt }) + '\\n');
 const p = o => console.log(JSON.stringify(o));
-if (!n) p({ type: 'assistant', message: { content: [{ type: 'tool_use', id: 'a', name: 'WebFetch', input: { url: ${JSON.stringify(url)} } }] } });
-if (!n) p({ type: 'user', message: { content: [{ type: 'tool_result', tool_use_id: 'a', content: 'ok' }] } });
-p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 'ok', title: 'Google「Gemini 6」を発表', body: ${JSON.stringify(drafts)}[n], rooms: ['gemini', 'google'], ...${JSON.stringify(answer)} } });
+if (!n || reviewing) p({ type: 'assistant', message: { content: [{ type: 'tool_use', id: 'a', name: 'WebFetch', input: { url: ${JSON.stringify(url)} } }] } });
+if (!n || reviewing) p({ type: 'user', message: { content: [{ type: 'tool_result', tool_use_id: 'a', content: 'ok' }] } });
+if (reviewing) p(${JSON.stringify(reviewError)} ? { type: 'result', is_error: true, result: ${JSON.stringify(reviewError)} } : { type: 'result', is_error: false, num_turns: 2, structured_output: { status: 'ok', fixes: [], unresolved: [], ...${JSON.stringify(review)} } });
+else p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 'ok', title: 'Google「Gemini 6」を発表', body: ${JSON.stringify(drafts)}[n], rooms: ['gemini', 'google'], ...${JSON.stringify(answer)} } });
 `);
     await chmod(bin, 0o755);
+    // 見直しを試すときは、設定だけを変えた写しで動かす
+    let script = fileURLToPath(new URL('../write-article.mjs', import.meta.url));
+    if (review || reviewError) {
+        const root = fileURLToPath(new URL('../..', import.meta.url));
+        for (const f of ['scripts', 'prompts', 'posts-archive.json', 'article-config.json']) await cp(join(root, f), join(dir, f), { recursive: true });
+        const c = JSON.parse(await readFile(join(dir, 'article-config.json'), 'utf8'));
+        await writeFile(join(dir, 'article-config.json'), JSON.stringify({ ...c, review: true }));
+        script = join(dir, 'scripts/write-article.mjs');
+    }
     let log = '';
     const code = await new Promise(done => {
-        const p = spawn(process.execPath, [fileURLToPath(new URL('../write-article.mjs', import.meta.url))], {
+        const p = spawn(process.execPath, [script], {
             env: {
                 PATH: process.env.PATH, HOME: dir, CLAUDE_BIN: bin, GITHUB_OUTPUT: outFile,
                 SEAL_KEY: sealingKey('dummy-bot', '1'), CLAUDE_CODE_OAUTH_TOKEN: 'dummy', DISCORD_BOT_TOKEN: 'must-not-leak', GITHUB_TOKEN: 'must-not-leak',
-                ITEMS: JSON.stringify([{ watchId: '1', url, title: 'Gemini 6' }]),
+                ITEMS: JSON.stringify([{ watchId: '1', url, title: 'Gemini 6', ...item }]), RECENT: JSON.stringify(recent),
                 ROOMS: JSON.stringify([{ name: 'gemini', category: 'Google' }, { name: 'google', category: 'Google' }]),
             },
         });
@@ -386,9 +676,10 @@ p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 
         p.on('close', done);
     });
     assert.equal(code, 0, log);
-    const runs = (await readFile(seen, 'utf8')).trim().split('\n').map(l => JSON.parse(l));
+    const all = (await readFile(seen, 'utf8')).trim().split('\n').map(l => JSON.parse(l));
+    const runs = all.filter(x => !x.reviewing), reviews = all.filter(x => x.reviewing);
     const output = await readFile(outFile, 'utf8');
-    return { runs, log, output, result: JSON.parse(unseal(output.replace('results=', '').trim(), 'dummy-bot', '1'))[0] };
+    return { runs, reviews, log, output, result: JSON.parse(unseal(output.replace('results=', '').trim(), 'dummy-bot', '1'))[0] };
 }
 
 test('write-article: 形が悪ければ1度書き直させ、秘密を渡さない', async () => {
@@ -422,10 +713,53 @@ test('write-article: リークだけに専用の決まりを渡し、確度の�
     const good = written('1').body;
     const schemaOf = r => JSON.parse(r.args[r.args.indexOf('--json-schema') + 1]);
     const a = await writeWith([good], { url: 'https://www.testingcatalog.com/x/', answer: { confidence: 'mid' } });
+    assert.equal(a.reviews.length, 0, 'いまの設定では、1本につき1回しか動かさない');
     assert.match(a.runs[0].prompt, /正式発表の前の情報/);
     assert.ok(schemaOf(a.runs[0]).required.includes('confidence'));
     assert.equal(a.result.body, withConfidence(good, 'mid'));
     const b = await writeWith([good]);
     assert.ok(!/正式発表の前の情報/.test(b.runs[0].prompt) && !schemaOf(b.runs[0]).properties.confidence);
     assert.equal(b.result.body, good);
+});
+
+test('write-article: 自動の新着だけ、種類と重複を先に確かめさせる', async () => {
+    const good = written('1').body, item = { auto: true };
+    const a = await writeWith([good], { item, recent: ['Gemini 5.9 を発表'], answer: { kind: 'model' } });
+    assert.match(a.runs[0].prompt, /「モデル公開」（model）と「機能追加」（feature）[^]*Gemini 5\.9 を発表/);
+    assert.equal(a.result.ok, true);
+    for (const [answer, reason] of [[{ kind: 'research' }, 'other_kind'], [{}, 'other_kind'], [{ status: 'other_kind', kind: 'other' }, 'other_kind'], [{ status: 'duplicate', kind: 'model' }, 'duplicate']]) {
+        const r = await writeWith([good], { item, answer });
+        assert.deepEqual([r.runs.length, r.result.ok, r.result.reason], [1, false, reason]);
+    }
+    const hand = await writeWith([good], { recent: ['Gemini 5.9 を発表'] });
+    assert.ok(!/記事にするかどうか|Gemini 5\.9/.test(hand.runs[0].prompt), '人が選んだものは問わない');
+});
+
+test('write-article: 見直しを使う設定なら、書いた回とは別の回が、記事と出典のURLだけを渡されて見直す', async () => {
+    const good = written('1').body;
+    const a = await writeWith([good], { recent: ['Gemini 5.9 を発表'], item: { auto: true }, answer: { kind: 'model' }, review: { fixes: [{ issue: 'name', from: 'Gemini 6', to: 'Gemini 6 Pro' }, { issue: 'number', from: '要約です。', to: '要点です。' }] } });
+    assert.equal(a.reviews.length, 1);
+    const [v] = a.reviews;
+    assert.match(v.prompt, /出典のURL: https:\/\/blog\.google\/gemini-6[^]*要約です/);
+    assert.ok(!/部屋の一覧|最近の記事|書き直し/.test(v.prompt), '書いた回に渡したものは渡さない');
+    assert.ok(!v.env.includes('DISCORD_BOT_TOKEN') && !v.env.includes('GITHUB_TOKEN'));
+    assert.deepEqual([a.result.ok, a.result.title, a.result.fixed, a.result.hold], [true, 'Google「Gemini 6 Pro」を発表', 2, null]);
+    assert.ok(a.result.body.startsWith('要点です。'));
+    assert.ok(!/要約|要点|Gemini 6 Pro/.test(a.log + a.output), '何を直したかも、公開の記録に出さない');
+
+    const held = async o => { const x = await writeWith([good], o); return [x.result.ok, x.result.hold?.why ?? x.result.reason]; };
+    assert.deepEqual(await held({ review: { unresolved: [{ issue: 'number', quote: '要約です' }] } }), [true, 'unresolved']);
+    assert.deepEqual(await held({ review: { status: 'reject' } }), [true, 'reject']);
+    assert.deepEqual(await held({ review: { status: 'unreadable' } }), [true, 'unread']);
+    assert.deepEqual(await held({ reviewError: 'boom' }), [true, 'unread']);
+    assert.deepEqual(await held({ reviewError: "You've hit your usage limit" }), [false, 'limit'], '枠が戻ったら最初から書き直す');
+});
+
+test('write-article: 見直しを使う設定なら、リークの確度は、書いた回と見直した回の低いほうになる', async () => {
+    const good = written('1').body, url = 'https://www.testingcatalog.com/x/';
+    for (const [w, v, want] of [['high', 'low', 'low'], ['mid', 'high', 'mid'], ['high', 'high', 'high']]) {
+        const x = await writeWith([good], { url, answer: { confidence: w }, review: { confidence: v } });
+        assert.equal(x.result.body, withConfidence(good, want));
+        assert.match(x.reviews[0].prompt, /正式発表の前の情報/);
+    }
 });

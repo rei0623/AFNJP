@@ -2,10 +2,10 @@
 /**
  * AFNJP ─ 一次情報ウォッチの新着を、記事にして投稿するまで
  *
- *   #一次情報ウォッチ の新着に ✅ → 記事を書く（write-article.mjs）
- *     → #記事下書き に出る → 読んで ✅ か番号 → その部屋のフォーラムへ投稿
+ *   #一次情報ウォッチ の新着 → 記事を書く（write-article.mjs）→ #記事下書き に記録 → 部屋のフォーラムへ投稿
+ *     → 直すところがあれば、#記事下書き の記録に返信する
  *
- * 「人が確かめてから出す」を崩さないため、✅ なしでは何も投稿しない。
+ * どの新着を ✅ なしで記事にするか、投稿の前に確認を待つかは article-config.json で決める。
  * 流れと歯止めの説明は scripts/lib/flow.mjs の冒頭にある。
  *
  * 使い方:
@@ -29,7 +29,10 @@ import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 
 import { createDiscord } from './lib/discord.mjs';
-import { openGuild, draftRoomProblem, collect, postDrafts, publish, inspect } from './lib/flow.mjs';
+import { openGuild, draftRoomProblem, collect, postDrafts, publish, inspect, recentTitles } from './lib/flow.mjs';
+import { applyFixes } from './lib/fix.mjs';
+import { parseConfig } from './lib/auto.mjs';
+import { KIND_LABEL } from './lib/kinds.mjs';
 import { rankRooms } from './lib/rooms.mjs';
 import { sealingKey, unseal } from './lib/seal.mjs';
 
@@ -77,12 +80,19 @@ const g = await openGuild(d, {
     approvers: (env.ARTICLE_APPROVERS || '').split(',').map(s => s.trim()).filter(s => /^\d+$/.test(s)),
 });
 
+// 自動で書くか、✅ を待つか。読めなければ「✅ を待つ」になる
+const config = parseConfig(await readFile(resolve(ROOT, 'article-config.json'), 'utf8').catch(() => ''));
+
 if (has('--check')) {
     const list = await inspect(d, g, { hasWriter: env.HAS_WRITER === 'true' });
     const text = list.length
         ? `足りない設定が ${list.length} 件あります。\n\n${list.map(x => `- ${x}`).join('\n')}`
         : '準備完了です。#一次情報ウォッチ の新着に ✅ を付けると動きます。';
     console.log(text);
+    console.log(config.since === null ? 'いまの形: ✅ を付けた新着だけを記事にします。'
+        : `いまの形: ${config.kinds.map(k => KIND_LABEL[k]).join('・')} を自動で記事にします（${new Date(config.since).toISOString()} より後の新着）。`);
+    console.log(config.confirm ? '投稿の前に、#記事下書き で ✅ を待ちます。' : '投稿の前の確認はありません。');
+    if (config.review) console.log('投稿の前に、別の回で出典と照らします。');
     if (env.GITHUB_STEP_SUMMARY) await appendFile(env.GITHUB_STEP_SUMMARY, `## 記事の自動化の設定\n\n${text}\n`);
     process.exit(0);
 }
@@ -102,15 +112,17 @@ if (has('--draft')) {
         // 書く側が落ちたか、封を開けられなかった。どちらも「書けなかった」として出し、🔁 でやり直せるようにする
         console.log('… 書く側の結果を受け取れませんでした。');
     }
-    await postDrafts(d, g, { items: JSON.parse(env.ITEMS || '[]'), results, posts });
+    await postDrafts(d, g, { items: JSON.parse(env.ITEMS || '[]'), results, posts, config });
+    await publish(d, g, {}); // 確認なしの下書きを、続けて投稿する
 }
 
 if (has('--intake')) {
     await publish(d, g, {});
+    await applyFixes(d, g).catch(e => console.log(`::warning::投稿を直す処理が止まりました: ${e.message}`));
     let items = [];
     if (env.HAS_WRITER === 'true') {
         try {
-            items = await collect(d, g, { perRun: PER_RUN });
+            items = await collect(d, g, { perRun: PER_RUN, config });
         } catch (e) {
             // リアクションを付けられないときなど。書き始めずに終える
             console.log(`::warning::新着を受け付けられませんでした: ${e.message}`);
@@ -121,8 +133,10 @@ if (has('--intake')) {
     if (env.GITHUB_OUTPUT && !d.dryRun) {
         // 書く側に渡すのは、URLと見出しと部屋の名前だけ
         const rooms = g.rooms.map(r => ({ name: r.name, category: r.category }));
+        // 重複の判定に使う見出し。公開の部屋に出ている投稿の名前なので、そのまま渡してよい
+        const recent = items.some(i => i.auto) ? await recentTitles(d, g) : [];
         await appendFile(env.GITHUB_OUTPUT,
-            `count=${items.length}\nitems=${JSON.stringify(items)}\nrooms=${JSON.stringify(rooms)}\n`
+            `count=${items.length}\nitems=${JSON.stringify(items)}\nrooms=${JSON.stringify(rooms)}\nrecent=${JSON.stringify(recent)}\n`
             + `seal_key=${sealingKey(env.DISCORD_BOT_TOKEN, env.GITHUB_RUN_ID)}\n`);
     }
 }

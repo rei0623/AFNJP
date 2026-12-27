@@ -170,10 +170,13 @@ self.addEventListener('push', event => {
          *   idx > 0    … その手前までが新着
          *   idx === -1 … 前回の記事が一覧から押し出されている＝全部が新着
          * 最後の場合に1件としていたため、まとめて出たときに1本しか通知されなかった。
+         * ただし、前回の記事が消されたときも idx は -1 になる。ID は投稿した順に大きくなるので、
+         * 前回より大きいものだけを新着と数える。
          */
         const idx = last ? posts.findIndex(p => String(p.id) === last) : -1;
         if (idx === 0) return; // 新着なし
-        const fresh = idx > 0 ? posts.slice(0, idx) : posts;
+        const later = p => { try { return !last || BigInt(p.id) > BigInt(last); } catch { return true; } };
+        const fresh = idx > 0 ? posts.slice(0, idx) : posts.filter(later);
         if (!fresh.length) return;
 
         /*
