@@ -94,6 +94,16 @@ if (has('--check')) {
     console.log(config.confirm ? '投稿の前に、#記事下書き で ✅ を待ちます。' : '投稿の前の確認はありません。');
     console.log(config.links === null ? '#記事下書き に貼られたリンクは記事にしません。' : `#記事下書き に貼られたリンクを記事にします（${new Date(config.links).toISOString()} より後のメッセージ）。`);
     if (config.review) console.log('投稿の前に、別の回で出典と照らします。');
+    if (g.draftRoom) {
+        // 片づけの下調べ。数えるだけで、中身は出さない
+        const { history } = await import('./lib/flow.mjs');
+        const { readPanel } = await import('./lib/article.mjs');
+        const all = await history(d, g.draftRoom.id, 50);
+        const kinds = {}, ids = new Set();
+        for (const m of all) { const p = readPanel(m, g.botId); if (p?.bodyId && ['draft', 'posted', 'dropped'].includes(p.kind)) { const b = all.find(x => x.id === p.bodyId); const k = `${p.kind}/${b ? (b.author?.id === g.botId ? 'Botの本文あり' : 'Bot以外') : '本文なし'}`; kinds[k] = (kinds[k] || 0) + 1; if (b) ids.add(b.id); } }
+        const loose = all.filter(m => m.author?.id === g.botId && /\n## 参考文献\n/.test(m.content) && !ids.has(m.id)).length;
+        console.log(`下調べ: 部屋のメッセージ ${all.length} 件 / ${JSON.stringify(kinds)} / 操作盤の無い本文 ${loose} 件`);
+    }
     if (env.GITHUB_STEP_SUMMARY) await appendFile(env.GITHUB_STEP_SUMMARY, `## 記事の自動化の設定\n\n${text}\n`);
     process.exit(0);
 }
