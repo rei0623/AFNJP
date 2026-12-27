@@ -1,9 +1,35 @@
 {
-  "generated_at": "2026-12-27T22:17:41.336Z",
+  "generated_at": "2026-12-27T23:17:57.227Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 743,
+  "count": 744,
   "posts": [
+    {
+      "id": "1586882123137024274",
+      "title": "ChatGPTがSpotifyの内蔵音楽プレーヤーを準備中か 会話画面で曲をフル再生する画面が浮上",
+      "channel": "リーク情報",
+      "category": "リーク情報",
+      "date": "2026-12-27T23:03:01.000Z",
+      "excerpt": "ChatGPTのチャット画面に、Spotifyの音楽プレーヤーが組み込まれる可能性が出てきました。TestingCatalogが2026年12月27日、アプリ研究者の@nimaowji氏がXに投稿した内容と画面をもとに報じたものです。OpenAIとSpoti…",
+      "lead": "ChatGPTのチャット画面に、Spotifyの音楽プレーヤーが組み込まれる可能性が出てきました。TestingCatalogが2026年12月27日、アプリ研究者の@nimaowji氏がXに投稿した内容と画面をもとに報じたものです。OpenAIとSpotifyはこの内蔵プレーヤーを正式には発表しておらず、公開時期も示されていません。",
+      "headings": [
+        "報じられた機能と画面",
+        "既存のSpotify連携との違い",
+        "まだ分かっていないこと",
+        "今後の展望"
+      ],
+      "source_url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/",
+      "source_urls": [
+        "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/"
+      ],
+      "source_label": "testingcatalog.com",
+      "cover": "assets/posts/1586882123137024274.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586882123137024274",
+      "first_seen": "2026-12-27T23:03:01.000Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
     {
       "id": "1586784075891478558",
       "title": "日本語特化の音声合成「Drama-3-Japanese v2」公開 約8万2000時間で追加学習、読み正答率は94.81%に",

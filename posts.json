@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-27T22:17:41.344Z",
+  "generated_at": "2026-12-27T23:17:57.234Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1586882123137024274",
+      "title": "ChatGPTがSpotifyの内蔵音楽プレーヤーを準備中か 会話画面で曲をフル再生する画面が浮上",
+      "channel": "リーク情報",
+      "category": "リーク情報",
+      "date": "2026-12-27T23:03:01.000Z",
+      "excerpt": "ChatGPTのチャット画面に、Spotifyの音楽プレーヤーが組み込まれる可能性が出てきました。TestingCatalogが2026年12月27日、アプリ研究者の@nimaowji氏がXに投稿した内容と画面をもとに報じたものです。OpenAIとSpoti…",
+      "lead": "ChatGPTのチャット画面に、Spotifyの音楽プレーヤーが組み込まれる可能性が出てきました。TestingCatalogが2026年12月27日、アプリ研究者の@nimaowji氏がXに投稿した内容と画面をもとに報じたものです。OpenAIとSpotifyはこの内蔵プレーヤーを正式には発表しておらず、公開時期も示されていません。",
+      "headings": [
+        "報じられた機能と画面",
+        "既存のSpotify連携との違い",
+        "まだ分かっていないこと",
+        "今後の展望"
+      ],
+      "source_url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/",
+      "source_urls": [
+        "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/"
+      ],
+      "source_label": "testingcatalog.com",
+      "cover": "assets/posts/1586882123137024274.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586882123137024274",
+      "first_seen": "2026-12-27T23:03:01.000Z",
+      "kind": "feature",
+      "kind_confidence": 1
+    },
     {
       "id": "1586784075891478558",
       "title": "日本語特化の音声合成「Drama-3-Japanese v2」公開 約8万2000時間で追加学習、読み正答率は94.81%に",
@@ -286,31 +312,6 @@
       "first_seen": "2026-12-22T14:04:05.279Z",
       "kind": "model",
       "kind_confidence": 0.99
-    },
-    {
-      "id": "1584765385511674039",
-      "title": "Anthropic、Claude Opus 5.6とSonnet 5.6を発表：価格据え置きで空間認識とコーディング性能を大幅刷新",
-      "channel": "claude",
-      "category": "Anthropic",
-      "date": "2026-12-22T02:51:51.423Z",
-      "excerpt": "2026年12月21日、Anthropicは新モデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表しました。コーディング、分析、デザインの各能力を前世代から大幅に向上させつつ、トークン単価を据え置いています。無料プランの…",
-      "lead": "2026年12月21日、Anthropicは新モデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表しました。コーディング、分析、デザインの各能力を前世代から大幅に向上させつつ、トークン単価を据え置いています。無料プランの標準モデルもSonnet 5.6へ刷新されました。",
-      "headings": [
-        "空間認識の飛躍と実務タスクの進化",
-        "主要ベンチマークとコスト効率",
-        "提供拡大と厳格なセーフガード",
-        "今後の展望"
-      ],
-      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source_urls": [
-        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-      ],
-      "source_label": "anthropic.com",
-      "cover": "assets/posts/1584765385511674039.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415353403269185546/threads/1584765385511674039",
-      "first_seen": "2026-12-22T02:51:51.423Z",
-      "kind": "model",
-      "kind_confidence": 1
     }
   ]
 }
