@@ -29,7 +29,7 @@ on:
       mode:
         description: '通常は normal。check=設定が足りているかを見る、dry-run=何をするはずかを見る（どちらも Discord には書かない）'
         type: choice
-        options: [normal, check, dry-run]
+        options: [normal, check, dry-run, clear-copies]
         default: normal
 
 permissions:
@@ -68,6 +68,7 @@ jobs:
         run: |
           case "$MODE" in
             check)   node scripts/article-flow.mjs --check ;;
+            clear-copies) node scripts/article-flow.mjs --clear-copies ;;
             dry-run) node scripts/article-flow.mjs --intake --dry-run ;;
             *)       node scripts/article-flow.mjs --intake ;;
           esac

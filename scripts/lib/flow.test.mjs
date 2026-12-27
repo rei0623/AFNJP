@@ -94,6 +94,7 @@ function fakeDiscord({ privateDraft = true, botPerms = ALL, failThread = null, l
         if ((m = path.match(/^\/channels\/(\d+)\/messages\/(\d+)$/))) {
             const msg = find(m[1], m[2]);
             if (!msg) return reply({ code: 10008 }, 404);
+            if (init.method === 'DELETE') { s.messages.set(m[1], s.messages.get(m[1]).filter(x => x !== msg)); return reply(null, 204); }
             if (init.method === 'PATCH' && s.failPatch) return reply({}, 500);
             if (init.method === 'PATCH') Object.assign(msg, body, { edited_timestamp: new Date(s.clock).toISOString() });
             return reply(msg);
@@ -1025,4 +1026,25 @@ test('write-article: 貼られたリンクは種類を問わず、重複だけ�
     assert.equal(dup.result.reason, 'duplicate');
     const force = await writeWith([good], { item: { link: true, force: true }, recent: ['Gemini 5.9 を発表'] });
     assert.ok(!/Gemini 5\.9/.test(force.runs[0].prompt));
+});
+
+test('片づけ: 投稿ずみの本文の写しだけを消し、知らせ・確認待ち・ほかの人の発言は残す', async () => {
+    const { clearCopies } = await import('./clear-copies.mjs');
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    const put = async (id, press) => {
+        await postDrafts(d, g, { items: [{ watchId: id, url: `${URL_}/${id}`, title: 'x' }], results: [{ ...written(id), title: `題${id}` }], posts, ...quiet });
+        if (press) s.press(DRAFT, s.messages.get(DRAFT)[0].id, '✅', OWNER);
+        await publish(d, g, quiet);
+    };
+    await put('1', true); await put('2', true); await put('3', false); await put('4', true);
+    s.threads.pop(); // 投稿が消えている記事の本文は残す
+    s.add(DRAFT, { author: { id: OWNER }, content: 'メモ\n## 参考文献\n' });
+    const n = s.messages.get(DRAFT).length;
+    await assert.rejects(clearCopies(d, g, { expect: 1, ...quiet }), /何も消しません/);
+    assert.equal(s.messages.get(DRAFT).length, n);
+    assert.equal(await clearCopies(d, g, { expect: 5, ...quiet }), 2);
+    assert.equal(s.messages.get(DRAFT).length, n - 2);
+    assert.equal(s.messages.get(DRAFT).filter(m => /に投稿しました/.test(m.embeds[0]?.description)).length, 3);
+    assert.equal(await clearCopies(d, g, { expect: 5, ...quiet }), 0);
 });

@@ -115,6 +115,12 @@ if (problem) {
     process.exit(0);
 }
 
+if (has('--clear-copies')) {
+    const { clearCopies } = await import('./lib/clear-copies.mjs');
+    await clearCopies(d, g, { expect: 5 });
+    process.exit(0);
+}
+
 if (has('--draft')) {
     let results = [];
     try {
