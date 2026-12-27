@@ -94,6 +94,7 @@ function fakeDiscord({ privateDraft = true, botPerms = ALL, failThread = null, l
         if ((m = path.match(/^\/channels\/(\d+)\/messages\/(\d+)$/))) {
             const msg = find(m[1], m[2]);
             if (!msg) return reply({ code: 10008 }, 404);
+            if (init.method === 'PATCH' && s.failPatch) return reply({}, 500);
             if (init.method === 'PATCH') Object.assign(msg, body, { edited_timestamp: new Date(s.clock).toISOString() });
             return reply(msg);
         }
@@ -108,9 +109,11 @@ function fakeDiscord({ privateDraft = true, botPerms = ALL, failThread = null, l
         }
         if ((m = path.match(/^\/channels\/(\d+)\/threads$/))) {
             if (s.failThread) return reply({ message: 'Missing Permissions' }, s.failThread);
+            if (s.refuse?.includes(m[1])) return reply({ message: 'Missing Permissions' }, 403);
             assert.ok(body.name.length <= 100 && body.message.content.length <= 2000);
             const t = { id: String(next++), parent_id: m[1], name: body.name, owner_id: BOT, body: body.message };
             s.threads.push(t);
+            if (s.lostReply) { s.lostReply = false; return reply({}, 502); } // 投稿は出たのに、返事が届かない
             return reply(t, 201);
         }
         throw new Error(`偽の Discord が知らない宛先: ${init.method} ${path}`);
@@ -124,6 +127,7 @@ const URL_ = 'https://blog.google/gemini-6';
 const watchPost = (s, over = {}) => s.add(WATCH, { embeds: [{ url: URL_, title: '［モデル公開］Gemini 6', description: '🔴 未記事化', ...over.embed }], ...over.msg });
 const open = async (s, extra = {}) => {
     const d = createDiscord({ token: 'x', fetchImpl: s.fetch, pause: 0, ...extra });
+    d.fake = s;
     return { d, g: await openGuild(d, { guildId: GUILD, watchChannelId: WATCH }) };
 };
 const para = 'この文章は、記事の本文として十分な長さがあるかを確かめるために置いた、意味の薄い説明の文です。'.repeat(6);
@@ -384,11 +388,15 @@ const AUTO = parseConfig(JSON.stringify({ autoKinds: ['model', 'feature'], autoS
 const CHECKED = { ...AUTO, review: true };
 /** 5分ごとの1回ぶん。受け付けて、書けたことにして、投稿するまで */
 async function round(d, g, config, make = i => written(i.watchId), now = NOW) {
+    const before = new Set(d.fake.messages.get(DRAFT));
     const items = await collect(d, g, { ...limits, now, config });
     if (items.length) await postDrafts(d, g, { items, results: items.map(make), posts, config, ...quiet });
     await publish(d, g, quiet);
+    // 確認なしのとき、部屋には本文が1通も出ない
+    if (!config.confirm && !config.review) for (const m of d.fake.messages.get(DRAFT)) if (!before.has(m)) assert.ok(!/要約です|## /.test(m.content + JSON.stringify(m.embeds)), '本文を部屋に出さない');
     return items;
 }
+
 
 test('自動: モデル公開と機能追加だけが、✅ も確認もなしで1本ずつ投稿される', async () => {
     const s = fakeDiscord();
@@ -479,7 +487,7 @@ test('自動: 利用枠が切れているあいだは新着を待たせ、戻っ
     assert.equal(s.threads.length, 7);
 });
 
-test('自動: 部屋に迷ったら第1候補に出して書き添え、タグ必須なら止まる', async () => {
+test('自動: 部屋に迷ったら第1候補に出して書き添え、タグ必須の部屋は避ける', async () => {
     const s = fakeDiscord();
     watchPost(s);
     const { d, g } = await open(s);
@@ -492,19 +500,118 @@ test('自動: 部屋に迷ったら第1候補に出して書き添え、タグ�
     const o = await open(b);
     o.g.rooms.find(x => x.id === GEMINI).needsTag = true;
     await round(o.d, o.g, AUTO);
-    assert.equal(b.threads.length, 0);
-    assert.match(b.messages.get(DRAFT)[0].embeds[0].description, /よければ ✅/);
+    assert.deepEqual(b.threads.map(t => t.parent_id), [GOOGLE]);
+
+    const c = fakeDiscord();
+    watchPost(c);
+    const q = await open(c);
+    q.g.rooms.forEach(x => { x.needsTag = true; });
+    await round(q.d, q.g, AUTO);
+    assert.equal(c.threads.length, 0);
+    assert.match(c.messages.get(DRAFT)[0].embeds[0].description, /投稿できませんでした[^]*投稿できる部屋がありません[^]*🔁/);
 });
 
-test('自動: 投稿に失敗しても失われず、直れば1本だけ出る', async () => {
+test('自動: Discord の不調で投稿できなければ理由と 🔁 を残し、押せば1本だけ出る', async () => {
     const s = fakeDiscord({ failThread: 500 });
     watchPost(s);
     const { d, g } = await open(s);
     await round(d, g, AUTO);
     assert.equal(s.threads.length, 0);
+    const [panel] = s.messages.get(DRAFT);
+    assert.equal(s.messages.get(DRAFT).length, 1);
+    assert.match(panel.embeds[0].description, /投稿できませんでした[^]*（500）[^]*🔁/);
+    assert.equal(panel.embeds[0].title, '［モデル公開］Gemini 6', '投稿前の見出しは残さない（やり直しで公開の記録に出るため）');
     s.failThread = null;
+    assert.deepEqual(await round(d, g, AUTO), []);
+    s.press(DRAFT, panel.id, '🔁', OWNER);
+    for (let i = 0; i < 3; i++) await round(d, g, AUTO);
+    assert.equal(s.threads.length, 1);
+});
+
+test('自動: 部屋に断られたら次の候補へ、最後は「その他」へ出して知らせる。リークはほかの部屋に出さない', async () => {
+    for (const [refuse, to] of [[[GEMINI], GOOGLE], [[GEMINI, GOOGLE], OTHER]]) {
+        const s = fakeDiscord();
+        Object.assign(s, { refuse });
+        watchPost(s);
+        const { d, g } = await open(s);
+        await round(d, g, AUTO);
+        assert.deepEqual(s.threads.map(t => t.parent_id), [to]);
+        const text = () => s.messages.get(DRAFT)[0].embeds[0].description;
+        assert.match(text(), new RegExp(`<#${s.threads[0].id}> に投稿しました\n↪ ${refuse.map(x => `<#${x}>`).join(' ')} には投稿できなかった`));
+        assert.ok(!/ほかの候補/.test(text()));
+    }
+    const s = fakeDiscord({ leak: true });
+    s.refuse = [LEAK];
+    s.add(LEAK_WATCH, { embeds: [{ url: 'https://www.testingcatalog.com/a/', title: 'OpenAI prepares a', description: '🗣' }] });
+    const { d, g } = await open(s);
+    await round(d, g, AUTO, i => ({ ...written(i.watchId), body: withConfidence(written('1').body, 'low') }));
+    assert.equal(s.threads.length, 0);
+    assert.match(s.messages.get(DRAFT)[0].embeds[0].description, /投稿できませんでした[^]*（403）/);
+});
+
+test('自動: 途中で止まったり返事が届かなかったりしても、二重に投稿せず、記録もそろう', async () => {
+    // 投稿は出たのに、エラーが返ってきた
+    const a = fakeDiscord();
+    a.lostReply = true;
+    watchPost(a);
+    let { d, g } = await open(a);
     await round(d, g, AUTO);
-    await round(d, g, AUTO);
+    assert.equal(a.threads.length, 1);
+    assert.match(a.messages.get(DRAFT)[0].embeds[0].description, /に投稿しました/);
+
+    // 投稿のあと、記録だけ書けなかった。次の回が直す
+    const b = fakeDiscord();
+    b.failPatch = true;
+    const m = paste(b, PAGE);
+    ({ d, g } = await open(b));
+    const items = await collect(d, g, { ...limits, config: LINKS });
+    await postDrafts(d, g, { items, results: [written(m.id)], posts, config: LINKS, ...quiet });
+    assert.equal(b.threads.length, 1);
+    b.failPatch = false;
+    for (let i = 0; i < 2; i++) await round(d, g, LINKS);
+    assert.equal(b.threads.length, 1);
+    assert.match(last(b).content, new RegExp(`<#${b.threads[0].id}> に投稿しました`));
+    assert.equal(b.messages.get(DRAFT).length, 3);
+
+    // 「投稿しています」だけ出て止まった。投稿は無いので、理由と 🔁 を残す
+    const c = fakeDiscord();
+    const w = watchPost(c);
+    ({ d, g } = await open(c));
+    await collect(d, g, { ...limits, config: AUTO });
+    const send = d.send;
+    d.send = (method, path, body) => { if (/threads$/.test(path)) throw Object.assign(new Error('止まった'), { status: 500 }); if (method === 'PATCH') throw new Error('止まった'); return send(method, path, body); };
+    await assert.rejects(postDrafts(d, g, { items: [{ watchId: w.id, url: URL_, title: 'x', auto: true }], results: [written(w.id)], posts, config: AUTO, ...quiet }));
+    d.send = send;
+    let log = '';
+    await publish(d, g, { log: x => { log += x; } });
+    assert.match(last(c).embeds[0].description, /投稿の途中で止まりました[^]*🔁/);
+    c.press(DRAFT, last(c).id, '🔁', OWNER);
+    const [again] = await round(d, g, AUTO);
+    assert.ok(!/Gemini 6/.test(log + JSON.stringify(again)), '投稿前の見出しを、公開の記録に渡さない');
+    assert.equal(c.threads.length, 1);
+});
+
+test('自動: 1本が途中で止まっても、同じ回の残りは投稿し、実行は失敗として残る', async () => {
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    const send = d.send;
+    let n = 0;
+    d.send = (method, path, body) => { if (method === 'POST' && path === `/channels/${DRAFT}/messages` && !n++) throw new Error('止まった'); return send(method, path, body); };
+    const items = ['1', '2'].map(watchId => ({ watchId, url: `${URL_}/${watchId}`, title: 'x' }));
+    await assert.rejects(postDrafts(d, g, { items, results: items.map(i => ({ ...written(i.watchId), title: `題${i.watchId}` })), posts, config: AUTO, ...quiet }), /止まった/);
+    assert.deepEqual(s.threads.map(t => t.name), ['🚨題2']);
+});
+
+test('リンク: 投稿できなかったときも、貼った人に返信で伝わる', async () => {
+    const s = fakeDiscord({ failThread: 403 });
+    const m = paste(s, PAGE);
+    const { d, g } = await open(s);
+    await round(d, g, LINKS);
+    assert.match(last(s).content, /投稿できませんでした/);
+    assert.equal(last(s).message_reference.message_id, m.id);
+    s.failThread = null;
+    s.press(DRAFT, s.messages.get(DRAFT)[1].id, '🔁', OWNER);
+    await round(d, g, LINKS);
     assert.equal(s.threads.length, 1);
 });
 
@@ -715,13 +822,27 @@ test('直す: 言葉の置き換えは本文とタイトルに効き、同じ指
     assert.match(await x.say('Gemini 6 → Gemini 6.5\n要約です -> 要点です'), /直しました（2か所）/);
     assert.equal(x.thread.name, '🚨Google「Gemini 6.5」を発表');
     assert.ok(x.thread.body.content.startsWith('要点です'));
-    assert.equal(x.body.content, x.thread.body.content, '写しもそろう');
     const n = x.s.writes.length;
     await applyFixes(x.d, x.g, quiet);
     assert.equal(x.s.writes.length, n);
-    // 本文の写しへの返信でもよい。かぎかっこで囲んでも通じる
-    assert.match(await x.say('「要点です」→「要約です」', { to: x.body.id }), /1か所/);
+    assert.match(await x.say('「要点です」→「要約です」'), /1か所/, 'かぎかっこで囲んでも通じる');
     assert.ok(x.thread.body.content.startsWith('要約です'));
+});
+
+test('直す: 本文の写しが残っている前の記事は、写しへの返信でも直せて、写しもそろう。写しを消しても直せる', async () => {
+    const s = fakeDiscord();
+    const { d, g } = await open(s);
+    await postDrafts(d, g, { items: [{ watchId: '1', url: URL_, title: 'x' }], results: [written('1')], posts, ...quiet });
+    const [panel, body] = s.messages.get(DRAFT);
+    s.press(DRAFT, panel.id, '✅', OWNER);
+    await publish(d, g, quiet);
+    const say = async (content, to) => { s.add(DRAFT, { author: { id: OWNER }, content, message_reference: { message_id: to } }); await applyFixes(d, g, quiet); };
+    await say('要約です → 要点です', body.id);
+    assert.ok(s.threads[0].body.content.startsWith('要点です'));
+    assert.equal(body.content, s.threads[0].body.content);
+    s.messages.set(DRAFT, s.messages.get(DRAFT).filter(x => x !== body));
+    await say('要点です → 概要です', panel.id);
+    assert.ok(s.threads[0].body.content.startsWith('概要です'));
 });
 
 test('直す: 見つからない・短すぎる・長すぎる・出典が消える・読み取れない指示では、何も変えない', async () => {

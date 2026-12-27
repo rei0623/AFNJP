@@ -20,7 +20,7 @@ GitHub Pages（main ブランチ直下から配信）
         各社の公式ブログの新着を Discord #一次情報ウォッチ へ流す
           └ 終わるたび  articles.yml → article-flow.mjs / write-article.mjs
             モデル公開と機能追加、✅ が付いた新着を記事にして、部屋へ投稿する
-            #記事下書き に貼られたリンクも同じ流れで記事にする
+            #記事下書き に貼られたリンクも同じ流れで記事にする。本文は #記事下書き に出さない
             （自動か ✅ 待ちかは article-config.json）
 
 別系統: 1日4回（毎時の同期が終わったあと）  arena.yml → arena-watch.mjs

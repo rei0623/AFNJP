@@ -2,7 +2,7 @@
 /**
  * AFNJP ─ 一次情報ウォッチの新着を、記事にして投稿するまで
  *
- *   #一次情報ウォッチ の新着 → 記事を書く（write-article.mjs）→ #記事下書き に記録 → 部屋のフォーラムへ投稿
+ *   #一次情報ウォッチ の新着 → 記事を書く（write-article.mjs）→ 部屋のフォーラムへ投稿 → #記事下書き に投稿先を知らせる
  *     → 直すところがあれば、#記事下書き の記録に返信する
  *
  * どの新着を ✅ なしで記事にするか、投稿の前に確認を待つかは article-config.json で決める。
@@ -10,7 +10,7 @@
  *
  * 使い方:
  *   node scripts/article-flow.mjs --intake       投稿の承認を処理し、✅ が付いた新着を受け付ける
- *   node scripts/article-flow.mjs --draft        書けた記事を #記事下書き に出す
+ *   node scripts/article-flow.mjs --draft        書けた記事を投稿し、#記事下書き に知らせる
  *   node scripts/article-flow.mjs --check        設定が足りているかを見る（読むだけ）
  *   node scripts/article-flow.mjs --intake --dry-run   何をするはずかを表示する（読むだけ）
  *   node scripts/article-flow.mjs --judge-rooms [N]    部屋の順位付けを過去の記事で測る（通信しない）
@@ -114,7 +114,6 @@ if (has('--draft')) {
         console.log('… 書く側の結果を受け取れませんでした。');
     }
     await postDrafts(d, g, { items: JSON.parse(env.ITEMS || '[]'), results, posts, config });
-    await publish(d, g, {}); // 確認なしの下書きを、続けて投稿する
 }
 
 if (has('--intake')) {
