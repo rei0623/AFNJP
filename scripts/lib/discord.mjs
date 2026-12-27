@@ -72,6 +72,8 @@ export function createDiscord({ token, dryRun = false, fetchImpl = fetch, pause 
         send,
         planned,
         dryRun,
+        /** 失敗のあとに間を置く。pause が 0 のとき（テスト）は待たない */
+        wait: ms => sleep(pause ? ms : 0),
         react: (channelId, messageId, emoji) =>
             send('PUT', `${reactionPath(channelId, messageId, emoji)}/@me`),
         unreact: (channelId, messageId, emoji) =>

@@ -3,8 +3,9 @@
  *
  *   collect … #記事下書き に貼られたリンク（lib/links.mjs）と、#一次情報ウォッチ の新着のうち、✅ が付いたものと
  *             自動の対象（lib/auto.mjs）を受け付ける（📝 を付ける）
- *   draft   … 書けた記事を #記事下書き に出す。書けなければ理由を出す
- *   publish … 「確認なし」の下書きと、✅（または番号）が付いた下書きを、その部屋のフォーラムへ投稿する
+ *   draft   … 書けた記事を、合う部屋のフォーラムへそのまま投稿し、#記事下書き には投稿先だけを知らせる。
+ *             書けなければ理由を出す。投稿の前に確認を待つ設定のときだけ、本文を #記事下書き に出す
+ *   publish … ✅（または番号）が付いた下書きを投稿する。途中で止まった投稿の後始末もする
  *   fix     … 投稿ずみの操作盤への返信どおりに、投稿を直す（lib/fix.mjs）
  *
  * 状態の置き場所:
@@ -12,6 +13,7 @@
  *   #記事下書き の操作盤そのものが記録になる。人が見て分かり、ずれようがない。
  *
  * 二重投稿を防ぐ歯止め（どれか1つが効けば止まる）:
+ *   - 投稿を始める前に、操作盤を「投稿しています」で出しておく。途中で止まったら、次の回がそこから気づく
  *   - 投稿した下書きには 🚀 を付ける
  *   - 操作盤を「投稿した」に書き換える
  *   - 投稿の直前に、Bot が立てた同名のスレッドが既に無いかを見る
@@ -55,6 +57,9 @@ export const REASONS = {
     duplicate: '同じ発表の記事が、もうあるようです',
     same_link: 'このリンクの記事は、もうあります',
     only_x: 'X のリンクは読めないので、記事にしていません。会社の公式ブログや公式サイトのページのリンクを、新しいメッセージで貼ってください',
+    no_room: '記事は書けましたが、投稿できる部屋がありませんでした',
+    post: '記事は書けましたが、Discord に投稿できませんでした',
+    stopped: '記事は書けましたが、投稿の途中で止まりました。投稿はされていません',
     link_unreadable: 'ページの内容を読み取れませんでした。サイトが自動での読み取りを断っているか、開いたあとに中身を組み立てるページかもしれません。同じ発表の別の公式ページがあれば、そのリンクを新しいメッセージで貼ってください',
 };
 /** 失敗ではなく、自動では書かないと決めたもの */
@@ -246,80 +251,169 @@ async function linkAgain(d, g, p) {
  * 書く側は外部のページを読んでいるので、結果を信用せず、ここで形を検査し直す。
  */
 export async function postDrafts(d, g, { items, results, posts, config = MANUAL, log = console.log }) {
+    let ok = 0;
+    let broken = null;
+    for (const item of items) {
+        try {
+            if (await postDraft(d, g, item, { results, posts, config, log })) ok++;
+        } catch (e) {
+            // 1本で止まっても、残りの記事は出す。止まったものは「投稿しています」から次の回が気づく
+            broken = e;
+            log(`  ✗ 途中で止まりました: ${item.url} — ${e.message}`);
+        }
+    }
+    log(`✓ 書けた記事: ${ok} 件 / 出せなかったもの ${items.length - ok} 件`);
+    if (broken) throw broken; // 実行を失敗として残す
+    return ok;
+}
+
+/** 1本ぶん。投稿するか、確認待ちとして出せたら true */
+async function postDraft(d, g, item, { results, posts, config, log }) {
     const room = g.draftRoom.id;
     const names = g.rooms.map(r => r.name);
-    let ok = 0;
+    const r = (results || []).find(x => x?.watchId === item.watchId) || { ok: false, reason: 'error' };
+    const article = tidy(r);
+    const problems = r.ok ? problemsOf(article, item.refs ?? item.url) : [];
+    const leak = isLeakUrl(item.url);
+    if (r.ok && leak && !hasConfidence(article.body)) problems.push('確度の行がありません');
 
-    for (const item of items) {
-        const r = (results || []).find(x => x?.watchId === item.watchId) || { ok: false, reason: 'error' };
-        const article = tidy(r);
-        const problems = r.ok ? problemsOf(article, item.refs ?? item.url) : [];
-        const leak = isLeakUrl(item.url);
-        if (r.ok && leak && !hasConfidence(article.body)) problems.push('確度の行がありません');
-
-        if (!r.ok || problems.length) {
-            const limit = !r.ok && r.reason === 'limit', passed = !r.ok && PASSED.has(r.reason);
-            const reason = REASONS[r.ok ? 'shape' : item.link && r.reason === 'unreadable' ? 'link_unreadable' : r.reason] || REASONS.error;
-            const embed = failedPanel({
-                ...item, limit, passed, reason: problems.length ? `${reason}: ${problems.join(' / ')}` : reason,
-            });
-            if (limit && item.panelId) {
-                // まだ枠が戻っていない。知らせを増やさず、同じ操作盤を更新して次の回に回す
-                await d.send('PATCH', `/channels/${room}/messages/${item.panelId}`, { embeds: [embed] });
-                await d.unreact(room, item.panelId, CLAIMED);
-                log(`  … 利用枠待ち: ${item.url}`);
-                continue;
-            }
-            const msg = await d.send('POST', `/channels/${room}/messages`, { embeds: [embed], ...answerTo(item) });
-            await d.react(room, msg.id, RETRY);
-            log(`  ${passed ? '− 自動では書かない' : '✗ 書けませんでした'}（${r.ok ? 'shape' : r.reason}）: ${item.url}`);
-            continue;
+    if (!r.ok || problems.length) {
+        const limit = !r.ok && r.reason === 'limit', passed = !r.ok && PASSED.has(r.reason);
+        const reason = REASONS[r.ok ? 'shape' : item.link && r.reason === 'unreadable' ? 'link_unreadable' : r.reason] || REASONS.error;
+        const embed = failedPanel({
+            ...item, limit, passed, reason: problems.length ? `${reason}: ${problems.join(' / ')}` : reason,
+        });
+        if (limit && item.panelId) {
+            // まだ枠が戻っていない。知らせを増やさず、同じ操作盤を更新して次の回に回す
+            await d.send('PATCH', `/channels/${room}/messages/${item.panelId}`, { embeds: [embed] });
+            await d.unreact(room, item.panelId, CLAIMED);
+            log(`  … 利用枠待ち: ${item.url}`);
+            return false;
         }
+        const msg = await d.send('POST', `/channels/${room}/messages`, { embeds: [embed], ...answerTo(item) });
+        await d.react(room, msg.id, RETRY);
+        log(`  ${passed ? '− 自動では書かない' : '✗ 書けませんでした'}（${r.ok ? 'shape' : r.reason}）: ${item.url}`);
+        return false;
+    }
 
-        const name = threadNameOf(article.title);
-        const content = contentOf(article.body, item.refs ?? item.url);
-        const ranked = rankRooms({ url: item.url, title: article.title }, posts, names);
-        const leakRoom = leak && g.rooms.find(x => x.name === LEAK_ROOM);
-        const picked = leakRoom ? { rooms: [leakRoom], sure: true } : decideRooms(r.rooms, ranked, g.rooms.filter(x => x.name !== LEAK_ROOM));
-        const other = g.rooms.find(x => x.name === 'その他');
-        const rooms = picked.rooms.length ? picked.rooms : other ? [other] : [], { sure } = picked;
-        // 確認なしで出せるのは、投稿先が決まっていて、タグが要らない部屋のときだけ。だめなら ✅ を待つ
-        // 見直しを使う設定なら、通っていない記事も止める。hold が null と書かれているものだけが、見直しを通った記事
-        const hold = !config.review || r.hold === null ? null
-            : { text: HOLDS[r.hold?.why] ?? HOLDS.unread, points: (Array.isArray(r.hold?.points) ? r.hold.points : []).slice(0, 8).map(safeLine) };
-        const go = !config.confirm && !hold && Boolean(rooms.length) && !rooms[0].needsTag;
+    const name = threadNameOf(article.title);
+    const content = contentOf(article.body, item.refs ?? item.url);
+    const ranked = rankRooms({ url: item.url, title: article.title }, posts, names);
+    const leakRoom = leak && g.rooms.find(x => x.name === LEAK_ROOM);
+    // 見直しを使う設定なら、通っていない記事も止める。hold が null と書かれているものだけが、見直しを通った記事
+    const hold = !config.review || r.hold === null ? null
+        : { text: HOLDS[r.hold?.why] ?? HOLDS.unread, points: (Array.isArray(r.hold?.points) ? r.hold.points : []).slice(0, 8).map(safeLine) };
+    const go = !config.confirm && !hold;
+    // 確認なしで出すときは、タグ必須の部屋（Bot では投稿できない）を候補から外す
+    const usable = g.rooms.filter(x => x.name !== LEAK_ROOM && !(go && x.needsTag));
+    const picked = leakRoom ? { rooms: go && leakRoom.needsTag ? [] : [leakRoom], sure: true } : decideRooms(r.rooms, ranked, usable);
+    const other = leakRoom ? null : usable.find(x => x.name === 'その他');
+    const rooms = picked.rooms.length ? picked.rooms : other ? [other] : [], { sure } = picked;
+    const embed = draftPanel({ name, url: item.url, rooms, sure, watchId: item.watchId, length: content.length, cut: r.cut, auto: item.auto, go, link: item.link, fixed: Number(r.fixed) || 0, hold });
 
+    let done = true;
+    if (go) {
+        done = await postNow(d, g, { item, embed, name, content, sure, targets: [...new Set([...rooms, other])].filter(Boolean), log });
+    } else {
         // 1通目は本文そのもの。リンクの埋め込みも本番と同じに出るので、カバー画像もここで確かめられる
         const body = await d.send('POST', `/channels/${room}/messages`, {
             content, allowed_mentions: { parse: [] },
         });
         const panel = await d.send('POST', `/channels/${room}/messages`, {
-            embeds: [draftPanel({ name, url: item.url, rooms, sure, watchId: item.watchId, length: content.length, cut: r.cut, auto: item.auto, go, link: item.link, fixed: Number(r.fixed) || 0, hold })],
-            message_reference: { message_id: body.id },
-            allowed_mentions: { parse: [] },
+            embeds: [embed], message_reference: { message_id: body.id }, allowed_mentions: { parse: [] },
         });
-        if (!go) for (const e of [...picksFor(sure).slice(0, rooms.length), REJECT]) await d.react(room, panel.id, e);
-        if (item.panelId) {
-            await d.send('PATCH', `/channels/${room}/messages/${item.panelId}`, {
-                embeds: [closedPanel({ title: item.title, url: item.url, footer: { text: `x · watch:${item.watchId}` } }, 'retried', '書けました。新しい下書きを見てください')],
-            }).catch(() => { });
-        }
-        ok++;
+        for (const e of [...picksFor(sure).slice(0, rooms.length), REJECT]) await d.react(room, panel.id, e);
         // 実行記録は誰でも読めるので、投稿前の見出しは出さない
         log(`  ✓ 下書き: ${item.url} → ${rooms.map(x => x.name).join(' / ')}${sure ? '' : '（部屋は未定）'}${hold ? '（見直しで止めた）' : ''}`);
     }
-    log(`✓ 下書き: ${ok} 件 / 書けなかったもの ${items.length - ok} 件`);
-    return ok;
+    if (item.panelId) {
+        await d.send('PATCH', `/channels/${room}/messages/${item.panelId}`, {
+            embeds: [closedPanel({ title: item.title, url: item.url, footer: { text: `x · watch:${item.watchId}` } }, 'retried', '書けました。続きは新しい知らせを見てください')],
+        }).catch(() => { });
+    }
+    return done;
+}
+
+/** Bot が立てた同名の投稿。投稿だけ済んで記録が無いときに、二重に出さないため */
+const alreadyPosted = async (d, g, name) => ((await d.get(`/guilds/${g.guildId}/threads/active`)).threads || [])
+    .find(t => t.owner_id === g.botId && t.name === name && g.rooms.some(r => r.id === t.parent_id));
+
+/** Discord にはっきり断られたか。それ以外（5xx や通信の失敗）は、届いていることもある */
+const refused = e => e.status >= 400 && e.status < 500 && e.status !== 429;
+
+/**
+ * 本文を #記事下書き に出さずに、そのまま投稿する。
+ * 部屋に断られたら次の候補へ、最後は「その他」へ出す。どこにも出せなければ、理由と 🔁 を残す。
+ */
+async function postNow(d, g, { item, embed, name, content, sure, targets, log }) {
+    const room = g.draftRoom.id;
+    if (!targets.length) {
+        const msg = await d.send('POST', `/channels/${room}/messages`, {
+            embeds: [failedPanel({ ...item, head: '投稿できませんでした', reason: REASONS.no_room })], ...answerTo(item),
+        });
+        await d.react(room, msg.id, RETRY);
+        log(`  ✗ 投稿できる部屋がありません: ${item.url}`);
+        return false;
+    }
+    const panel = await d.send('POST', `/channels/${room}/messages`, { embeds: [embed], allowed_mentions: { parse: [] } });
+    const p = readPanel(panel, g.botId);
+
+    let thread = await alreadyPosted(d, g, name), error = null;
+    if (thread) log(`  … 既に投稿ずみだったので、印だけ付けます: ${name}`);
+    const lost = []; // 断られた部屋
+    for (const target of thread ? [] : targets) {
+        for (const wait of [5000, 15000, 0]) {
+            try {
+                thread = await d.send('POST', `/channels/${target.id}/threads`, { name, message: { content, allowed_mentions: { parse: [] } } });
+            } catch (e) {
+                error = e;
+                if (refused(e)) { lost.push(target); break; }
+                // 届いたかどうか分からない。間を置いて、出ていないことを確かめてからやり直す
+                await d.wait(wait);
+                thread = await alreadyPosted(d, g, name).catch(() => null);
+            }
+            if (thread) break;
+        }
+        if (thread) log(`  ✓ 投稿: ${name} → ${target.name}`);
+        if (thread || !refused(error)) break; // Discord 側の不調なら、ほかの部屋でも同じ
+    }
+    if (!thread) {
+        log(`  ✗ 投稿に失敗: ${item.url} — ${error.message}`);
+        await giveUp(d, g, p, item, `${REASONS.post}（${error.status ?? '通信の失敗'}）`);
+        return false;
+    }
+    if (lost.length) p.notes.push(`↪ ${lost.map(x => `<#${x.id}>`).join(' ')} には投稿できなかったので、ここに出しました（${error.status}）`);
+    // 投稿は済んでいる。記録が書けなくても失敗とは扱わず、次の回に任せる
+    await finish(d, g, p, thread.id, sure ? [] : Object.values(p.rooms).filter(id => id !== thread.parent_id && !lost.some(x => x.id === id)), log)
+        .catch(e => log(`  … 投稿の記録を書けませんでした。次回やり直します: ${e.message}`));
+    return true;
+}
+
+/** 投稿できなかったことを操作盤に残し、🔁 でやり直せるようにする。本文はどこにも残らないので、もう一度書くことになる */
+async function giveUp(d, g, p, item, reason) {
+    const room = g.draftRoom.id;
+    await d.send('PATCH', `/channels/${room}/messages/${p.id}`, { embeds: [failedPanel({ ...item, head: '投稿できませんでした', reason })] });
+    await d.react(room, p.id, RETRY);
+    if (p.link) await tell(d, g, p, `投稿できませんでした。理由: https://discord.com/channels/${g.guildId}/${room}/${p.id}`).catch(() => { });
 }
 
 /* ═══════════ 3. 投稿する ═══════════ */
 
-/** リンクを貼った人に、投稿できたことを返信で知らせる */
-async function tellPosted(d, g, p, threadId) {
-    await d.send('POST', `/channels/${g.draftRoom.id}/messages`, {
-        content: `${DONE} <#${threadId}> に投稿しました`, ...answerTo({ link: true, watchId: p.watchId }),
+/** リンクを貼った人への返信 */
+const tell = (d, g, p, content) => d.send('POST', `/channels/${g.draftRoom.id}/messages`, {
+    content, ...answerTo({ link: true, watchId: p.watchId }),
+});
+
+/** 投稿できたことを記録する。操作盤を先に書き換えるのは、途中で止まっても次の回が気づけるようにするため */
+async function finish(d, g, p, threadId, others, log) {
+    const room = g.draftRoom.id;
+    await d.send('PATCH', `/channels/${room}/messages/${p.id}`, {
+        embeds: [closedPanel(p.embed, 'posted', postedNote(threadId, others, p.notes))],
     });
-    await d.react(g.draftRoom.id, p.watchId, DONE).catch(() => { }); // 貼ったメッセージが消されていてもよい
+    await d.react(room, p.id, DONE).catch(e => log(`  … 🚀 を付けられませんでした: ${e.message}`));
+    if (!p.link) return;
+    await tell(d, g, p, `${DONE} <#${threadId}> に投稿しました`).catch(e => log(`  … 投稿したことを知らせられませんでした: ${e.message}`));
+    await d.react(room, p.watchId, DONE).catch(() => { }); // 貼ったメッセージが消されていてもよい
 }
 
 export async function publish(d, g, { log = console.log }) {
@@ -330,6 +424,16 @@ export async function publish(d, g, { log = console.log }) {
     for (const m of [...drafts].reverse()) {
         const p = readPanel(m, g.botId);
         if (p?.kind !== 'draft' || markedByMe(m, DONE) || markedByMe(m, DROPPED)) continue;
+
+        if (p.go && !p.bodyId) {
+            // 前の回が、投稿の途中で止まっている。投稿が出ていれば記録だけ済ませる
+            const thread = await alreadyPosted(d, g, p.name);
+            if (thread) await finish(d, g, p, thread.id, [], log);
+            // 見出しは投稿前のものなので、やり直しに渡さない（渡した値は公開の実行記録に出る）
+            else await giveUp(d, g, p, { ...p, title: p.url }, REASONS.stopped);
+            log(`  … 途中で止まっていた投稿: ${p.url}（${thread ? '投稿ずみだった' : '投稿されていなかった'}）`);
+            continue;
+        }
 
         const pressed = new Set();
         for (const e of [APPROVE, FIRST, SECOND, THIRD, REJECT]) {
@@ -371,12 +475,7 @@ export async function publish(d, g, { log = console.log }) {
                 done++;
                 log(`  ✓ 投稿: ${p.name} → ${target.name}`);
             }
-            await d.react(g.draftRoom.id, m.id, DONE)
-                .catch(e => log(`  … 🚀 を付けられませんでした: ${e.message}`));
-            await d.send('PATCH', `/channels/${g.draftRoom.id}/messages/${m.id}`, {
-                embeds: [closedPanel(p.embed, 'posted', postedNote(thread.id, p.go && !p.rooms[APPROVE] ? Object.values(p.rooms).filter(id => id !== roomId) : [], p.notes))],
-            });
-            if (p.link) await tellPosted(d, g, p, thread.id).catch(e => log(`  … 投稿したことを知らせられませんでした: ${e.message}`));
+            await finish(d, g, p, thread.id, p.go && !p.rooms[APPROVE] ? Object.values(p.rooms).filter(id => id !== roomId) : [], log);
         } catch (e) {
             // 次回もう一度試す。理由は操作盤に1度だけ書く（5分ごとに書き換え続けない）
             log(`  ✗ 投稿に失敗: ${p.url} — ${e.message}`);
