@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-28T21:17:40.096Z",
+  "generated_at": "2026-12-28T22:17:38.977Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1587221797613477939",
+      "title": "SpaceXSI、Grok Botに内蔵プレゼン編集機能をテスト中か スライドごとに@Grokへ修正依頼も",
+      "channel": "リーク情報",
+      "category": "リーク情報",
+      "date": "2026-12-28T21:32:45.706Z",
+      "excerpt": "SpaceXSIが「Grok Bot」内でスライド資料を作成・編集・発表できる内蔵エディターをテストしていると、TestingCatalogが2026年12月28日に報じました。正式には発表されておらず、情報はX上の@XFreeze氏による先行紹介と、@bl…",
+      "lead": "SpaceXSIが「Grok Bot」内でスライド資料を作成・編集・発表できる内蔵エディターをテストしていると、TestingCatalogが2026年12月28日に報じました。正式には発表されておらず、情報はX上の@XFreeze氏による先行紹介と、@blankspeaker氏の非公式な変更履歴などに基づきます。@blankspeaker氏は、Grok Botのバージョン1.16.0でテスト中で、近くアップデートで提供される可能性があるとしています。",
+      "headings": [
+        "報じられている機能",
+        "現行機能との違い",
+        "まだ分かっていないこと",
+        "今後の展望"
+      ],
+      "source_url": "https://www.testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot/",
+      "source_urls": [
+        "https://www.testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot/"
+      ],
+      "source_label": "testingcatalog.com",
+      "cover": "assets/posts/1587221797613477939.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1587221797613477939",
+      "first_seen": "2026-12-28T21:32:45.706Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1587165613485457439",
       "title": "Sand AI、482Bの映像・音声生成モデル「MAGI-2」の重みを公開 推論には約240GBのGPUが8基必要",
@@ -295,30 +321,6 @@
       "first_seen": "2026-12-24T16:25:40.836Z",
       "kind": "model",
       "kind_confidence": 0.85
-    },
-    {
-      "id": "1585692801645944993",
-      "title": "テンセント、220B級マルチモーダルMoE「Hy4.1 flash」をオープン公開",
-      "channel": "hunyuan",
-      "category": "その他",
-      "date": "2026-12-24T16:17:04.660Z",
-      "excerpt": "テンセントは、同社史上最もコスト効率に優れたマルチモーダル大規模言語モデル「Hy4.1 flash」およびINT4量子化版「Hy4.1 flash-INT4」をオープンウェイトモデルとして公開しました。総パラメータ数は220B（2,200億）に達しながら、ト…",
-      "lead": "テンセントは、同社史上最もコスト効率に優れたマルチモーダル大規模言語モデル「Hy4.1 flash」およびINT4量子化版「Hy4.1 flash-INT4」をオープンウェイトモデルとして公開しました。総パラメータ数は220B（2,200億）に達しながら、トークンあたりの活性化パラメータ数を約12Bに抑え、最大100万トークンの長文コンテキストと画像入力にネイティブ対応しています。",
-      "headings": [
-        "推論効率と長文処理を支える独自アーキテクチャ",
-        "実務タスクとコンピュータ操作の大幅な強化",
-        "開発者・企業への影響と導入上の注意点"
-      ],
-      "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "source_urls": [
-        "https://huggingface.co/tencent/Hy4.1-flash"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1585692801645944993.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1460898443923820618/threads/1585692801645944993",
-      "first_seen": "2026-12-24T16:17:04.660Z",
-      "kind": "model",
-      "kind_confidence": 1
     }
   ]
 }

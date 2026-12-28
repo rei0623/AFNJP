@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:49:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:32:45 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SpaceXSI、Grok Botに内蔵プレゼン編集機能をテスト中か スライドごとに@Grokへ修正依頼も</title>
+      <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1587221797613477939</link>
+      <guid isPermaLink="false">afnjp-1587221797613477939</guid>
+      <pubDate>Mon, 28 Dec 2026 21:32:45 GMT</pubDate>
+      <category>リーク情報</category>
+      <description>SpaceXSIが「Grok Bot」内でスライド資料を作成・編集・発表できる内蔵エディターをテストしていると、TestingCatalogが2026年12月28日に報じました。正式には発表されておらず、情報はX上の@XFreeze氏による先行紹介と、@bl…</description>
+    </item>
     <item>
       <title>Sand AI、482Bの映像・音声生成モデル「MAGI-2」の重みを公開 推論には約240GBのGPUが8基必要</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1587165613485457439</link>
@@ -94,14 +102,6 @@
       <pubDate>Thu, 24 Dec 2026 16:25:40 GMT</pubDate>
       <category>sakana-ai</category>
       <description>Sakana AIは2026年12月、書き言葉特有の難読語を正しく読むことを狙った日本語音声合成（TTS）モデル「longtail-tts」を公開しました。ルビ付きの教師モデルで大量の合成音声を作り、読みの知識を補う手法が特徴です。読みの精度を測るベンチマー…</description>
-    </item>
-    <item>
-      <title>テンセント、220B級マルチモーダルMoE「Hy4.1 flash」をオープン公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1460898443923820618/threads/1585692801645944993</link>
-      <guid isPermaLink="false">afnjp-1585692801645944993</guid>
-      <pubDate>Thu, 24 Dec 2026 16:17:04 GMT</pubDate>
-      <category>hunyuan</category>
-      <description>テンセントは、同社史上最もコスト効率に優れたマルチモーダル大規模言語モデル「Hy4.1 flash」およびINT4量子化版「Hy4.1 flash-INT4」をオープンウェイトモデルとして公開しました。総パラメータ数は220B（2,200億）に達しながら、ト…</description>
     </item>
   </channel>
 </rss>
