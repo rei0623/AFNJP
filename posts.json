@@ -1,8 +1,62 @@
 {
-  "generated_at": "2026-12-28T17:17:38.770Z",
+  "generated_at": "2026-12-28T18:17:42.831Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1587165613485457439",
+      "title": "Sand AI、482Bの映像・音声生成モデル「MAGI-2」の重みを公開 推論には約240GBのGPUが8基必要",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-28T17:49:30.366Z",
+      "excerpt": "Sand AIは、映像と音声を一度に生成するモデル「MAGI-2」の重みをHugging Faceで公開しています。総パラメータ数は482B（4820億）で、トークンごとに動くのは約27Bです。非商用利用は無料ですが、商用利用には別途書面でのライセンスが必要…",
+      "lead": "Sand AIは、映像と音声を一度に生成するモデル「MAGI-2」の重みをHugging Faceで公開しています。総パラメータ数は482B（4820億）で、トークンごとに動くのは約27Bです。非商用利用は無料ですが、商用利用には別途書面でのライセンスが必要で、推論には大規模なGPU環境が求められます。",
+      "headings": [
+        "3通りの入力から音声付き映像を生成",
+        "一部の専門家だけを動かすMoE構成",
+        "965GBの重み、導入のハードルは高い",
+        "商用利用と蒸留には許諾が必要",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/sand-ai/MAGI-2",
+      "source_urls": [
+        "https://huggingface.co/sand-ai/MAGI-2"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1587165613485457439.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1587165613485457439",
+      "first_seen": "2026-12-28T17:49:30.366Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1587165585064722492",
+      "title": "Kimi K3.2 Flashの使いどころは？公式ガイドが示す料金、API仕様、K3.1 Proとの使い分け",
+      "channel": "kimi",
+      "category": "その他",
+      "date": "2026-12-28T17:49:23.590Z",
+      "excerpt": "Moonshot AIのKimi APIプラットフォームは、Kimi初のFlashモデル「Kimi K3.2 Flash」（モデルID：kimi-k3.2-flash）のクイックスタートを掲載しています。速度とコスト効率を重視したモデルで、大量処理や並列のエ…",
+      "lead": "Moonshot AIのKimi APIプラットフォームは、Kimi初のFlashモデル「Kimi K3.2 Flash」（モデルID：kimi-k3.2-flash）のクイックスタートを掲載しています。速度とコスト効率を重視したモデルで、大量処理や並列のエージェント型コーディングを主な用途としています。100万トークンのコンテキストと、画像・動画のネイティブ入力に対応します。",
+      "headings": [
+        "料金と利用条件",
+        "API仕様",
+        "ベンチマークとK3.1 Proとの使い分け",
+        "導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source_urls": [
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+      ],
+      "source_label": "platform.kimi.ai",
+      "cover": "assets/posts/1587165585064722492.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1417459869341978704/threads/1587165585064722492",
+      "first_seen": "2026-12-28T17:49:23.590Z",
+      "kind": "model",
+      "kind_confidence": 0.9
+    },
     {
       "id": "1586958935355695278",
       "title": "富士通PHOTON、35Bモデルのコーディング性能を公開 既存VLMは再学習なしで最大9.7倍高速化",
@@ -265,56 +319,6 @@
       "first_seen": "2026-12-24T16:17:04.660Z",
       "kind": "model",
       "kind_confidence": 1
-    },
-    {
-      "id": "1585410606104707294",
-      "title": "OpenAI、コード生成と3Dツール連携で完全編集可能なアニメを制作する「GPT-Ada」をプレビュー公開",
-      "channel": "open-ai",
-      "category": "Open AI",
-      "date": "2026-12-23T21:35:44.000Z",
-      "excerpt": "OpenAIは、最先端のAIモデルを用いて完全編集可能な3Dアニメーションを制作・洗練させる研究プレビュー「Animating worlds」を公開しました。先行アクセスプログラム「OpenAI Voyager」の初期モデルの一つである「GPT-Ada」を活…",
-      "lead": "OpenAIは、最先端のAIモデルを用いて完全編集可能な3Dアニメーションを制作・洗練させる研究プレビュー「Animating worlds」を公開しました。先行アクセスプログラム「OpenAI Voyager」の初期モデルの一つである「GPT-Ada」を活用し、コード記述と専門的な3Dツール操作を通じて、シーンの照明からキャラクターの細かな表情のタイミングまでを自在に制御できる新たな制作手法を示しています。",
-      "headings": [
-        "コードから映像を構築するGPT-Adaの技術的詳細",
-        "対話による反復編集と音響・ゲーム開発への拡張",
-        "制作ワークフローへの影響と現在の位置づけ",
-        "今後の展望"
-      ],
-      "source_url": "https://openai.com/index/animating-worlds/",
-      "source_urls": [
-        "https://openai.com/index/animating-worlds/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1585410606104707294.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1585410606104707294",
-      "first_seen": "2026-12-23T21:35:44.000Z",
-      "kind": "research",
-      "kind_confidence": 0.7
-    },
-    {
-      "id": "1585057055897555185",
-      "title": "OpenAI、GPT-6.3 Astra搭載の金融向けChatGPTを刷新",
-      "channel": "open-ai",
-      "category": "Open AI",
-      "date": "2026-12-22T22:10:51.062Z",
-      "excerpt": "OpenAIは2026年12月22日、金融機関向け「ChatGPT for Financial Services」の大型アップデートを発表しました。今月初めに公開された「GPT-6.3 Astra」を基盤に、金融特有の推論能力と新検索インデックスを統合し、企…",
-      "lead": "OpenAIは2026年12月22日、金融機関向け「ChatGPT for Financial Services」の大型アップデートを発表しました。今月初めに公開された「GPT-6.3 Astra」を基盤に、金融特有の推論能力と新検索インデックスを統合し、企業スクリーニングやOffice連携、外部データ接続機能を拡充しています。",
-      "headings": [
-        "金融推論の強化と新検索インデックス",
-        "業務ツールとデータ連携の拡充",
-        "ガバナンス設計と業界への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
-      "source_urls": [
-        "https://openai.com/index/chatgpt-financial-services-updates/"
-      ],
-      "source_label": "openai.com",
-      "cover": "assets/posts/1585057055897555185.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1585057055897555185",
-      "first_seen": "2026-12-22T22:10:51.062Z",
-      "kind": "feature",
-      "kind_confidence": 0.97
     }
   ]
 }

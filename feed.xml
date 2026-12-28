@@ -5,8 +5,24 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:08:14 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:49:30 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sand AI、482Bの映像・音声生成モデル「MAGI-2」の重みを公開 推論には約240GBのGPUが8基必要</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1587165613485457439</link>
+      <guid isPermaLink="false">afnjp-1587165613485457439</guid>
+      <pubDate>Mon, 28 Dec 2026 17:49:30 GMT</pubDate>
+      <category>その他</category>
+      <description>Sand AIは、映像と音声を一度に生成するモデル「MAGI-2」の重みをHugging Faceで公開しています。総パラメータ数は482B（4820億）で、トークンごとに動くのは約27Bです。非商用利用は無料ですが、商用利用には別途書面でのライセンスが必要…</description>
+    </item>
+    <item>
+      <title>Kimi K3.2 Flashの使いどころは？公式ガイドが示す料金、API仕様、K3.1 Proとの使い分け</title>
+      <link>https://discord.com/channels/1415350002255007784/1417459869341978704/threads/1587165585064722492</link>
+      <guid isPermaLink="false">afnjp-1587165585064722492</guid>
+      <pubDate>Mon, 28 Dec 2026 17:49:23 GMT</pubDate>
+      <category>kimi</category>
+      <description>Moonshot AIのKimi APIプラットフォームは、Kimi初のFlashモデル「Kimi K3.2 Flash」（モデルID：kimi-k3.2-flash）のクイックスタートを掲載しています。速度とコスト効率を重視したモデルで、大量処理や並列のエ…</description>
+    </item>
     <item>
       <title>富士通PHOTON、35Bモデルのコーディング性能を公開 既存VLMは再学習なしで最大9.7倍高速化</title>
       <link>https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1586958935355695278</link>
@@ -86,22 +102,6 @@
       <pubDate>Thu, 24 Dec 2026 16:17:04 GMT</pubDate>
       <category>hunyuan</category>
       <description>テンセントは、同社史上最もコスト効率に優れたマルチモーダル大規模言語モデル「Hy4.1 flash」およびINT4量子化版「Hy4.1 flash-INT4」をオープンウェイトモデルとして公開しました。総パラメータ数は220B（2,200億）に達しながら、ト…</description>
-    </item>
-    <item>
-      <title>OpenAI、コード生成と3Dツール連携で完全編集可能なアニメを制作する「GPT-Ada」をプレビュー公開</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1585410606104707294</link>
-      <guid isPermaLink="false">afnjp-1585410606104707294</guid>
-      <pubDate>Wed, 23 Dec 2026 21:35:44 GMT</pubDate>
-      <category>open-ai</category>
-      <description>OpenAIは、最先端のAIモデルを用いて完全編集可能な3Dアニメーションを制作・洗練させる研究プレビュー「Animating worlds」を公開しました。先行アクセスプログラム「OpenAI Voyager」の初期モデルの一つである「GPT-Ada」を活…</description>
-    </item>
-    <item>
-      <title>OpenAI、GPT-6.3 Astra搭載の金融向けChatGPTを刷新</title>
-      <link>https://discord.com/channels/1415350002255007784/1416196015073001614/threads/1585057055897555185</link>
-      <guid isPermaLink="false">afnjp-1585057055897555185</guid>
-      <pubDate>Tue, 22 Dec 2026 22:10:51 GMT</pubDate>
-      <category>open-ai</category>
-      <description>OpenAIは2026年12月22日、金融機関向け「ChatGPT for Financial Services」の大型アップデートを発表しました。今月初めに公開された「GPT-6.3 Astra」を基盤に、金融特有の推論能力と新検索インデックスを統合し、企…</description>
     </item>
   </channel>
 </rss>

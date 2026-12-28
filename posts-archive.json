@@ -1,9 +1,63 @@
 {
-  "generated_at": "2026-12-28T17:17:38.758Z",
+  "generated_at": "2026-12-28T18:17:42.825Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 745,
+  "count": 747,
   "posts": [
+    {
+      "id": "1587165613485457439",
+      "title": "Sand AI、482Bの映像・音声生成モデル「MAGI-2」の重みを公開 推論には約240GBのGPUが8基必要",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-28T17:49:30.366Z",
+      "excerpt": "Sand AIは、映像と音声を一度に生成するモデル「MAGI-2」の重みをHugging Faceで公開しています。総パラメータ数は482B（4820億）で、トークンごとに動くのは約27Bです。非商用利用は無料ですが、商用利用には別途書面でのライセンスが必要…",
+      "lead": "Sand AIは、映像と音声を一度に生成するモデル「MAGI-2」の重みをHugging Faceで公開しています。総パラメータ数は482B（4820億）で、トークンごとに動くのは約27Bです。非商用利用は無料ですが、商用利用には別途書面でのライセンスが必要で、推論には大規模なGPU環境が求められます。",
+      "headings": [
+        "3通りの入力から音声付き映像を生成",
+        "一部の専門家だけを動かすMoE構成",
+        "965GBの重み、導入のハードルは高い",
+        "商用利用と蒸留には許諾が必要",
+        "今後の展望"
+      ],
+      "source_url": "https://huggingface.co/sand-ai/MAGI-2",
+      "source_urls": [
+        "https://huggingface.co/sand-ai/MAGI-2"
+      ],
+      "source_label": "huggingface.co",
+      "cover": "assets/posts/1587165613485457439.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1587165613485457439",
+      "first_seen": "2026-12-28T17:49:30.366Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
+    {
+      "id": "1587165585064722492",
+      "title": "Kimi K3.2 Flashの使いどころは？公式ガイドが示す料金、API仕様、K3.1 Proとの使い分け",
+      "channel": "kimi",
+      "category": "その他",
+      "date": "2026-12-28T17:49:23.590Z",
+      "excerpt": "Moonshot AIのKimi APIプラットフォームは、Kimi初のFlashモデル「Kimi K3.2 Flash」（モデルID：kimi-k3.2-flash）のクイックスタートを掲載しています。速度とコスト効率を重視したモデルで、大量処理や並列のエ…",
+      "lead": "Moonshot AIのKimi APIプラットフォームは、Kimi初のFlashモデル「Kimi K3.2 Flash」（モデルID：kimi-k3.2-flash）のクイックスタートを掲載しています。速度とコスト効率を重視したモデルで、大量処理や並列のエージェント型コーディングを主な用途としています。100万トークンのコンテキストと、画像・動画のネイティブ入力に対応します。",
+      "headings": [
+        "料金と利用条件",
+        "API仕様",
+        "ベンチマークとK3.1 Proとの使い分け",
+        "導入時の注意点",
+        "今後の展望"
+      ],
+      "source_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source_urls": [
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+      ],
+      "source_label": "platform.kimi.ai",
+      "cover": "assets/posts/1587165585064722492.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1417459869341978704/threads/1587165585064722492",
+      "first_seen": "2026-12-28T17:49:23.590Z",
+      "kind": "model",
+      "kind_confidence": 0.9
+    },
     {
       "id": "1586958935355695278",
       "title": "富士通PHOTON、35Bモデルのコーディング性能を公開 既存VLMは再学習なしで最大9.7倍高速化",
