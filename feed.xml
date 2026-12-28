@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:03:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:08:14 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>富士通PHOTON、35Bモデルのコーディング性能を公開 既存VLMは再学習なしで最大9.7倍高速化</title>
+      <link>https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1586958935355695278</link>
+      <guid isPermaLink="false">afnjp-1586958935355695278</guid>
+      <pubDate>Mon, 28 Dec 2026 04:08:14 GMT</pubDate>
+      <category>日本国内</category>
+      <description>富士通は2026年12月28日の技術ブログで、新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を採用した35B規模のモデルについて、コーディング評価の結果を公開しました。あわせて、既存の視覚言語モデル（VLM）を再学習せずPHOTON方式…</description>
+    </item>
     <item>
       <title>ChatGPTがSpotifyの内蔵音楽プレーヤーを準備中か 会話画面で曲をフル再生する画面が浮上</title>
       <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586882123137024274</link>
@@ -94,14 +102,6 @@
       <pubDate>Tue, 22 Dec 2026 22:10:51 GMT</pubDate>
       <category>open-ai</category>
       <description>OpenAIは2026年12月22日、金融機関向け「ChatGPT for Financial Services」の大型アップデートを発表しました。今月初めに公開された「GPT-6.3 Astra」を基盤に、金融特有の推論能力と新検索インデックスを統合し、企…</description>
-    </item>
-    <item>
-      <title>テンセントが3D世界生成モデル「Hy World 3」を公開、8K再構成とエージェント編集に対応</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1584934557965361253</link>
-      <guid isPermaLink="false">afnjp-1584934557965361253</guid>
-      <pubDate>Tue, 22 Dec 2026 14:04:05 GMT</pubDate>
-      <category>その他</category>
-      <description>テンセントのHunyuan 3Dチームは、テキストや画像から探索可能な3D空間を生成する最新モデル「Hy World 3」を公開しました。8K解像度のパノラマ生成と3D再構成、さらにAIエージェントによるシーン編集を統合した点が特徴です。ゲーム開発などの実務…</description>
     </item>
   </channel>
 </rss>

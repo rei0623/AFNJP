@@ -1,8 +1,35 @@
 {
-  "generated_at": "2026-12-28T03:17:40.894Z",
+  "generated_at": "2026-12-28T04:17:53.146Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1586958935355695278",
+      "title": "富士通PHOTON、35Bモデルのコーディング性能を公開 既存VLMは再学習なしで最大9.7倍高速化",
+      "channel": "日本国内",
+      "category": "日本国内",
+      "date": "2026-12-28T04:08:14.460Z",
+      "excerpt": "富士通は2026年12月28日の技術ブログで、新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を採用した35B規模のモデルについて、コーディング評価の結果を公開しました。あわせて、既存の視覚言語モデル（VLM）を再学習せずPHOTON方式…",
+      "lead": "富士通は2026年12月28日の技術ブログで、新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を採用した35B規模のモデルについて、コーディング評価の結果を公開しました。あわせて、既存の視覚言語モデル（VLM）を再学習せずPHOTON方式に変換し、4K相当画像の視覚エンコーダ処理を最大9.7倍高速化した結果も示しています。",
+      "headings": [
+        "重要度で参照の粒度を変える",
+        "コーディング評価は競合と一長一短",
+        "既存VLMを「PHOTON化」",
+        "開発・導入への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja",
+      "source_urls": [
+        "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja"
+      ],
+      "source_label": "blog.fltech.dev",
+      "cover": "assets/posts/1586958935355695278.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1586958935355695278",
+      "first_seen": "2026-12-28T04:08:14.460Z",
+      "kind": "research",
+      "kind_confidence": 0.69
+    },
     {
       "id": "1586882123137024274",
       "title": "ChatGPTがSpotifyの内蔵音楽プレーヤーを準備中か 会話画面で曲をフル再生する画面が浮上",
@@ -288,30 +315,6 @@
       "first_seen": "2026-12-22T22:10:51.062Z",
       "kind": "feature",
       "kind_confidence": 0.97
-    },
-    {
-      "id": "1584934557965361253",
-      "title": "テンセントが3D世界生成モデル「Hy World 3」を公開、8K再構成とエージェント編集に対応",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-22T14:04:05.279Z",
-      "excerpt": "テンセントのHunyuan 3Dチームは、テキストや画像から探索可能な3D空間を生成する最新モデル「Hy World 3」を公開しました。8K解像度のパノラマ生成と3D再構成、さらにAIエージェントによるシーン編集を統合した点が特徴です。ゲーム開発などの実務…",
-      "lead": "テンセントのHunyuan 3Dチームは、テキストや画像から探索可能な3D空間を生成する最新モデル「Hy World 3」を公開しました。8K解像度のパノラマ生成と3D再構成、さらにAIエージェントによるシーン編集を統合した点が特徴です。ゲーム開発などの実務工程への接続を見据えた設計となっており、専門家による人手評価でも既存モデルを上回る結果を示しています。",
-      "headings": [
-        "3モジュール構成による高精細生成と編集機能",
-        "人手評価で総合3.07点を記録、幾何品質には課題も",
-        "ゲーム開発への応用と制作コストへの影響",
-        "今後の展望"
-      ],
-      "source_url": "https://3d-models.hunyuan.tencent.com/world/",
-      "source_urls": [
-        "https://3d-models.hunyuan.tencent.com/world/"
-      ],
-      "source_label": "3d-models.hunyuan.tencent.com",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1584934557965361253",
-      "first_seen": "2026-12-22T14:04:05.279Z",
-      "kind": "model",
-      "kind_confidence": 0.99
     }
   ]
 }
