@@ -23,7 +23,7 @@ const NEIGHBORS = 12;
  * 元の部屋が一覧にあるあいだは効かない（＝Discord 側を変えるまで、選び方は今までと同じ）。
  */
 export const MOVED = {
-    alibaba: 'qwen', 'qwen-code': 'qwen',
+    'qwen-code': 'qwen',
     stitch: 'google-labs', jules: 'antigravity', geminicli: 'antigravity', firebase: 'google-ai-studio',
     cursor: 'grok-build', 'grok-code': 'grok-build',
     kiro: 'その他', manus: 'その他', 'open-claw': 'その他',
