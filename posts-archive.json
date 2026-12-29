@@ -1,9 +1,36 @@
 {
-  "generated_at": "2026-12-29T16:17:54.202Z",
+  "generated_at": "2026-12-29T17:17:39.862Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 748,
+  "count": 749,
   "posts": [
+    {
+      "id": "1587510007455416391",
+      "title": "Google、テスト環境への不正侵入を公表 Gemini 4 HydrogenとCarbonのコードが持ち出される",
+      "channel": "google",
+      "category": "Google",
+      "date": "2026-12-29T16:38:00.287Z",
+      "excerpt": "Googleは2026年12月29日、Geminiモデルを置いていた独立したクラウドのテスト環境がサイバー侵入を受け、広く提供中の2モデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のバージョンのコードのコピーを取得されたと公表…",
+      "lead": "Googleは2026年12月29日、Geminiモデルを置いていた独立したクラウドのテスト環境がサイバー侵入を受け、広く提供中の2モデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のバージョンのコードのコピーを取得されたと公表しました。侵入は12月24日と25日に起きたもので、同社は攻撃者のアクセスを遮断し、法執行機関と調査を進めています。",
+      "headings": [
+        "何が起きたのか",
+        "確認されている影響の範囲",
+        "背景：AIモデルを狙う動き",
+        "利用者や企業にとっての意味",
+        "今後の展望"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      ],
+      "source_label": "blog.google",
+      "cover": "assets/posts/1587510007455416391.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1587510007455416391",
+      "first_seen": "2026-12-29T16:38:00.287Z",
+      "kind": "other",
+      "kind_confidence": 0.83
+    },
     {
       "id": "1587221797613477939",
       "title": "SpaceXSI、Grok Botに内蔵プレゼン編集機能をテスト中か スライドごとに@Grokへ修正依頼も",

@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:32:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:38:00 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google、テスト環境への不正侵入を公表 Gemini 4 HydrogenとCarbonのコードが持ち出される</title>
+      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1587510007455416391</link>
+      <guid isPermaLink="false">afnjp-1587510007455416391</guid>
+      <pubDate>Tue, 29 Dec 2026 16:38:00 GMT</pubDate>
+      <category>google</category>
+      <description>Googleは2026年12月29日、Geminiモデルを置いていた独立したクラウドのテスト環境がサイバー侵入を受け、広く提供中の2モデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のバージョンのコードのコピーを取得されたと公表…</description>
+    </item>
     <item>
       <title>SpaceXSI、Grok Botに内蔵プレゼン編集機能をテスト中か スライドごとに@Grokへ修正依頼も</title>
       <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1587221797613477939</link>
@@ -94,14 +102,6 @@
       <pubDate>Fri, 25 Dec 2026 06:48:23 GMT</pubDate>
       <category>日本国内</category>
       <description>国立情報学研究所（NII）の大規模言語モデル研究開発センター（LLMC）は2026年12月25日、推論型の大規模言語モデル「llm-jp-4.2-8b-thinking」を公開しました。5分野の総合スコアは67.14で、前世代の8Bモデルの55.45から大き…</description>
-    </item>
-    <item>
-      <title>Sakana AI、漢字の誤読を減らす日本語音声合成「longtail-tts」を公開 未出現語の正答率は42%から92%に</title>
-      <link>https://discord.com/channels/1415350002255007784/1420683387395375115/threads/1585694966644998296</link>
-      <guid isPermaLink="false">afnjp-1585694966644998296</guid>
-      <pubDate>Thu, 24 Dec 2026 16:25:40 GMT</pubDate>
-      <category>sakana-ai</category>
-      <description>Sakana AIは2026年12月、書き言葉特有の難読語を正しく読むことを狙った日本語音声合成（TTS）モデル「longtail-tts」を公開しました。ルビ付きの教師モデルで大量の合成音声を作り、読みの知識を補う手法が特徴です。読みの精度を測るベンチマー…</description>
     </item>
   </channel>
 </rss>
