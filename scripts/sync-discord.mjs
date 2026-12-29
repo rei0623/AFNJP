@@ -30,6 +30,7 @@ import sharp from 'sharp';
 
 import { isRankingThread } from './lib/arena.mjs';
 import { MAX_REMOVE, mayBeEdited, missingPosts } from './lib/archive.mjs';
+import { categoryLookup } from './lib/rooms.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -388,7 +389,17 @@ if (!posts.length && prevArchive?.posts?.length) {
     }
     if (taken) console.log(`  … Discord で消された記事を ${taken} 件、サイトからも消します`);
 
-    const archived = [...archive.values()].sort((a, b) => new Date(b.date) - new Date(a.date));
+    // 部屋を別のカテゴリへ移すと、取り直さない古い記事だけ前のカテゴリに残ってしまう。
+    // 毎回すべての記事を、いまの部屋とカテゴリの対応に合わせる
+    const categoryNow = categoryLookup(publicGroups.map(g => ({ category: g.name, channels: g.channels })));
+    let recat = 0;
+    const archived = [...archive.values()].map(p => {
+        const category = categoryNow(p.channel, p.category);
+        if (category === p.category) return p;
+        recat++;
+        return { ...p, category };
+    }).sort((a, b) => new Date(b.date) - new Date(a.date));
+    if (recat) console.log(`  … カテゴリをいまの部屋の場所に合わせた記事: ${recat} 件`);
 
     await writeFile(ARCHIVE_OUT, JSON.stringify({
         generated_at: new Date().toISOString(),

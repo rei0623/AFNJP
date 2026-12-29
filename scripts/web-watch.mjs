@@ -52,6 +52,7 @@ import { dirname, resolve } from 'node:path';
 import * as jev from './lib/jev.mjs';
 import { KINDS, KIND_LABEL } from './lib/kinds.mjs';
 import { apiUrlOf, groupModels, modelsOf } from './lib/hf.mjs';
+import { categoryLookup } from './lib/rooms.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -732,6 +733,11 @@ function embedOf(item, source, isCovered = covered.has(normalize(item.url)), j =
 /* ═══════════ 本処理 ═══════════ */
 
 const { sources } = JSON.parse(await readFile(SOURCES, 'utf8'));
+
+// room のある監視先は、その部屋がいま入っているカテゴリ（会社）を使う。読めなければ書いてある category のまま
+const categoryNow = categoryLookup(await readFile(resolve(ROOT, 'channels.json'), 'utf8')
+    .then(s => JSON.parse(s).groups).catch(() => []));
+for (const s of sources) if (s.room) s.category = categoryNow(s.room, s.category);
 
 if (JUDGE) {
     if (!jev.enabled) {
