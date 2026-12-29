@@ -525,7 +525,7 @@
         /* ── チャンネル ── */
         /* 会社名の濃淡。最近記事が出た会社ほど濃い。押すと、その会社の部屋が浮かび上がる */
         .ch-wrap { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.6fr); gap: 28px clamp(24px, 4vw, 56px); align-items: start; }
-        .names { list-style: none; margin: 0; padding: 0; position: sticky; top: 84px; }
+        .names { list-style: none; margin: 0; padding: 0; }
         .co { display: flex; align-items: flex-start; gap: 8px; border: 0; background: none; padding: 0; cursor: pointer; text-align: left;
             font-family: var(--f-min); font-weight: 900; font-size: clamp(30px, 4.6vw, 64px); line-height: 1.12; letter-spacing: -.02em;
             color: color-mix(in srgb, var(--ink) var(--k, 25%), var(--paper)); transition: color .25s; }
@@ -611,7 +611,7 @@
             .nav { display: none; }
             .top .btn { margin-left: auto; }
             .hero, .proc, .news-head, .faq-wrap, .ch-wrap { grid-template-columns: minmax(0, 1fr); }
-            .names { position: static; display: flex; flex-wrap: wrap; gap: 2px 18px; }
+            .names { display: flex; flex-wrap: wrap; gap: 2px 18px; }
             .co { font-size: clamp(26px, 7vw, 40px); }
             .names .sm { margin: 0; }
             .hanko { right: -8px; }
