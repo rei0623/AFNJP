@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T00:17:35.890Z",
+  "generated_at": "2026-12-29T01:17:57.397Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 54,
+  "count": 46,
   "previous_count": 54,
   "groups": [
     {
@@ -35,6 +35,12 @@
       "channels": [
         "ライブ配信 イベント情報",
         "告知 宣伝"
+      ]
+    },
+    {
+      "category": "モデルの比較",
+      "channels": [
+        "arena-ai"
       ]
     },
     {
@@ -94,37 +100,51 @@
       ]
     },
     {
-      "category": "その他",
+      "category": "Z.ai",
       "channels": [
-        "kimi",
-        "glm",
-        "deep-seek",
-        "mistral-ai",
-        "hunyuan",
-        "minimax",
-        "manus",
-        "genspark",
-        "perplexity",
-        "skywork",
-        "wind-surf",
-        "kiro",
-        "qoder",
-        "open-code",
-        "eleven-labs",
-        "open-claw",
-        "その他"
+        "glm"
       ]
     },
     {
-      "category": "モデルの比較",
+      "category": "Moonshot",
       "channels": [
-        "arena-ai"
+        "kimi"
       ]
     },
     {
-      "category": "リーク情報",
+      "category": "DeepSeek",
       "channels": [
-        "リーク情報"
+        "deep-seek"
+      ]
+    },
+    {
+      "category": "Tencent",
+      "channels": [
+        "hunyuan"
+      ]
+    },
+    {
+      "category": "Mistral AI",
+      "channels": [
+        "mistral-ai"
+      ]
+    },
+    {
+      "category": "MiniMax",
+      "channels": [
+        "minimax"
+      ]
+    },
+    {
+      "category": "Perplexity",
+      "channels": [
+        "perplexity"
+      ]
+    },
+    {
+      "category": "ElevenLabs",
+      "channels": [
+        "eleven-labs"
       ]
     },
     {
@@ -132,6 +152,18 @@
       "channels": [
         "日本国内",
         "sakana-ai"
+      ]
+    },
+    {
+      "category": "その他",
+      "channels": [
+        "その他"
+      ]
+    },
+    {
+      "category": "リーク情報",
+      "channels": [
+        "リーク情報"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:17:37.872Z",
+  "generated_at": "2026-12-29T01:18:00.466Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
@@ -60,7 +60,7 @@
       "id": "1587165585064722492",
       "title": "Kimi K3.2 Flashの使いどころは？公式ガイドが示す料金、API仕様、K3.1 Proとの使い分け",
       "channel": "kimi",
-      "category": "その他",
+      "category": "Moonshot",
       "date": "2026-12-28T17:49:23.590Z",
       "excerpt": "Moonshot AIのKimi APIプラットフォームは、Kimi初のFlashモデル「Kimi K3.2 Flash」（モデルID：kimi-k3.2-flash）のクイックスタートを掲載しています。速度とコスト効率を重視したモデルで、大量処理や並列のエ…",
       "lead": "Moonshot AIのKimi APIプラットフォームは、Kimi初のFlashモデル「Kimi K3.2 Flash」（モデルID：kimi-k3.2-flash）のクイックスタートを掲載しています。速度とコスト効率を重視したモデルで、大量処理や並列のエージェント型コーディングを主な用途としています。100万トークンのコンテキストと、画像・動画のネイティブ入力に対応します。",
