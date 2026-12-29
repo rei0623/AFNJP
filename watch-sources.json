@@ -139,6 +139,7 @@
       "id": "mistral",
       "label": "Mistral AI",
       "category": "その他",
+      "room": "mistral-ai",
       "type": "sitemap",
       "url": "https://mistral.ai/sitemap.xml",
       "include": "^/news/[^/]+$"
@@ -155,6 +156,7 @@
       "id": "perplexity",
       "label": "Perplexity",
       "category": "その他",
+      "room": "perplexity",
       "type": "sitemap",
       "url": "https://www.perplexity.ai/sitemap.xml",
       "include": "^/hub/[^/]+$"
@@ -222,6 +224,7 @@
       "id": "elevenlabs",
       "label": "ElevenLabs",
       "category": "その他",
+      "room": "eleven-labs",
       "type": "sitemap",
       "url": "https://elevenlabs.io/sitemap.xml",
       "include": "^/blog/[^/]+$"
@@ -238,6 +241,7 @@
       "id": "cursor",
       "label": "Cursor",
       "category": "その他",
+      "room": "grok-build",
       "type": "sitemap",
       "url": "https://cursor.com/sitemap.xml",
       "include": "^/blog/[^/]+$"
@@ -261,6 +265,7 @@
       "id": "deepseek-news",
       "label": "DeepSeek",
       "category": "その他",
+      "room": "deep-seek",
       "type": "sitemap",
       "url": "https://api-docs.deepseek.com/sitemap.xml",
       "include": "^/news/news\\d+$"
@@ -269,6 +274,7 @@
       "id": "minimax",
       "label": "MiniMax",
       "category": "その他",
+      "room": "minimax",
       "type": "sitemap",
       "url": "https://www.minimax.io/sitemap.xml",
       "include": "^/(blog|news)/[^/]+$"
@@ -277,6 +283,7 @@
       "id": "hf-deepseek",
       "label": "DeepSeek (Hugging Face)",
       "category": "その他",
+      "room": "deep-seek",
       "type": "hf",
       "author": "deepseek-ai",
       "include": "^DeepSeek-"
@@ -285,6 +292,7 @@
       "id": "hf-moonshot",
       "label": "Moonshot AI (Hugging Face)",
       "category": "その他",
+      "room": "kimi",
       "type": "hf",
       "author": "moonshotai",
       "include": "^Kimi-"
@@ -293,6 +301,7 @@
       "id": "hf-zai",
       "label": "Z.ai (Hugging Face)",
       "category": "その他",
+      "room": "glm",
       "type": "hf",
       "author": "zai-org",
       "include": "^GLM-"
@@ -301,6 +310,7 @@
       "id": "hf-tencent",
       "label": "Tencent (Hugging Face)",
       "category": "その他",
+      "room": "hunyuan",
       "type": "hf",
       "author": "tencent",
       "include": "^(Hy|HY|Hunyuan)(?!-Embodied)"
@@ -309,6 +319,7 @@
       "id": "hf-minimax",
       "label": "MiniMax (Hugging Face)",
       "category": "その他",
+      "room": "minimax",
       "type": "hf",
       "author": "MiniMaxAI",
       "include": "^MiniMax-"

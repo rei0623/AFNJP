@@ -43,6 +43,17 @@ export function withRoomsNow(posts, roomNames) {
     });
 }
 
+/**
+ * 部屋の名前から、いま入っているカテゴリ（会社）を引く関数を作る。groups は channels.json の groups。
+ * 会社の分け方は Discord のカテゴリだけで決まり、コードには持たない。
+ * しまったり消えたりした部屋は行き先の部屋で引き、それも無ければ fallback（前からの値）のままにする。
+ */
+export function categoryLookup(groups) {
+    const byRoom = new Map(groups.flatMap(g => g.channels.map(name => [name, g.category])));
+    return (room, fallback) =>
+        byRoom.get(room) ?? (Object.hasOwn(MOVED, room) ? byRoom.get(MOVED[room]) : undefined) ?? fallback;
+}
+
 /** 比較用に語へ割る。英数字は語単位、かな漢字は2文字ずつ */
 export function tokens(s = '') {
     const t = String(s).toLowerCase();

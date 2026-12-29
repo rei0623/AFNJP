@@ -530,6 +530,9 @@
             font-family: var(--f-min); font-weight: 900; font-size: clamp(30px, 4.6vw, 64px); line-height: 1.12; letter-spacing: -.02em;
             color: color-mix(in srgb, var(--ink) var(--k, 25%), var(--paper)); transition: color .25s; }
         .co sup { font-family: var(--f-mono); font-weight: 500; font-size: 11px; letter-spacing: 0; margin-top: .75em; color: var(--ink-3); }
+        .names .sm { display: inline-block; margin: 6px 16px 0 0; }
+        .names .sm .co { font-size: clamp(18px, 1.7vw, 24px); line-height: 1.3; }
+        .names .sm .co sup { margin-top: .2em; }
         .co:hover { color: var(--ink); }
         .co[aria-pressed="true"] { color: var(--ink); }
         .co[aria-pressed="true"] sup { color: var(--shu-ink); }
@@ -610,6 +613,7 @@
             .hero, .proc, .news-head, .faq-wrap, .ch-wrap { grid-template-columns: minmax(0, 1fr); }
             .names { position: static; display: flex; flex-wrap: wrap; gap: 2px 18px; }
             .co { font-size: clamp(26px, 7vw, 40px); }
+            .names .sm { margin: 0; }
             .hanko { right: -8px; }
             .anat .hanko { right: -12px; }
             .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1464,9 +1468,15 @@
                 try { st = JSON.parse($('#stats')?.textContent || 'null'); } catch { }
                 const cats = st?.cats;
                 if (!cats) return;
-                // 並びは固定（会社の大きさ順ではなく、読者がよく探す順）
-                const NAMES = [['Open AI', 'OpenAI'], ['Google', 'Google'], ['Anthropic', 'Anthropic'], ['Microsoft', 'Microsoft'],
-                    ['Meta', 'Meta'], ['Alibaba', 'Alibaba'], ['Space X', 'Space X'], ['その他', 'その他']].filter(([k]) => cats[k]);
+                const groups = $('#groups');
+                // 大きく出す会社の並びは固定（会社の大きさ順ではなく、読者がよく探す順）。
+                // ここに無い会社は、チャンネル一覧の並びのまま小さく続ける。Discord でカテゴリを増やせば自動で出る
+                const FIRST = ['Open AI', 'Google', 'Anthropic', 'Microsoft', 'Meta', 'Alibaba', 'Space X'];
+                const TOPICS = ['モデルの比較', 'リーク情報', '日本国内']; // 会社ではないカテゴリ
+                const more = $$('.grp-h', groups).map(h => h.dataset.cat)
+                    .filter(k => cats[k] && ![...FIRST, ...TOPICS, 'その他'].includes(k));
+                const NAMES = [...FIRST, ...more, 'その他'].filter(k => cats[k]).map(k => [k, CAT[k] || k]);
+                const small = k => more.length > 0 && !FIRST.includes(k);
                 const newest = Math.max(...Object.values(cats).map(c => Date.parse(c.last) || 0));
                 // 最新の記事からの日数で濃さを決める（今日=100%、3日以内=60%、1週間以内=38%、それより前=20%）
                 const tone = last => {
@@ -1474,10 +1484,9 @@
                     return d < 1 ? 100 : d < 3 ? 60 : d < 7 ? 38 : 20;
                 };
                 let on = null;
-                const groups = $('#groups');
                 function paint() {
                     $('#names').innerHTML = NAMES.map(([k, label]) =>
-                        `<li><button class="co" type="button" data-cat="${esc(k)}" aria-pressed="${on === k}" style="--k:${tone(cats[k].last)}%">${esc(label)}<sup>${cats[k].n}</sup></button></li>`
+                        `<li${small(k) ? ' class="sm"' : ''}><button class="co" type="button" data-cat="${esc(k)}" aria-pressed="${on === k}" style="--k:${tone(cats[k].last)}%">${esc(label)}<sup>${cats[k].n}</sup></button></li>`
                     ).join('');
                     groups.classList.toggle('focus', !!on);
                     $$('.group', groups).forEach(g => g.classList.toggle('hl', !!on && g.querySelector('.grp-h')?.dataset.cat === on));
