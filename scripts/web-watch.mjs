@@ -53,6 +53,10 @@ import * as jev from './lib/jev.mjs';
 import { KINDS, KIND_LABEL } from './lib/kinds.mjs';
 import { apiUrlOf, groupModels, modelsOf } from './lib/hf.mjs';
 import { categoryLookup } from './lib/rooms.mjs';
+import { postsOf } from './lib/qwen.mjs';
+import { isDue, noticeOf, track, troubleOf } from './lib/watch-health.mjs';
+import { isDraftRoom } from './lib/article.mjs';
+import { createDiscord } from './lib/discord.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -324,6 +328,7 @@ async function titleOf(url) {
 async function itemsOf(source) {
     if (source.type === 'rss') return parseFeed(await get(source.url, 'application/rss+xml,application/xml,text/xml'));
     if (source.type === 'hf') return modelsOf(JSON.parse(await get(apiUrlOf(source.author), 'application/json')), source);
+    if (source.type === 'qwen') return postsOf(JSON.parse(await get(source.url, 'application/json')));
     return readSitemap(source);
 }
 
@@ -333,7 +338,9 @@ async function itemsOf(source) {
 function normalize(u) {
     try {
         const x = new URL(u);
-        return (x.hostname.replace(/^www\./, '') + x.pathname.replace(/\/$/, '')).toLowerCase();
+        // qwen.ai/blog?id=… のように、記事の違いが id にしか出ないページがある
+        const id = x.searchParams.get('id');
+        return (x.hostname.replace(/^www\./, '') + x.pathname.replace(/\/$/, '') + (id ? `?id=${id}` : '')).toLowerCase();
     } catch {
         return String(u).toLowerCase();
     }
@@ -984,7 +991,7 @@ if (DRY) {
     const rows = await Promise.all(sources.map(async source => {
         try {
             const items = await itemsOf(source);
-            return { source, count: items.length, sample: items[0] };
+            return { source, count: items.length, sample: items[0], trouble: troubleOf(items) };
         } catch (e) {
             return { source, count: -1, error: e.message };
         }
@@ -998,7 +1005,7 @@ if (DRY) {
             continue;
         }
         const t = r.sample.title || r.sample.url.replace(/^https?:\/\//, '');
-        console.log(`✓ ${r.source.label.padEnd(18)} ${String(r.count).padStart(4)}件  ${t.slice(0, 62)}`);
+        console.log(`✓ ${r.source.label.padEnd(18)} ${String(r.count).padStart(4)}件  ${t.slice(0, 62)}${r.trouble === 'stale' ? '  ⚠ 更新が止まっている可能性' : ''}`);
     }
     console.log(`\n${sources.length} ソース中 ${sources.length - ng} 件が取得できました。`);
     process.exit(ng ? 1 : 0);
@@ -1006,17 +1013,28 @@ if (DRY) {
 
 const found = [];   // 今回の新着
 const errors = [];  // 取得に失敗したソース
+state._health ??= {};
+const sick = [];    // 知らせるべき監視先
+let healthChanged = false;
+const note = (source, items, error) => {
+    const trouble = troubleOf(items, error), r = track(state._health, source, trouble);
+    healthChanged ||= r.changed;
+    if (r.tell) sick.push({ source, trouble });
+};
+const due = sources.filter(s => isDue(s));
 let seeded = 0;     // 初回登録したソース数
 
 // 各社を並行に見る。1社が落ちても他は続ける
-await Promise.all(sources.map(async source => {
+await Promise.all(due.map(async source => {
     let items;
     try {
         items = await itemsOf(source);
     } catch (e) {
         errors.push(`${source.label}: ${e.message}`);
+        note(source, [], e);
         return;
     }
+    note(source, items);
     if (!items.length) {
         errors.push(`${source.label}: 0件（形式が変わった可能性）`);
         return;
@@ -1048,9 +1066,23 @@ if (seeded) {
 }
 for (const e of errors) console.warn(`  … ${e}`);
 
+// 取れなくなった監視先を、#記事下書き（運営だけの部屋）に1度だけ知らせる。知らせられなければ次の回にもう一度
+if (sick.length) {
+    try {
+        const d = createDiscord({ token: TOKEN });
+        const { guild_id: guild } = await d.get(`/channels/${CHANNEL_ID}`);
+        const rooms = (await d.get(`/guilds/${guild}/channels`)).filter(isDraftRoom);
+        if (rooms.length !== 1) throw new Error('#記事下書き が見つかりません');
+        await d.send('POST', `/channels/${rooms[0].id}/messages`, { content: noticeOf(sick), allowed_mentions: { parse: [] } });
+        for (const x of sick) state._health[x.source.id].told = new Date().toISOString();
+        healthChanged = true;
+        console.log(`✓ 新着を取れていない監視先を知らせました: ${sick.map(x => x.source.label).join('、')}`);
+    } catch (e) { console.warn(`  … 監視先の不調を知らせられませんでした: ${e.message}`); }
+}
+
 if (!found.length) {
     // 新着が無くても、初回登録や ✅ への更新で state が変わっていれば保存する
-    if (seeded || fixed || dropped) await saveState(state);
+    if (seeded || fixed || dropped || healthChanged) await saveState(state);
     console.log(`✓ 新着なし（監視 ${sources.length} ソース / 失敗 ${errors.length}）`);
     process.exit(0);
 }
