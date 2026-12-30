@@ -107,12 +107,12 @@ function autoRules(item) {
 /** 読むページと参考文献。ふつうは1つで、人が複数のリンクを貼ったときだけ増える */
 const refsOf = item => item.refs ?? [item.url];
 
-/** WebFetch では本文が出ないので、先にブラウザで読んでおいたページ。無ければ今までどおり WebFetch だけで書く */
+/** 先にブラウザで読んでおいたページ。first が付いたものは最初から、残りは WebFetch で読めなかったときのやり直しで渡す */
 const pages = await readFile(env.PAGES || '', 'utf8').then(JSON.parse).catch(() => []);
-const pagesOf = item => pages.filter(p => refsOf(item).includes(p.url));
-const material = item => materialOf(pagesOf(item), `本文-${randomBytes(6).toString('hex')}`);
+const pagesOf = (item, all) => pages.filter(p => refsOf(item).includes(p.url) && (all || p.first));
+const material = (item, all) => materialOf(pagesOf(item, all), `本文-${randomBytes(6).toString('hex')}`);
 
-function promptFor(item, redo) {
+function promptFor(item, redo, retry) {
     const past = roomHistory(item.url, posts).slice(0, 5).map(h => `${h.name} ${h.n}本`).join('、') || 'なし';
     const ranked = rankRooms(item, posts, names).slice(0, 5).map(r => r.name).join('、') || 'なし';
     const near = similarPosts(item, posts).map(p => `- ${p.room}: ${p.title}`).join('\n') || '- なし';
@@ -125,7 +125,8 @@ function promptFor(item, redo) {
         `このサイトの発表が過去に入った部屋: ${past}`,
         `過去の記事から見た順位: ${ranked}`,
         '似た過去の記事と部屋:', near,
-        ...material(item),
+        ...material(item, retry),
+        ...(retry ? ['', '前の回は「読めない」と答えましたが、本文は上に取り出してあります。書かれている範囲で記事にしてください。短くなってもかまいません。書かれていないことは足さないでください。'] : []),
         ...(isLeakUrl(item.url) ? ['', LEAK_RULES.trim()] : []),
         ...(item.auto && !redo ? autoRules(item) : []),
         ...(item.link && !redo ? linkRules(item) : []),
@@ -172,19 +173,23 @@ async function run(prompt, urls, { system, schema }) {
 const usageOf = u => u ? ` / 入力 ${((u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0)).toLocaleString()}・出力 ${(u.output_tokens || 0).toLocaleString()} トークン` : '';
 
 const report = (label, r, { out, err, code }) => {
-    console.log(`  … ${label}: ${r.reason ?? 'ok'}（終了コード ${code} / ${r.turns ?? '−'} 往復${usageOf(r.usage)}）`);
+    const how = r.reason === 'unreadable' ? (r.read ? '・本文は読めていた' : '・本文を読めていない') : '';
+    console.log(`  … ${label}: ${r.reason ?? 'ok'}${how}（終了コード ${code} / ${r.turns ?? '−'} 往復${usageOf(r.usage)}）`);
     // 起動に失敗したときだけ、CLI 自身のエラーを出す（記事やページの中身は含まれない）
     if (!out && err) console.log(`     ${err.slice(0, 300)}`);
 };
 
 async function write(item) {
     const base = isLeakUrl(item.url) ? LEAK_SCHEMA : SCHEMA;
-    let redo = null;
+    let redo = null, retry = false;
     for (let i = 1; i <= ATTEMPTS; i++) {
-        const got = await run(promptFor(item, redo), refsOf(item), { system: 'article.md', schema: item.auto ? autoSchema(base) : item.link ? linkSchema(base) : base });
+        const got = await run(promptFor(item, redo, retry), refsOf(item), { system: 'article.md', schema: item.auto ? autoSchema(base) : item.link ? linkSchema(base) : base });
         // 書き直しのときと、ブラウザで読んだ本文を渡したときは、WebFetch で読んでいなくてもよい
-        const r = readRun(got.out, refsOf(item), { alreadyRead: Boolean(redo) || pagesOf(item).length > 0 });
+        const r = readRun(got.out, refsOf(item), { alreadyRead: Boolean(redo) || pagesOf(item, retry).length > 0 });
         report(`${i}回目`, r, got);
+        // 本文は手元にあるのに「読めない」なら、それを渡して1回だけやり直す
+        if (r.reason === 'unreadable' && !redo && !retry && i < ATTEMPTS && pagesOf(item, true).length) { retry = true; continue; }
+        if (r.reason === 'unreadable' && r.read) return { watchId: item.watchId, ok: false, reason: 'thin' };
         if (r.reason) return { watchId: item.watchId, ok: false, reason: r.reason };
         // 「書いてよい」と答えても、選んだ種類が決めたものでなければ出さない
         if (item.auto && !redo && !AUTO_KINDS.includes(r.answer.kind)) return { watchId: item.watchId, ok: false, reason: 'other_kind' };

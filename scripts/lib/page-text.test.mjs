@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { PAGE_MAX, isBlocked, materialOf, robotsAllow, sameSite, tidyText, visibleLength, worthUsing } from './page-text.mjs';
+import { PAGE_MAX, isBlocked, materialOf, robotsAllow, sameSite, tidyText, visibleLength, giveFirst } from './page-text.mjs';
 
 test('robots.txt が断っているページは開かない。WebFetch の名前で断られていても同じ', () => {
     const ok = (txt, path = '/blog?id=1') => robotsAllow(txt, `https://a.example${path}`);
@@ -23,9 +23,9 @@ test('断りや、人かどうかの確認の画面は、本文として使わ�
     assert.ok(sameSite('https://www.a.example/x', 'https://docs.a.example/') && !sameSite('https://a.example/', 'https://b.example/'));
 });
 
-test('ブラウザのほうがはっきり多く読めたときだけ使い、長さに上限がある', () => {
+test('貼られたリンクは本文が取れていれば必ず渡し、自動の新着ははっきり多く読めたときだけ。長さに上限がある', () => {
     assert.equal(visibleLength('<head><title>Qwen</title><script>var a="長い"</script></head><body><!-- x --><div id="app"></div></body>'), 4);
-    assert.deepEqual([worthUsing(7922, 28), worthUsing(5819, 4368), worthUsing(300, 0)], [true, false, false]);
+    assert.deepEqual([giveFirst(7922, 28, false), giveFirst(5819, 4368, false), giveFirst(5819, 4368, true), giveFirst(300, 0, true)], [true, false, true, false]);
     assert.equal(tidyText('a'.repeat(PAGE_MAX * 2)).length, PAGE_MAX);
     assert.equal(tidyText(' a \n\n\n\n b\u00a0 c '), 'a\n\nb c');
 });

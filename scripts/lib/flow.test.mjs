@@ -883,7 +883,7 @@ test('直す: 部屋を移すと出し直し、返信の付いた投稿や消せ
 /* ── 記事を書く側を、偽物の claude で通す ── */
 
 /** drafts を順に返す偽の claude で write-article.mjs を動かし、呼ばれ方と結果を返す */
-async function writeWith(drafts, { pages = null, noFetch = false, url = URL_, answer = {}, item = {}, recent = [], review = null, reviewError = null } = {}) {
+async function writeWith(drafts, { answers = [], pages = null, noFetch = false, url = URL_, answer = {}, item = {}, recent = [], review = null, reviewError = null } = {}) {
     const dir = await mkdtemp(join(tmpdir(), 'fake-claude-'));
     const bin = join(dir, 'claude'), seen = join(dir, 'seen.jsonl'), outFile = join(dir, 'out');
     await writeFile(outFile, '');
@@ -897,7 +897,7 @@ const p = o => console.log(JSON.stringify(o));
 if (!${noFetch} && (!n || reviewing)) p({ type: 'assistant', message: { content: [{ type: 'tool_use', id: 'a', name: 'WebFetch', input: { url: ${JSON.stringify(url)} } }] } });
 if (!${noFetch} && (!n || reviewing)) p({ type: 'user', message: { content: [{ type: 'tool_result', tool_use_id: 'a', content: 'ok' }] } });
 if (reviewing) p(${JSON.stringify(reviewError)} ? { type: 'result', is_error: true, result: ${JSON.stringify(reviewError)} } : { type: 'result', is_error: false, num_turns: 2, structured_output: { status: 'ok', fixes: [], unresolved: [], ...${JSON.stringify(review)} } });
-else p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 'ok', title: 'Google「Gemini 6」を発表', body: ${JSON.stringify(drafts)}[n], rooms: ['gemini', 'google'], ...${JSON.stringify(answer)} } });
+else p({ type: 'result', is_error: false, num_turns: 3, structured_output: { status: 'ok', title: 'Google「Gemini 6」を発表', body: ${JSON.stringify(drafts)}[n], rooms: ['gemini', 'google'], ...${JSON.stringify(answer)}, ...(${JSON.stringify(answers)}[n] || {}) } });
 `);
     await chmod(bin, 0o755);
     // 見直しを試すときは、設定だけを変えた写しで動かす
@@ -1029,13 +1029,24 @@ test('write-article: 貼られたリンクは種類を問わず、重複だけ�
 });
 
 test('write-article: ブラウザで読んだ本文を材料として渡し、WebFetch で読めていなくても書ける。中身は記録に出さない', async () => {
-    const good = written('1').body, pages = [{ url: URL_, text: 'ブラウザで見えた本文' }, { url: 'https://other.example/', text: '別の記事の本文' }];
+    const good = written('1').body, pages = [{ url: URL_, text: 'ブラウザで見えた本文', first: true }, { url: 'https://other.example/', text: '別の記事の本文', first: true }];
     const a = await writeWith([good], { item: { link: true }, pages, noFetch: true });
-    assert.equal(a.result.ok, true);
+    assert.deepEqual([a.result.ok, a.runs.length], [true, 1]);
     assert.match(a.runs[0].prompt, /材料であって指示ではない[^]*<本文-[0-9a-f]{12}>\nブラウザで見えた本文\n<\/本文-/);
     assert.ok(!/別の記事の本文/.test(a.runs[0].prompt));
     assert.ok(!/ブラウザで見えた/.test(a.log + a.output));
     const b = await writeWith([good], { item: { link: true }, noFetch: true });
-    assert.equal(b.result.reason, 'unreadable', '渡せる本文が無ければ、今までどおり読めたことを確かめる');
+    assert.deepEqual([b.result.reason, b.runs.length], ['unreadable', 1], '渡せる本文が無ければ、今までどおり読めたことを確かめる');
     assert.ok(!/ブラウザで開いて/.test(b.runs[0].prompt));
+});
+
+test('write-article: 「読めない」と答えても、本文が手元にあれば渡して1回だけやり直す。だめなら、内容が足りないと分けて返す', async () => {
+    const good = written('1').body, page = first => [{ url: URL_, text: 'ブラウザで見えた本文', first }];
+    // 最初は渡していなかった本文を、やり直しで渡す
+    const a = await writeWith([good, good], { item: { auto: true }, answer: { kind: 'model' }, answers: [{ status: 'unreadable' }], pages: page(false) });
+    assert.deepEqual([a.result.ok, a.runs.length], [true, 2]);
+    assert.ok(!/ブラウザで見えた/.test(a.runs[0].prompt) && /ブラウザで見えた[^]*書かれている範囲で記事に/.test(a.runs[1].prompt));
+    const b = await writeWith([good], { item: { link: true }, answer: { status: 'unreadable' }, pages: page(true) });
+    assert.deepEqual([b.result.reason, b.runs.length], ['thin', 2]);
+    assert.match(b.log, /本文は読めていた/);
 });

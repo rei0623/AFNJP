@@ -14,7 +14,7 @@ const same = (a, b) => {
 
 const textOf = c => typeof c === 'string' ? c : (c || []).map(x => x.text || '').join('');
 
-/** @returns {{ answer?: object, reason?: string, turns?: number, usage?: object }} reason が無ければ成功 */
+/** @returns {{ answer?: object, reason?: string, read?: boolean, why?: string, turns?: number, usage?: object }} reason が無ければ成功 */
 export function readRun(stdout, url, { alreadyRead = false } = {}) {
     const events = stdout.split('\n').flatMap(l => { try { return [JSON.parse(l)]; } catch { return []; } });
     const fetches = new Map(); // tool_use の id → 指定されたURLへの読み込み
@@ -48,6 +48,7 @@ export function readRun(stdout, url, { alreadyRead = false } = {}) {
     // 自動で選ばれた新着だけが返しうる答え。記事にしないと決めたので、読めたかどうかは問わない
     // reject は見直しの回の答えで、記事が出典と合っていないとき
     if (['other_kind', 'duplicate', 'reject'].includes(answer.status)) return { reason: answer.status, turns, usage: result.usage };
-    if (answer.status !== 'ok' || !read) return { reason: 'unreadable', turns, usage: result.usage };
+    // read は「本文を手にしていたか」。読めなかったのか、読んだうえで足りないと答えたのかを、あとで見分けるため
+    if (answer.status !== 'ok' || !read) return { reason: 'unreadable', read, turns, usage: result.usage };
     return { answer, turns, usage: result.usage };
 }
