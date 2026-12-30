@@ -49,9 +49,9 @@ try {
         try {
             browser ??= await openBrowser();
             let p = await readPage(browser, url), text = tidyText(p.text);
-            // 同じページでも、中身が出るときと出ないときがある（hy.tencent.com で 8,660字と 13字）。少なすぎたら開き直す
-            if (text.length < PAGE_MIN && p.status < 400 && !isBlocked(p.status, p.title, text) && Date.now() < until - 30e3) {
-                console.log(`  … ${hostOf(url)}: ${text.length}字しか出ないので、1回だけ開き直します`);
+            // 同じページでも、中身が出るときと出ないときがある（hy.tencent.com で 8,660字と 13字）。少なすぎたら2回まで開き直す
+            for (let n = 0; n < 2 && text.length < PAGE_MIN && p.status < 400 && !isBlocked(p.status, p.title, text) && Date.now() < until - 30e3; n++) {
+                console.log(`  … ${hostOf(url)}: ${text.length}字しか出ないので、開き直します`);
                 p = await readPage(browser, url); text = tidyText(p.text);
             }
             const no = isBlocked(p.status, p.title, text) ? `断られた（${p.status}）` : !sameSite(p.url, url) ? '別のサイトへ移された' : null;
