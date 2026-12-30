@@ -1,9 +1,35 @@
 {
-  "generated_at": "2026-12-30T16:01:28.596Z",
+  "generated_at": "2026-12-30T16:17:44.004Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 749,
+  "count": 750,
   "posts": [
+    {
+      "id": "1587864937970016340",
+      "title": "Qwen-Image-3.5、画像の生成と編集を統合 参照画像10枚・透過出力に対応、1K出力は1枚0.012ドル",
+      "channel": "qwen",
+      "category": "Alibaba",
+      "date": "2026-12-30T16:08:22.316Z",
+      "excerpt": "QwenCloudの公式ページによると、画像生成と編集を1つにまとめたモデル「Qwen-Image-3.5」が、API経由で利用できます。最大10枚の参照画像、背景が透明な画像の直接出力、数十言語の文字描画に対応します。前のモデルと比べて、推論が大幅に速くな…",
+      "lead": "QwenCloudの公式ページによると、画像生成と編集を1つにまとめたモデル「Qwen-Image-3.5」が、API経由で利用できます。最大10枚の参照画像、背景が透明な画像の直接出力、数十言語の文字描画に対応します。前のモデルと比べて、推論が大幅に速くなり、視覚的な一貫性も向上したと説明されています。",
+      "headings": [
+        "生成と編集を1モデルで",
+        "制作現場への影響",
+        "料金と利用上の制限",
+        "今後の展望"
+      ],
+      "source_url": "https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1",
+      "source_urls": [
+        "https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1"
+      ],
+      "source_label": "qwencloud.com",
+      "cover": "assets/posts/1587864937970016340.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1419932032716243027/threads/1587864937970016340",
+      "first_seen": "2026-12-30T16:08:22.316Z",
+      "kind": "model",
+      "kind_confidence": 0.97
+    },
     {
       "id": "1587510007455416391",
       "title": "Google、テスト環境への不正侵入を公表 Gemini 4 HydrogenとCarbonのコードが持ち出される",

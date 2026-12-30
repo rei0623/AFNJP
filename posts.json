@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-30T16:01:28.603Z",
+  "generated_at": "2026-12-30T16:17:44.019Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1587864937970016340",
+      "title": "Qwen-Image-3.5、画像の生成と編集を統合 参照画像10枚・透過出力に対応、1K出力は1枚0.012ドル",
+      "channel": "qwen",
+      "category": "Alibaba",
+      "date": "2026-12-30T16:08:22.316Z",
+      "excerpt": "QwenCloudの公式ページによると、画像生成と編集を1つにまとめたモデル「Qwen-Image-3.5」が、API経由で利用できます。最大10枚の参照画像、背景が透明な画像の直接出力、数十言語の文字描画に対応します。前のモデルと比べて、推論が大幅に速くな…",
+      "lead": "QwenCloudの公式ページによると、画像生成と編集を1つにまとめたモデル「Qwen-Image-3.5」が、API経由で利用できます。最大10枚の参照画像、背景が透明な画像の直接出力、数十言語の文字描画に対応します。前のモデルと比べて、推論が大幅に速くなり、視覚的な一貫性も向上したと説明されています。",
+      "headings": [
+        "生成と編集を1モデルで",
+        "制作現場への影響",
+        "料金と利用上の制限",
+        "今後の展望"
+      ],
+      "source_url": "https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1",
+      "source_urls": [
+        "https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1"
+      ],
+      "source_label": "qwencloud.com",
+      "cover": "assets/posts/1587864937970016340.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1419932032716243027/threads/1587864937970016340",
+      "first_seen": "2026-12-30T16:08:22.316Z",
+      "kind": "model",
+      "kind_confidence": 0.97
+    },
     {
       "id": "1587510007455416391",
       "title": "Google、テスト環境への不正侵入を公表 Gemini 4 HydrogenとCarbonのコードが持ち出される",
@@ -296,32 +322,6 @@
       "kind": "feature",
       "kind_confidence": 0.84,
       "bot": true
-    },
-    {
-      "id": "1585912074121510943",
-      "title": "NII、「LLM-jp-4.2 8B」を公開 総合スコアは前世代から約12ポイント向上",
-      "channel": "日本国内",
-      "category": "日本国内",
-      "date": "2026-12-25T06:48:23.292Z",
-      "excerpt": "国立情報学研究所（NII）の大規模言語モデル研究開発センター（LLMC）は2026年12月25日、推論型の大規模言語モデル「llm-jp-4.2-8b-thinking」を公開しました。5分野の総合スコアは67.14で、前世代の8Bモデルの55.45から大き…",
-      "lead": "国立情報学研究所（NII）の大規模言語モデル研究開発センター（LLMC）は2026年12月25日、推論型の大規模言語モデル「llm-jp-4.2-8b-thinking」を公開しました。5分野の総合スコアは67.14で、前世代の8Bモデルの55.45から大きく伸び、前世代の33Bモデルも約2.0ポイント上回ったと報告されています。",
-      "headings": [
-        "モデル本体に加え、学習データも公開",
-        "性能向上を支えた事後学習",
-        "Qwen3.5-9Bとほぼ同水準、分野別には課題も",
-        "「自分はOpenAI製」という誤認を抑制",
-        "開発者・企業への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
-      "source_urls": [
-        "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/"
-      ],
-      "source_label": "llmc.nii.ac.jp",
-      "url": "https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1585912074121510943",
-      "first_seen": "2026-12-25T06:48:23.292Z",
-      "kind": "model",
-      "kind_confidence": 0.98
     }
   ]
 }
