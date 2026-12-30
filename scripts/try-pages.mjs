@@ -1,22 +1,12 @@
 // 試すためだけのもの（main には入れない）。Discord には触らない
-import { openBrowser, readPage } from './lib/browser.mjs';
-import { robotsAllow } from './lib/page-text.mjs';
 const UA = 'Mozilla/5.0 (compatible; AFNJP-web-watch/1.0; +https://rei0623.github.io/AFNJP/)';
 const get = (u, a = '*/*') => fetch(u, { headers: { 'User-Agent': UA, Accept: a }, signal: AbortSignal.timeout(20000) });
-for (const h of ['https://qwen.ai', 'https://www.qwencloud.com', 'https://hy.tencent.com', 'https://www.perplexity.ai']) {
-    const r = await get(h + '/robots.txt').then(async r => [r.status, r.headers.get('content-type'), (await r.text()).slice(0, 500)], e => [e.message]);
-    console.log('ROBOTS', h, JSON.stringify(r));
+for (const u of ['https://www.perplexity.ai/sitemap.xml', 'https://www.perplexity.ai/marketing/sitemap/sanity.xml', 'https://www.perplexity.ai/hub/blog', 'https://www.perplexity.ai/changelog', 'https://docs.perplexity.ai/sitemap.xml', 'https://docs.perplexity.ai/changelog/rss.xml', 'https://docs.perplexity.ai/docs/resources/changelog/rss.xml', 'https://research.perplexity.ai/sitemap.xml', 'https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US', 'https://qwen.ai/api/page_config?code=research.research-list&language=en']) {
+    try {
+        const r = await get(u), t = await r.text();
+        console.log('GET', r.status, r.headers.get('content-type'), r.headers.get('cf-mitigated'), r.url, t.length);
+        console.log('   ', JSON.stringify(t.slice(0, u.includes('qwen.ai') ? 1800 : 500)));
+        if (u.includes('qwen.ai')) { const j = JSON.parse(t); const l = j.data?.articles ?? j.data?.list ?? j.data ?? j; console.log('    KEYS', Object.keys(j), Array.isArray(l) ? l.length : Object.keys(l)); }
+    } catch (e) { console.log('GET', u, e.message); }
 }
-const b = await openBrowser();
-for (const url of ['https://qwen.ai/research', 'https://qwen.ai/blog?id=qwen-image-3.5']) {
-    const seen = [];
-    const p = await readPage(b, url, { onRequest: (t, r) => { if (['XHR', 'Fetch'].includes(t)) seen.push(`${r.status} ${r.mimeType} ${r.url.slice(0, 220)}`); } }).catch(e => ({ error: e.message }));
-    console.log('PAGE', url, p.status, p.url, p.title, (p.text || '').length, p.error || '');
-    console.log(JSON.stringify((p.text || '').slice(0, 700)));
-    for (const x of new Set(seen)) console.log('  XHR', x);
-}
-const x = await get('https://www.perplexity.ai/marketing/sitemap/sanity.xml').then(r => r.text());
-const locs = [...x.matchAll(/<url>\s*<loc>(.*?)<\/loc>(?:[\s\S]*?<lastmod>(.*?)<\/lastmod>)?/g)].map(m => [m[1], m[2]]);
-const hit = locs.filter(([u]) => /^\/(?:changelog|hub\/blog)\/[^/]+$/.test(new URL(u).pathname)).sort((a, b) => (b[1] || '').localeCompare(a[1] || ''));
-console.log('PPLX', x.length, locs.length, hit.length); for (const h of hit.slice(0, 14)) console.log('  ', h.join(' '));
-await b.close(); process.exit(0);
+process.exit(0);
