@@ -87,6 +87,15 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
+      # 開いたあとに中身が出るページ（qwen.ai など）を、先にブラウザで読んでおく。Claude は使わない。
+      # 外部のページのスクリプトが動くので、この工程には秘密を渡さない。失敗しても、今までどおり書く
+      - name: Read pages in a browser
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          ITEMS: ${{ needs.intake.outputs.items }}
+          PAGES: ${{ runner.temp }}/pages.json
+        run: node scripts/render-pages.mjs
       # 版は固定する。上げるときは、手元で1本書かせてから
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code@2.1.358
@@ -99,6 +108,7 @@ jobs:
           ROOMS: ${{ needs.intake.outputs.rooms }}
           RECENT: ${{ needs.intake.outputs.recent }}
           SEAL_KEY: ${{ needs.intake.outputs.seal_key }}
+          PAGES: ${{ runner.temp }}/pages.json
         run: node scripts/write-article.mjs
 
   draft:
