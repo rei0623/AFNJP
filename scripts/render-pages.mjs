@@ -16,7 +16,7 @@
 import { writeFile } from 'node:fs/promises';
 import { hostOf } from './lib/article.mjs';
 import { openBrowser, readPage } from './lib/browser.mjs';
-import { isBlocked, robotsAllow, sameSite, tidyText, visibleLength, worthUsing } from './lib/page-text.mjs';
+import { isBlocked, robotsAllow, sameSite, tidyText, visibleLength, giveFirst, PAGE_MIN } from './lib/page-text.mjs';
 
 const UA = 'Mozilla/5.0 (compatible; AFNJP-article/1.0; +https://rei0623.github.io/AFNJP/)';
 const get = url => fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html,*/*;q=0.5' }, signal: AbortSignal.timeout(15000) });
@@ -34,7 +34,9 @@ async function check(url) {
     return { plain: visibleLength(await res.text()) };
 }
 
-const urls = [...new Set(JSON.parse(process.env.ITEMS || '[]').flatMap(i => i.refs ?? [i.url]))].slice(0, 8);
+const items = JSON.parse(process.env.ITEMS || '[]');
+const urls = [...new Set(items.flatMap(i => i.refs ?? [i.url]))].slice(0, 8);
+const byHand = url => items.some(i => i.link && (i.refs ?? [i.url]).includes(url));
 const pages = [];
 let browser = null;
 try {
@@ -45,9 +47,9 @@ try {
             browser ??= await openBrowser();
             const p = await readPage(browser, url), text = tidyText(p.text);
             const no = isBlocked(p.status, p.title, text) ? `断られた（${p.status}）` : !sameSite(p.url, url) ? '別のサイトへ移された' : null;
-            const use = !no && worthUsing(text.length, plain);
-            if (use) pages.push({ url, text });
-            console.log(`  … ${hostOf(url)}: HTML ${plain}字 / ブラウザ ${text.length}字${no ? ` → 使わない（${no}）` : use ? ' → ブラウザの本文を渡す' : ' → 今までどおり'}`);
+            const first = !no && giveFirst(text.length, plain, byHand(url));
+            if (!no && text.length >= PAGE_MIN) pages.push({ url, text, first });
+            console.log(`  … ${hostOf(url)}: HTML ${plain}字 / ブラウザ ${text.length}字${no ? ` → 使わない（${no}）` : first ? ' → ブラウザの本文を渡す' : ' → WebFetch で読めなければ渡す'}`);
         } catch (e) { console.log(`  … ${hostOf(url)}: ブラウザで開けませんでした（${e.message.slice(0, 100)}）`); }
     }
 } catch (e) {
