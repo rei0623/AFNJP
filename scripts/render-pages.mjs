@@ -16,7 +16,7 @@
 import { writeFile } from 'node:fs/promises';
 import { hostOf } from './lib/article.mjs';
 import { openBrowser, readPage } from './lib/browser.mjs';
-import { isBlocked, robotsAllow, sameSite, tidyText, visibleLength, worthUsing } from './lib/page-text.mjs';
+import { isBlocked, robotsAllow, sameSite, tidyText, visibleLength, giveFirst, PAGE_MIN } from './lib/page-text.mjs';
 
 const UA = 'Mozilla/5.0 (compatible; AFNJP-article/1.0; +https://rei0623.github.io/AFNJP/)';
 const get = url => fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html,*/*;q=0.5' }, signal: AbortSignal.timeout(15000) });
@@ -34,20 +34,30 @@ async function check(url) {
     return { plain: visibleLength(await res.text()) };
 }
 
-const urls = [...new Set(JSON.parse(process.env.ITEMS || '[]').flatMap(i => i.refs ?? [i.url]))].slice(0, 8);
+const items = JSON.parse(process.env.ITEMS || '[]');
+const urls = [...new Set(items.flatMap(i => i.refs ?? [i.url]))].slice(0, 8);
+const byHand = url => items.some(i => i.link && (i.refs ?? [i.url]).includes(url));
 const pages = [];
+// 工程の持ち時間（4分）を使い切ると、読めたぶんまで無くなる。その前に自分でやめる
+const until = Date.now() + 190e3;
 let browser = null;
 try {
     for (const url of urls) {
+        if (Date.now() > until) { console.log(`  … ${hostOf(url)}: 時間が足りないので、ブラウザでは開きません`); continue; }
         const { stop, plain } = await check(url);
         if (stop) { console.log(`  … ${hostOf(url)}: ブラウザでは開きません（${stop}）`); continue; }
         try {
             browser ??= await openBrowser();
-            const p = await readPage(browser, url), text = tidyText(p.text);
+            let p = await readPage(browser, url), text = tidyText(p.text);
+            // 同じページでも、中身が出るときと出ないときがある（hy.tencent.com で 8,660字と 13字）。少なすぎたら2回まで開き直す
+            for (let n = 0; n < 2 && text.length < PAGE_MIN && p.status < 400 && !isBlocked(p.status, p.title, text) && Date.now() < until - 30e3; n++) {
+                console.log(`  … ${hostOf(url)}: ${text.length}字しか出ないので、開き直します`);
+                p = await readPage(browser, url); text = tidyText(p.text);
+            }
             const no = isBlocked(p.status, p.title, text) ? `断られた（${p.status}）` : !sameSite(p.url, url) ? '別のサイトへ移された' : null;
-            const use = !no && worthUsing(text.length, plain);
-            if (use) pages.push({ url, text });
-            console.log(`  … ${hostOf(url)}: HTML ${plain}字 / ブラウザ ${text.length}字${no ? ` → 使わない（${no}）` : use ? ' → ブラウザの本文を渡す' : ' → 今までどおり'}`);
+            const first = !no && giveFirst(text.length, plain, byHand(url));
+            if (!no && text.length >= PAGE_MIN) pages.push({ url, text, first });
+            console.log(`  … ${hostOf(url)}: HTML ${plain}字 / ブラウザ ${text.length}字${no ? ` → 使わない（${no}）` : first ? ' → ブラウザの本文を渡す' : ' → WebFetch で読めなければ渡す'}`);
         } catch (e) { console.log(`  … ${hostOf(url)}: ブラウザで開けませんでした（${e.message.slice(0, 100)}）`); }
     }
 } catch (e) {
