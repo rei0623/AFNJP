@@ -29,7 +29,7 @@ on:
       mode:
         description: '通常は normal。check=設定が足りているかを見る、dry-run=何をするはずかを見る（どちらも Discord には書かない）'
         type: choice
-        options: [normal, check, dry-run]
+        options: [normal, check, dry-run, try-pages]
         default: normal
 
 permissions:
@@ -41,7 +41,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  try:
+    if: inputs.mode == 'try-pages'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Read
+        env:
+          PAGES: ${{ runner.temp }}/pages.json
+          ITEMS: '[{"watchId":"1","url":"https://hy.tencent.com/research/hypa","link":true,"force":true,"title":"hypa"},{"watchId":"2","url":"https://qwen.ai/blog?id=qwen-image-3.5","link":true,"force":true,"title":"Qwen-Image-3.5"},{"watchId":"3","url":"https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1","link":true,"force":true,"title":"Qwen-Image-3.5 - QwenCloud"}]'
+        run: |
+          time node scripts/render-pages.mjs
+          node scripts/try-pages.mjs
+          node scripts/web-watch.mjs --dry-run || true
+          node scripts/web-watch.mjs --volume || true
+
   intake:
+    if: inputs.mode != 'try-pages'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
