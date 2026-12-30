@@ -57,8 +57,8 @@ jobs:
           PAGES: ${{ runner.temp }}/pages.json
           ITEMS: '[{"watchId":"1","url":"https://hy.tencent.com/research/hypa","link":true,"force":true,"title":"hypa"},{"watchId":"2","url":"https://qwen.ai/blog?id=qwen-image-3.5","link":true,"force":true,"title":"Qwen-Image-3.5"},{"watchId":"3","url":"https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1","link":true,"force":true,"title":"Qwen-Image-3.5 - QwenCloud"}]'
         run: |
-          time node scripts/render-pages.mjs
-          node scripts/web-watch.mjs --dry-run || true
+          node scripts/try-pages.mjs
+          true
 
   intake:
     if: inputs.mode != 'try-pages'
