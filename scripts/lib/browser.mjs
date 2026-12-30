@@ -78,8 +78,8 @@ export async function readPage(b, url, { limit = 25000, onRequest = null } = {})
             const now = await look().catch(() => page);
             still = now.text.length === page.text.length ? still + 1 : 0;
             page = now;
-            // 文字が出そろったと見なすまでの待ち。まだ少ないうちは長めに待つ
-            if (still >= (page.text.length >= 1000 ? 3 : 10)) break;
+            // 文字が出そろったと見なすまでの待ち。ほとんど出ていないうちは、あきらめずに最後まで待つ（まだ部品を読んでいる途中のことがある）
+            if (still >= (page.text.length >= 1000 ? 3 : page.text.length >= 400 ? 10 : Infinity)) break;
         }
         return { ...page, status };
     } finally {
