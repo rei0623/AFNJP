@@ -1,9 +1,65 @@
 {
-  "generated_at": "2026-12-31T22:17:39.619Z",
+  "generated_at": "2026-12-31T23:17:37.220Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 754,
+  "count": 756,
   "posts": [
+    {
+      "id": "1588322905232773331",
+      "title": "Microsoft、「MAI Cyber 2 Flash」を脆弱性発見のMDASHに投入 推論コストはGPT-6 Cyberの約11%",
+      "channel": "microsoft",
+      "category": "Microsoft",
+      "date": "2026-12-31T22:28:10.220Z",
+      "excerpt": "Microsoftは12月31日、サイバーセキュリティ特化モデル「MAI Cyber 2 Flash」を、エージェント型の脆弱性発見機能「MDASH」で一部地域向けに提供開始したと発表しました。社内評価の脆弱性発見タスク成功率は85.14%で、GPT-6 C…",
+      "lead": "Microsoftは12月31日、サイバーセキュリティ特化モデル「MAI Cyber 2 Flash」を、エージェント型の脆弱性発見機能「MDASH」で一部地域向けに提供開始したと発表しました。社内評価の脆弱性発見タスク成功率は85.14%で、GPT-6 Cyberの90.70%には届かないものの、モデル推論コストは約11%としています。侵入テスト（ペンテスト）を含む「Microsoft Perception」への展開は、2027年第1四半期を目標としています。",
+      "headings": [
+        "背景：攻撃と防御のコスト差",
+        "MDASHでの性能とコスト",
+        "ペンテストでの予備評価",
+        "提供地域と料金",
+        "企業への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+      ],
+      "source_label": "microsoft.com",
+      "cover": "assets/posts/1588322905232773331.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1588322905232773331",
+      "first_seen": "2026-12-31T22:28:10.220Z",
+      "kind": "model",
+      "kind_confidence": 0.87
+    },
+    {
+      "id": "1588322883292368976",
+      "title": "SpaceXSI、新フロンティアモデル「Grok 5」をベータ公開 1.8兆パラメータで工学とコーディングを強化",
+      "channel": "grok",
+      "category": "Space X",
+      "date": "2026-12-31T22:28:04.989Z",
+      "excerpt": "SpaceXSIは2026年12月31日、コーディング、エンジニアリング、知識労働向けの新フロンティアモデル「Grok 5」をベータ版として発表しました。利用は申請制で、ベータ期間中はAPI料金が50%引きとなり、利用上限も大幅に引き上げられます。",
+      "lead": "SpaceXSIは2026年12月31日、コーディング、エンジニアリング、知識労働向けの新フロンティアモデル「Grok 5」をベータ版として発表しました。利用は申請制で、ベータ期間中はAPI料金が50%引きとなり、利用上限も大幅に引き上げられます。",
+      "headings": [
+        "性能：工学系で強み、総合指標では首位ではない",
+        "コスト効率",
+        "技術：ループ型Transformerと自社スタック",
+        "安全性とサイバー対策",
+        "料金と提供条件",
+        "今後の展望"
+      ],
+      "source_url": "https://spacexsi.com/news/grok-5",
+      "source_urls": [
+        "https://spacexsi.com/news/grok-5"
+      ],
+      "source_label": "spacexsi.com",
+      "cover": "assets/posts/1588322883292368976.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1417803120225816596/threads/1588322883292368976",
+      "first_seen": "2026-12-31T22:28:04.989Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1588256398041682010",
       "title": "AWS、使用量で容量を課金するEBS「gp3a」「io2a」を紹介 AWS Transformが移行時に推奨",

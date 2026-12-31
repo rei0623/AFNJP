@@ -1,8 +1,64 @@
 {
-  "generated_at": "2026-12-31T22:17:39.627Z",
+  "generated_at": "2026-12-31T23:17:37.227Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1588322905232773331",
+      "title": "Microsoft、「MAI Cyber 2 Flash」を脆弱性発見のMDASHに投入 推論コストはGPT-6 Cyberの約11%",
+      "channel": "microsoft",
+      "category": "Microsoft",
+      "date": "2026-12-31T22:28:10.220Z",
+      "excerpt": "Microsoftは12月31日、サイバーセキュリティ特化モデル「MAI Cyber 2 Flash」を、エージェント型の脆弱性発見機能「MDASH」で一部地域向けに提供開始したと発表しました。社内評価の脆弱性発見タスク成功率は85.14%で、GPT-6 C…",
+      "lead": "Microsoftは12月31日、サイバーセキュリティ特化モデル「MAI Cyber 2 Flash」を、エージェント型の脆弱性発見機能「MDASH」で一部地域向けに提供開始したと発表しました。社内評価の脆弱性発見タスク成功率は85.14%で、GPT-6 Cyberの90.70%には届かないものの、モデル推論コストは約11%としています。侵入テスト（ペンテスト）を含む「Microsoft Perception」への展開は、2027年第1四半期を目標としています。",
+      "headings": [
+        "背景：攻撃と防御のコスト差",
+        "MDASHでの性能とコスト",
+        "ペンテストでの予備評価",
+        "提供地域と料金",
+        "企業への影響",
+        "今後の展望"
+      ],
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+      ],
+      "source_label": "microsoft.com",
+      "cover": "assets/posts/1588322905232773331.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1588322905232773331",
+      "first_seen": "2026-12-31T22:28:10.220Z",
+      "kind": "model",
+      "kind_confidence": 0.87
+    },
+    {
+      "id": "1588322883292368976",
+      "title": "SpaceXSI、新フロンティアモデル「Grok 5」をベータ公開 1.8兆パラメータで工学とコーディングを強化",
+      "channel": "grok",
+      "category": "Space X",
+      "date": "2026-12-31T22:28:04.989Z",
+      "excerpt": "SpaceXSIは2026年12月31日、コーディング、エンジニアリング、知識労働向けの新フロンティアモデル「Grok 5」をベータ版として発表しました。利用は申請制で、ベータ期間中はAPI料金が50%引きとなり、利用上限も大幅に引き上げられます。",
+      "lead": "SpaceXSIは2026年12月31日、コーディング、エンジニアリング、知識労働向けの新フロンティアモデル「Grok 5」をベータ版として発表しました。利用は申請制で、ベータ期間中はAPI料金が50%引きとなり、利用上限も大幅に引き上げられます。",
+      "headings": [
+        "性能：工学系で強み、総合指標では首位ではない",
+        "コスト効率",
+        "技術：ループ型Transformerと自社スタック",
+        "安全性とサイバー対策",
+        "料金と提供条件",
+        "今後の展望"
+      ],
+      "source_url": "https://spacexsi.com/news/grok-5",
+      "source_urls": [
+        "https://spacexsi.com/news/grok-5"
+      ],
+      "source_label": "spacexsi.com",
+      "cover": "assets/posts/1588322883292368976.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1417803120225816596/threads/1588322883292368976",
+      "first_seen": "2026-12-31T22:28:04.989Z",
+      "kind": "model",
+      "kind_confidence": 1
+    },
     {
       "id": "1588256398041682010",
       "title": "AWS、使用量で容量を課金するEBS「gp3a」「io2a」を紹介 AWS Transformが移行時に推奨",
@@ -268,59 +324,6 @@
       "first_seen": "2026-12-28T04:08:14.460Z",
       "kind": "research",
       "kind_confidence": 0.69
-    },
-    {
-      "id": "1586882123137024274",
-      "title": "ChatGPTがSpotifyの内蔵音楽プレーヤーを準備中か 会話画面で曲をフル再生する画面が浮上",
-      "channel": "リーク情報",
-      "category": "リーク情報",
-      "date": "2026-12-27T23:03:01.000Z",
-      "excerpt": "ChatGPTのチャット画面に、Spotifyの音楽プレーヤーが組み込まれる可能性が出てきました。TestingCatalogが2026年12月27日、アプリ研究者の@nimaowji氏がXに投稿した内容と画面をもとに報じたものです。OpenAIとSpoti…",
-      "lead": "ChatGPTのチャット画面に、Spotifyの音楽プレーヤーが組み込まれる可能性が出てきました。TestingCatalogが2026年12月27日、アプリ研究者の@nimaowji氏がXに投稿した内容と画面をもとに報じたものです。OpenAIとSpotifyはこの内蔵プレーヤーを正式には発表しておらず、公開時期も示されていません。",
-      "headings": [
-        "報じられた機能と画面",
-        "既存のSpotify連携との違い",
-        "まだ分かっていないこと",
-        "今後の展望"
-      ],
-      "source_url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/",
-      "source_urls": [
-        "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/"
-      ],
-      "source_label": "testingcatalog.com",
-      "cover": "assets/posts/1586882123137024274.webp",
-      "bot": true,
-      "url": "https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586882123137024274",
-      "first_seen": "2026-12-27T23:03:01.000Z",
-      "kind": "feature",
-      "kind_confidence": 1
-    },
-    {
-      "id": "1586784075891478558",
-      "title": "日本語特化の音声合成「Drama-3-Japanese v2」公開 約8万2000時間で追加学習、読み正答率は94.81%に",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-27T16:33:24.715Z",
-      "excerpt": "Aratako氏がHugging Faceで、日本語音声合成モデル「Drama-3-Japanese v2」を公開しています。Fish Audioの音声合成モデル「Drama 3」を約8万2000時間の日本語音声で追加学習したものです。漢字の読みの指標はベー…",
-      "lead": "Aratako氏がHugging Faceで、日本語音声合成モデル「Drama-3-Japanese v2」を公開しています。Fish Audioの音声合成モデル「Drama 3」を約8万2000時間の日本語音声で追加学習したものです。漢字の読みの指標はベースモデルを上回る一方、声の複製では多くの指標でベースを下回っています。",
-      "headings": [
-        "モデルの仕組み",
-        "v1からの変更点",
-        "読みは改善、声の類似度は低下",
-        "利用上の制約",
-        "今後の展望"
-      ],
-      "source_url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2",
-      "source_urls": [
-        "https://huggingface.co/Aratako/Drama-3-Japanese-v2"
-      ],
-      "source_label": "huggingface.co",
-      "cover": "assets/posts/1586784075891478558.webp",
-      "bot": true,
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1586784075891478558",
-      "first_seen": "2026-12-27T16:33:24.715Z",
-      "kind": "model",
-      "kind_confidence": 0.99
     }
   ]
 }

@@ -5,8 +5,24 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:03:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:28:10 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft、「MAI Cyber 2 Flash」を脆弱性発見のMDASHに投入 推論コストはGPT-6 Cyberの約11%</title>
+      <link>https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1588322905232773331</link>
+      <guid isPermaLink="false">afnjp-1588322905232773331</guid>
+      <pubDate>Thu, 31 Dec 2026 22:28:10 GMT</pubDate>
+      <category>microsoft</category>
+      <description>Microsoftは12月31日、サイバーセキュリティ特化モデル「MAI Cyber 2 Flash」を、エージェント型の脆弱性発見機能「MDASH」で一部地域向けに提供開始したと発表しました。社内評価の脆弱性発見タスク成功率は85.14%で、GPT-6 C…</description>
+    </item>
+    <item>
+      <title>SpaceXSI、新フロンティアモデル「Grok 5」をベータ公開 1.8兆パラメータで工学とコーディングを強化</title>
+      <link>https://discord.com/channels/1415350002255007784/1417803120225816596/threads/1588322883292368976</link>
+      <guid isPermaLink="false">afnjp-1588322883292368976</guid>
+      <pubDate>Thu, 31 Dec 2026 22:28:04 GMT</pubDate>
+      <category>grok</category>
+      <description>SpaceXSIは2026年12月31日、コーディング、エンジニアリング、知識労働向けの新フロンティアモデル「Grok 5」をベータ版として発表しました。利用は申請制で、ベータ期間中はAPI料金が50%引きとなり、利用上限も大幅に引き上げられます。</description>
+    </item>
     <item>
       <title>AWS、使用量で容量を課金するEBS「gp3a」「io2a」を紹介 AWS Transformが移行時に推奨</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1588256398041682010</link>
@@ -86,22 +102,6 @@
       <pubDate>Mon, 28 Dec 2026 04:08:14 GMT</pubDate>
       <category>日本国内</category>
       <description>富士通は2026年12月28日の技術ブログで、新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を採用した35B規模のモデルについて、コーディング評価の結果を公開しました。あわせて、既存の視覚言語モデル（VLM）を再学習せずPHOTON方式…</description>
-    </item>
-    <item>
-      <title>ChatGPTがSpotifyの内蔵音楽プレーヤーを準備中か 会話画面で曲をフル再生する画面が浮上</title>
-      <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586882123137024274</link>
-      <guid isPermaLink="false">afnjp-1586882123137024274</guid>
-      <pubDate>Sun, 27 Dec 2026 23:03:01 GMT</pubDate>
-      <category>リーク情報</category>
-      <description>ChatGPTのチャット画面に、Spotifyの音楽プレーヤーが組み込まれる可能性が出てきました。TestingCatalogが2026年12月27日、アプリ研究者の@nimaowji氏がXに投稿した内容と画面をもとに報じたものです。OpenAIとSpoti…</description>
-    </item>
-    <item>
-      <title>日本語特化の音声合成「Drama-3-Japanese v2」公開 約8万2000時間で追加学習、読み正答率は94.81%に</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1586784075891478558</link>
-      <guid isPermaLink="false">afnjp-1586784075891478558</guid>
-      <pubDate>Sun, 27 Dec 2026 16:33:24 GMT</pubDate>
-      <category>その他</category>
-      <description>Aratako氏がHugging Faceで、日本語音声合成モデル「Drama-3-Japanese v2」を公開しています。Fish Audioの音声合成モデル「Drama 3」を約8万2000時間の日本語音声で追加学習したものです。漢字の読みの指標はベー…</description>
     </item>
   </channel>
 </rss>
