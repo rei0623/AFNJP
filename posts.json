@@ -1,8 +1,35 @@
 {
-  "generated_at": "2026-12-31T17:17:40.609Z",
+  "generated_at": "2026-12-31T18:17:43.484Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1588256398041682010",
+      "title": "AWS、使用量で容量を課金するEBS「gp3a」「io2a」を紹介 AWS Transformが移行時に推奨",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-31T18:03:53.670Z",
+      "excerpt": "AWSは公式ブログで、確保した容量ではなく保存したデータ量でストレージを課金する「Amazon EBS Adaptive Volumes」（gp3a、io2a）を紹介しました。移行支援サービス「AWS Transform」の評価機能は、ボリュームごとに適した…",
+      "lead": "AWSは公式ブログで、確保した容量ではなく保存したデータ量でストレージを課金する「Amazon EBS Adaptive Volumes」（gp3a、io2a）を紹介しました。移行支援サービス「AWS Transform」の評価機能は、ボリュームごとに適した種類と月額見込みを示し、その推奨を移行の実行にも引き継ぎます。",
+      "headings": [
+        "使った分だけ払う仕組み",
+        "gp3との使い分け",
+        "AWS Transformによる自動判定",
+        "試算例では月額約2万3,000ドル減",
+        "今後の展望"
+      ],
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "source_urls": [
+        "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/"
+      ],
+      "source_label": "aws.amazon.com",
+      "cover": "assets/posts/1588256398041682010.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1588256398041682010",
+      "first_seen": "2026-12-31T18:03:53.670Z",
+      "kind": "feature",
+      "kind_confidence": 0.76
+    },
     {
       "id": "1588039842829172766",
       "title": "ByteDance Seed、操作できる世界モデル「SeedWorld」発表 カメラや物体の動き、イベントを精密に制御",
@@ -294,32 +321,6 @@
       "first_seen": "2026-12-27T16:33:24.715Z",
       "kind": "model",
       "kind_confidence": 0.99
-    },
-    {
-      "id": "1586767607761993829",
-      "title": "Google、Geminiに暗号解読対策を導入 広く使われる暗号を弱める利用は禁止、防御目的の作業は対象外",
-      "channel": "google",
-      "category": "Google",
-      "date": "2026-12-27T15:27:58.407Z",
-      "excerpt": "Google DeepMindは2026年12月27日、Geminiに暗号解読（暗号の弱点を分析して破る研究・技術）向けの専用セーフガードを設けると発表しました。最新のGeminiモデル（現行名はCarbonとNeon）への展開を始めており、あわせて生成AI…",
-      "lead": "Google DeepMindは2026年12月27日、Geminiに暗号解読（暗号の弱点を分析して破る研究・技術）向けの専用セーフガードを設けると発表しました。最新のGeminiモデル（現行名はCarbonとNeon）への展開を始めており、あわせて生成AIの禁止用途ポリシーも改定し、広く使われる暗号の安全性を低下させる利用の禁止を明記します。",
-      "headings": [
-        "何を防ぎ、何を認めるのか",
-        "背景：暗号解読へのAI活用と移行の加速",
-        "開発者・企業への影響と課題",
-        "今後の展望"
-      ],
-      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source_urls": [
-        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-      ],
-      "source_label": "deepmind.google",
-      "cover": "assets/posts/1586767607761993829.webp",
-      "bot": true,
-      "url": "https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1586767607761993829",
-      "first_seen": "2026-12-27T15:27:58.407Z",
-      "kind": "policy",
-      "kind_confidence": 0.81
     }
   ]
 }

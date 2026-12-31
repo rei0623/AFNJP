@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:43:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:03:53 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS、使用量で容量を課金するEBS「gp3a」「io2a」を紹介 AWS Transformが移行時に推奨</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1588256398041682010</link>
+      <guid isPermaLink="false">afnjp-1588256398041682010</guid>
+      <pubDate>Thu, 31 Dec 2026 18:03:53 GMT</pubDate>
+      <category>その他</category>
+      <description>AWSは公式ブログで、確保した容量ではなく保存したデータ量でストレージを課金する「Amazon EBS Adaptive Volumes」（gp3a、io2a）を紹介しました。移行支援サービス「AWS Transform」の評価機能は、ボリュームごとに適した…</description>
+    </item>
     <item>
       <title>ByteDance Seed、操作できる世界モデル「SeedWorld」発表 カメラや物体の動き、イベントを精密に制御</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1588039842829172766</link>
@@ -94,14 +102,6 @@
       <pubDate>Sun, 27 Dec 2026 16:33:24 GMT</pubDate>
       <category>その他</category>
       <description>Aratako氏がHugging Faceで、日本語音声合成モデル「Drama-3-Japanese v2」を公開しています。Fish Audioの音声合成モデル「Drama 3」を約8万2000時間の日本語音声で追加学習したものです。漢字の読みの指標はベー…</description>
-    </item>
-    <item>
-      <title>Google、Geminiに暗号解読対策を導入 広く使われる暗号を弱める利用は禁止、防御目的の作業は対象外</title>
-      <link>https://discord.com/channels/1415350002255007784/1417461679670825032/threads/1586767607761993829</link>
-      <guid isPermaLink="false">afnjp-1586767607761993829</guid>
-      <pubDate>Sun, 27 Dec 2026 15:27:58 GMT</pubDate>
-      <category>google</category>
-      <description>Google DeepMindは2026年12月27日、Geminiに暗号解読（暗号の弱点を分析して破る研究・技術）向けの専用セーフガードを設けると発表しました。最新のGeminiモデル（現行名はCarbonとNeon）への展開を始めており、あわせて生成AI…</description>
     </item>
   </channel>
 </rss>
