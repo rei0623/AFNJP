@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:08:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:33:01 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS、SageMakerの推論構成レコメンドをHyperPodに対応 自前クラスタで計測しK8sマニフェストを出力</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1587976840071487700</link>
+      <guid isPermaLink="false">afnjp-1587976840071487700</guid>
+      <pubDate>Wed, 30 Dec 2026 23:33:01 GMT</pubDate>
+      <category>その他</category>
+      <description>AWSは、LLM（大規模言語モデル）の最適な配信構成を提案する「Amazon SageMaker Optimized Generative AI inference recommendations」を、Amazon EKSで管理するSageMaker Hyp…</description>
+    </item>
     <item>
       <title>Qwen-Image-3.5、画像の生成と編集を統合 参照画像10枚・透過出力に対応、1K出力は1枚0.012ドル</title>
       <link>https://discord.com/channels/1415350002255007784/1419932032716243027/threads/1587864937970016340</link>
@@ -94,14 +102,6 @@
       <pubDate>Sun, 27 Dec 2026 00:26:39 GMT</pubDate>
       <category>リーク情報</category>
       <description>Googleが「Gemini 4 Neon」の新しい版や、高速版とみられる「Gemini 4 Hydrogen Fast」を準備している可能性を、TestingCatalogが2026年12月27日に報じました。根拠はテスターがXなどに投稿した画面や、Goo…</description>
-    </item>
-    <item>
-      <title>AWS、AIエージェント基盤「Bedrock AgentCore」で他社製ガードレールに対応</title>
-      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1586375982015713320</link>
-      <guid isPermaLink="false">afnjp-1586375982015713320</guid>
-      <pubDate>Sat, 26 Dec 2026 13:31:47 GMT</pubDate>
-      <category>その他</category>
-      <description>AWSは、AIエージェント基盤「Amazon Bedrock AgentCore」のポリシー機能で、サードパーティー製ガードレール（入出力の安全性を検査する仕組み）を利用できるようにしました。企業が導入済みのセキュリティ製品を、プロンプト、モデルの応答、ツー…</description>
     </item>
   </channel>
 </rss>

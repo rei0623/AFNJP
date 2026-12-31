@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-30T23:17:41.918Z",
+  "generated_at": "2026-12-31T00:17:40.267Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1587976840071487700",
+      "title": "AWS、SageMakerの推論構成レコメンドをHyperPodに対応 自前クラスタで計測しK8sマニフェストを出力",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-30T23:33:01.856Z",
+      "excerpt": "AWSは、LLM（大規模言語モデル）の最適な配信構成を提案する「Amazon SageMaker Optimized Generative AI inference recommendations」を、Amazon EKSで管理するSageMaker Hyp…",
+      "lead": "AWSは、LLM（大規模言語モデル）の最適な配信構成を提案する「Amazon SageMaker Optimized Generative AI inference recommendations」を、Amazon EKSで管理するSageMaker HyperPodクラスタで使えるようにしました。自分のトラフィックを想定した負荷を自前のクラスタ上でかけ、順位付けした推奨構成を受け取れます。モデル最適化にも対応します。",
+      "headings": [
+        "技術的詳細",
+        "従来との違いと影響",
+        "公開された計測例"
+      ],
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "source_urls": [
+        "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+      ],
+      "source_label": "aws.amazon.com",
+      "cover": "assets/posts/1587976840071487700.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1587976840071487700",
+      "first_seen": "2026-12-30T23:33:01.856Z",
+      "kind": "feature",
+      "kind_confidence": 0.99
+    },
     {
       "id": "1587864937970016340",
       "title": "Qwen-Image-3.5、画像の生成と編集を統合 参照画像10枚・透過出力に対応、1K出力は1枚0.012ドル",
@@ -295,33 +320,6 @@
       "first_seen": "2026-12-27T00:26:39.143Z",
       "kind": "model",
       "kind_confidence": 0.99
-    },
-    {
-      "id": "1586375982015713320",
-      "title": "AWS、AIエージェント基盤「Bedrock AgentCore」で他社製ガードレールに対応",
-      "channel": "その他",
-      "category": "その他",
-      "date": "2026-12-26T13:31:47.553Z",
-      "excerpt": "AWSは、AIエージェント基盤「Amazon Bedrock AgentCore」のポリシー機能で、サードパーティー製ガードレール（入出力の安全性を検査する仕組み）を利用できるようにしました。企業が導入済みのセキュリティ製品を、プロンプト、モデルの応答、ツー…",
-      "lead": "AWSは、AIエージェント基盤「Amazon Bedrock AgentCore」のポリシー機能で、サードパーティー製ガードレール（入出力の安全性を検査する仕組み）を利用できるようにしました。企業が導入済みのセキュリティ製品を、プロンプト、モデルの応答、ツール呼び出しの検査に使い、その結果に基づいてAgentCore側で許可・拒否を判定します。",
-      "headings": [
-        "検出は他社、強制はAgentCore",
-        "対応製品と設定方法",
-        "導入時の注意点",
-        "料金と提供地域",
-        "今後の展望"
-      ],
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "source_urls": [
-        "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
-      ],
-      "source_label": "aws.amazon.com",
-      "cover": "assets/posts/1586375982015713320.webp",
-      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1586375982015713320",
-      "first_seen": "2026-12-26T13:31:47.553Z",
-      "kind": "feature",
-      "kind_confidence": 0.84,
-      "bot": true
     }
   ]
 }
