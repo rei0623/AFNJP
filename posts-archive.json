@@ -1,9 +1,63 @@
 {
-  "generated_at": "2026-12-31T03:17:38.807Z",
+  "generated_at": "2026-12-31T04:17:40.480Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
-  "count": 751,
+  "count": 753,
   "posts": [
+    {
+      "id": "1588039842829172766",
+      "title": "ByteDance Seed、操作できる世界モデル「SeedWorld」発表 カメラや物体の動き、イベントを精密に制御",
+      "channel": "その他",
+      "category": "その他",
+      "date": "2026-12-31T03:43:22.884Z",
+      "excerpt": "ByteDanceの研究組織ByteDance Seedは、映像と音を生成して仮想世界をシミュレートする世界モデル「SeedWorld」を発表しました。カメラや物体の動き、イベントの発生などを指定して制御できる「プログラム可能な世界モデル」を掲げています。「…",
+      "lead": "ByteDanceの研究組織ByteDance Seedは、映像と音を生成して仮想世界をシミュレートする世界モデル「SeedWorld」を発表しました。カメラや物体の動き、イベントの発生などを指定して制御できる「プログラム可能な世界モデル」を掲げています。「SeedWorld 1.0 Preview」は招待した企業パートナーなど限られた対象への先行提供で、利用希望者向けのウェイトリストが用意されています。",
+      "headings": [
+        "状態を指定して世界を動かす",
+        "二つの方式の長所を組み合わせる設計",
+        "ベンチマークとロボットへの応用",
+        "利用面での可能性と留意点",
+        "今後の展望"
+      ],
+      "source_url": "https://seed.bytedance.com/en/seedworld",
+      "source_urls": [
+        "https://seed.bytedance.com/en/seedworld"
+      ],
+      "source_label": "seed.bytedance.com",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1588039842829172766",
+      "first_seen": "2026-12-31T03:43:22.884Z",
+      "kind": "model",
+      "kind_confidence": 0.95
+    },
+    {
+      "id": "1588039825024487676",
+      "title": "Qwenの音声モデル「Qwen-Audio-4」、全二重対話のLiveと文字起こしASR、音声合成TTSの仕様と料金",
+      "channel": "qwen",
+      "category": "Alibaba",
+      "date": "2026-12-31T03:43:18.639Z",
+      "excerpt": "AlibabaのAIモデル「Qwen」を提供するQwenCloudの公式ページに、音声モデル「Qwen-Audio-4」のLive（リアルタイム対話）、ASR（音声認識）、TTS（音声合成）が「NEW」として掲載されています。Liveは話しながら作業を任せら…",
+      "lead": "AlibabaのAIモデル「Qwen」を提供するQwenCloudの公式ページに、音声モデル「Qwen-Audio-4」のLive（リアルタイム対話）、ASR（音声認識）、TTS（音声合成）が「NEW」として掲載されています。Liveは話しながら作業を任せられる全二重（双方が同時に発話できる方式）の対話サービスで、ASRとTTSは非リアルタイム処理向けです。3モデルともAPIで呼び出す形で、提供範囲は「International」と表示されています。",
+      "headings": [
+        "Live：会話用と推論用の2モデルが協調",
+        "ASR：話者を区別した文字起こし",
+        "TTS：声と話し方を分けて制御",
+        "導入時に確認したい点"
+      ],
+      "source_url": "https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international",
+      "source_urls": [
+        "https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international",
+        "https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&service-site=international",
+        "https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&service-site=international"
+      ],
+      "source_label": "qwencloud.com",
+      "cover": "assets/posts/1588039825024487676.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1419932032716243027/threads/1588039825024487676",
+      "first_seen": "2026-12-31T03:43:18.639Z",
+      "kind": "model",
+      "kind_confidence": 0.97
+    },
     {
       "id": "1587976840071487700",
       "title": "AWS、SageMakerの推論構成レコメンドをHyperPodに対応 自前クラスタで計測しK8sマニフェストを出力",

@@ -5,8 +5,24 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:33:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:43:22 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ByteDance Seed、操作できる世界モデル「SeedWorld」発表 カメラや物体の動き、イベントを精密に制御</title>
+      <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1588039842829172766</link>
+      <guid isPermaLink="false">afnjp-1588039842829172766</guid>
+      <pubDate>Thu, 31 Dec 2026 03:43:22 GMT</pubDate>
+      <category>その他</category>
+      <description>ByteDanceの研究組織ByteDance Seedは、映像と音を生成して仮想世界をシミュレートする世界モデル「SeedWorld」を発表しました。カメラや物体の動き、イベントの発生などを指定して制御できる「プログラム可能な世界モデル」を掲げています。「…</description>
+    </item>
+    <item>
+      <title>Qwenの音声モデル「Qwen-Audio-4」、全二重対話のLiveと文字起こしASR、音声合成TTSの仕様と料金</title>
+      <link>https://discord.com/channels/1415350002255007784/1419932032716243027/threads/1588039825024487676</link>
+      <guid isPermaLink="false">afnjp-1588039825024487676</guid>
+      <pubDate>Thu, 31 Dec 2026 03:43:18 GMT</pubDate>
+      <category>qwen</category>
+      <description>AlibabaのAIモデル「Qwen」を提供するQwenCloudの公式ページに、音声モデル「Qwen-Audio-4」のLive（リアルタイム対話）、ASR（音声認識）、TTS（音声合成）が「NEW」として掲載されています。Liveは話しながら作業を任せら…</description>
+    </item>
     <item>
       <title>AWS、SageMakerの推論構成レコメンドをHyperPodに対応 自前クラスタで計測しK8sマニフェストを出力</title>
       <link>https://discord.com/channels/1415350002255007784/1415356083782029404/threads/1587976840071487700</link>
@@ -86,22 +102,6 @@
       <pubDate>Sun, 27 Dec 2026 15:27:58 GMT</pubDate>
       <category>google</category>
       <description>Google DeepMindは2026年12月27日、Geminiに暗号解読（暗号の弱点を分析して破る研究・技術）向けの専用セーフガードを設けると発表しました。最新のGeminiモデル（現行名はCarbonとNeon）への展開を始めており、あわせて生成AI…</description>
-    </item>
-    <item>
-      <title>OpenAI、新たなSolモデル「GPT-6.3 Sol」を一部パートナーとテスト中か コード名「haylo-alpha」が浮上</title>
-      <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586540793773162668</link>
-      <guid isPermaLink="false">afnjp-1586540793773162668</guid>
-      <pubDate>Sun, 27 Dec 2026 00:26:41 GMT</pubDate>
-      <category>リーク情報</category>
-      <description>OpenAIが、一部のパートナー企業と新しいSolモデルをテストしている可能性があると、TestingCatalogが報じました。発端はX上の@tozix氏による投稿で、設定画面とみられる画像に未公表のコード名が記載されていたとされます。OpenAIは「GP…</description>
-    </item>
-    <item>
-      <title>Google、Gemini 4 Neonの新版と「Hydrogen Fast」を準備中か テスターが痕跡を報告</title>
-      <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1586540782888820918</link>
-      <guid isPermaLink="false">afnjp-1586540782888820918</guid>
-      <pubDate>Sun, 27 Dec 2026 00:26:39 GMT</pubDate>
-      <category>リーク情報</category>
-      <description>Googleが「Gemini 4 Neon」の新しい版や、高速版とみられる「Gemini 4 Hydrogen Fast」を準備している可能性を、TestingCatalogが2026年12月27日に報じました。根拠はテスターがXなどに投稿した画面や、Goo…</description>
     </item>
   </channel>
 </rss>
