@@ -1,8 +1,35 @@
 {
-  "generated_at": "2027-01-02T10:17:40.511Z",
+  "generated_at": "2027-01-02T11:17:41.035Z",
   "source": "discord-api",
   "guild_id": "1415350002255007784",
   "posts": [
+    {
+      "id": "1588876541201490003",
+      "title": "Google、「Gemini 4 Neon 2」をテスト中か GitHubの記録などにxhigh版の痕跡",
+      "channel": "リーク情報",
+      "category": "リーク情報",
+      "date": "2027-01-02T11:08:07.321Z",
+      "excerpt": "Googleが「Gemini 4 Neon」の後継とみられる「Gemini 4 Neon 2」（別名「Gemini Neon Next」）を準備している可能性があると、TestingCatalogが報じました。公開されているGitHubの記録やGoogleの…",
+      "lead": "Googleが「Gemini 4 Neon」の後継とみられる「Gemini 4 Neon 2」（別名「Gemini Neon Next」）を準備している可能性があると、TestingCatalogが報じました。公開されているGitHubの記録やGoogleのEnterpriseページのソースに痕跡が見つかったとしています。Googleはこのモデルを正式に発表しておらず、公開日も示していません。",
+      "headings": [
+        "見つかった痕跡",
+        "Linuxカーネル検証での試用",
+        "管理者向けの権限設定にも記載",
+        "まだ分かっていないこと",
+        "今後の展望"
+      ],
+      "source_url": "https://www.testingcatalog.com/github-records-show-gemini-4-neon-2-tested-at-xhigh-level/",
+      "source_urls": [
+        "https://www.testingcatalog.com/github-records-show-gemini-4-neon-2-tested-at-xhigh-level/"
+      ],
+      "source_label": "testingcatalog.com",
+      "cover": "assets/posts/1588876541201490003.webp",
+      "bot": true,
+      "url": "https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1588876541201490003",
+      "first_seen": "2027-01-02T11:08:07.321Z",
+      "kind": "model",
+      "kind_confidence": 0.98
+    },
     {
       "id": "1588322905232773331",
       "title": "Microsoft、「MAI Cyber 2 Flash」を脆弱性発見のMDASHに投入 推論コストはGPT-6 Cyberの約11%",
@@ -297,33 +324,6 @@
       "first_seen": "2026-12-28T17:49:23.590Z",
       "kind": "model",
       "kind_confidence": 0.9
-    },
-    {
-      "id": "1586958935355695278",
-      "title": "富士通PHOTON、35Bモデルのコーディング性能を公開 既存VLMは再学習なしで最大9.7倍高速化",
-      "channel": "日本国内",
-      "category": "日本国内",
-      "date": "2026-12-28T04:08:14.460Z",
-      "excerpt": "富士通は2026年12月28日の技術ブログで、新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を採用した35B規模のモデルについて、コーディング評価の結果を公開しました。あわせて、既存の視覚言語モデル（VLM）を再学習せずPHOTON方式…",
-      "lead": "富士通は2026年12月28日の技術ブログで、新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を採用した35B規模のモデルについて、コーディング評価の結果を公開しました。あわせて、既存の視覚言語モデル（VLM）を再学習せずPHOTON方式に変換し、4K相当画像の視覚エンコーダ処理を最大9.7倍高速化した結果も示しています。",
-      "headings": [
-        "重要度で参照の粒度を変える",
-        "コーディング評価は競合と一長一短",
-        "既存VLMを「PHOTON化」",
-        "開発・導入への影響",
-        "今後の展望"
-      ],
-      "source_url": "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja",
-      "source_urls": [
-        "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja"
-      ],
-      "source_label": "blog.fltech.dev",
-      "cover": "assets/posts/1586958935355695278.webp",
-      "bot": true,
-      "url": "https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1586958935355695278",
-      "first_seen": "2026-12-28T04:08:14.460Z",
-      "kind": "research",
-      "kind_confidence": 0.69
     }
   ]
 }

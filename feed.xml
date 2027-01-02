@@ -5,8 +5,16 @@
     <link>https://rei0623.github.io/AFNJP/</link>
     <description>海外のAIニュースを、公式発表やリリースノートなどの一次情報をもとに、出典リンク付きの日本語記事にして投稿しているDiscordコミュニティ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:28:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:08:07 GMT</lastBuildDate>
     <atom:link href="https://rei0623.github.io/AFNJP/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google、「Gemini 4 Neon 2」をテスト中か GitHubの記録などにxhigh版の痕跡</title>
+      <link>https://discord.com/channels/1415350002255007784/1415534435712897124/threads/1588876541201490003</link>
+      <guid isPermaLink="false">afnjp-1588876541201490003</guid>
+      <pubDate>Sat, 02 Jan 2027 11:08:07 GMT</pubDate>
+      <category>リーク情報</category>
+      <description>Googleが「Gemini 4 Neon」の後継とみられる「Gemini 4 Neon 2」（別名「Gemini Neon Next」）を準備している可能性があると、TestingCatalogが報じました。公開されているGitHubの記録やGoogleの…</description>
+    </item>
     <item>
       <title>Microsoft、「MAI Cyber 2 Flash」を脆弱性発見のMDASHに投入 推論コストはGPT-6 Cyberの約11%</title>
       <link>https://discord.com/channels/1415350002255007784/1432720743279497367/threads/1588322905232773331</link>
@@ -94,14 +102,6 @@
       <pubDate>Mon, 28 Dec 2026 17:49:23 GMT</pubDate>
       <category>kimi</category>
       <description>Moonshot AIのKimi APIプラットフォームは、Kimi初のFlashモデル「Kimi K3.2 Flash」（モデルID：kimi-k3.2-flash）のクイックスタートを掲載しています。速度とコスト効率を重視したモデルで、大量処理や並列のエ…</description>
-    </item>
-    <item>
-      <title>富士通PHOTON、35Bモデルのコーディング性能を公開 既存VLMは再学習なしで最大9.7倍高速化</title>
-      <link>https://discord.com/channels/1415350002255007784/1417536105930166282/threads/1586958935355695278</link>
-      <guid isPermaLink="false">afnjp-1586958935355695278</guid>
-      <pubDate>Mon, 28 Dec 2026 04:08:14 GMT</pubDate>
-      <category>日本国内</category>
-      <description>富士通は2026年12月28日の技術ブログで、新AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を採用した35B規模のモデルについて、コーディング評価の結果を公開しました。あわせて、既存の視覚言語モデル（VLM）を再学習せずPHOTON方式…</description>
     </item>
   </channel>
 </rss>
